@@ -2440,8 +2440,8 @@
   },
   {
    "slug": "no-mana-no-problem",
-   "name_zh": "没法力，没问题 no mana,",
-   "name_en": "no problem",
+   "name_zh": "没法力，没问题",
+   "name_en": "no mana, no problem",
    "rarity": "silver",
    "rank": 116,
    "grade": "A-",
@@ -3624,14 +3624,14 @@
   },
   {
    "slug": "ok-boomerang",
-   "name_zh": "回力ok镖",
+   "name_zh": "回力OK镖",
    "name_en": "ok boomerang",
    "rarity": "gold",
    "rank": 172,
    "grade": "B",
    "pick_rate": 2.39,
    "icon": "https://arammayhem.com/augments/Ok_Boomerang_mayhem_augment.webp",
-   "effect": "每 7 秒自动朝附近敌人投掷一个回力镖，对命中的敌人造成自适应伤害。",
+   "effect": "每7秒朝着一个附近的敌人 自动施放 投掷一个回力镖，对命中的敌人们造成40 – 200 (基于等级) (+ 30%额外AD) (+ 20% AP) 自适应伤害。",
    "top_champions": [
     "魔法猫咪",
     "诡术妖姬",
