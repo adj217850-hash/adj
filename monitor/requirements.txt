@@ -1,0 +1,7 @@
+# Python 3.9~3.12（rapidocr-onnxruntime 不支持 3.13+）
+mss>=9.0
+rapidocr-onnxruntime>=1.3.0
+Pillow>=10.0
+requests>=2.31
+# 图标模板匹配用 numpy 做归一化互相关；opencv-python-headless 可选，当前未使用
+numpy>=1.24

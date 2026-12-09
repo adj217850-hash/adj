@@ -1,0 +1,206 @@
+[
+  {
+    "file": "1080p_case_01.png",
+    "resolution": "1080p",
+    "screen_height": 1080,
+    "expected": [
+      "命运之武器",
+      "歌利亚巨人",
+      "小蜜蜂！！！"
+    ],
+    "rarities": [
+      "gold",
+      "prismatic",
+      "gold"
+    ],
+    "ambiguous": false,
+    "icon_version": 2
+  },
+  {
+    "file": "1080p_case_02.png",
+    "resolution": "1080p",
+    "screen_height": 1080,
+    "expected": [
+      "珠光护手",
+      "珠光手镯",
+      "质变：棱彩阶"
+    ],
+    "rarities": [
+      "gold",
+      "silver",
+      "gold"
+    ],
+    "ambiguous": true,
+    "icon_version": 2
+  },
+  {
+    "file": "1080p_case_03.png",
+    "resolution": "1080p",
+    "screen_height": 1080,
+    "expected": [
+      "贪欲束缚",
+      "坦克引擎",
+      "吸元秘术"
+    ],
+    "rarities": [
+      "gold",
+      "silver",
+      "prismatic"
+    ],
+    "ambiguous": false,
+    "icon_version": 2
+  },
+  {
+    "file": "1080p_case_04.png",
+    "resolution": "1080p",
+    "screen_height": 1080,
+    "expected": [
+      "最终形态",
+      "究极九头蛇",
+      "泰坦的坚决"
+    ],
+    "rarities": [
+      "prismatic",
+      "gold",
+      "silver"
+    ],
+    "ambiguous": false,
+    "icon_version": 2
+  },
+  {
+    "file": "1080p_case_05.png",
+    "resolution": "1080p",
+    "screen_height": 1080,
+    "expected": [
+      "大力",
+      "渴血",
+      "扇巴掌"
+    ],
+    "rarities": [
+      "silver",
+      "gold",
+      "prismatic"
+    ],
+    "ambiguous": false,
+    "icon_version": 2
+  },
+  {
+    "file": "1080p_case_06.png",
+    "resolution": "1080p",
+    "screen_height": 1080,
+    "expected": [
+      "命运之武器",
+      "珠光护手",
+      "质变：棱彩阶"
+    ],
+    "rarities": [
+      "prismatic",
+      "gold",
+      "silver"
+    ],
+    "ambiguous": false,
+    "icon_version": 2
+  },
+  {
+    "file": "1440p_case_01.png",
+    "resolution": "1440p",
+    "screen_height": 1440,
+    "expected": [
+      "命运之武器",
+      "歌利亚巨人",
+      "小蜜蜂！！！"
+    ],
+    "rarities": [
+      "gold",
+      "prismatic",
+      "gold"
+    ],
+    "ambiguous": false,
+    "icon_version": 2
+  },
+  {
+    "file": "1440p_case_02.png",
+    "resolution": "1440p",
+    "screen_height": 1440,
+    "expected": [
+      "珠光护手",
+      "珠光手镯",
+      "质变：棱彩阶"
+    ],
+    "rarities": [
+      "gold",
+      "silver",
+      "gold"
+    ],
+    "ambiguous": true,
+    "icon_version": 2
+  },
+  {
+    "file": "1440p_case_03.png",
+    "resolution": "1440p",
+    "screen_height": 1440,
+    "expected": [
+      "贪欲束缚",
+      "坦克引擎",
+      "吸元秘术"
+    ],
+    "rarities": [
+      "gold",
+      "silver",
+      "prismatic"
+    ],
+    "ambiguous": false,
+    "icon_version": 2
+  },
+  {
+    "file": "1440p_case_04.png",
+    "resolution": "1440p",
+    "screen_height": 1440,
+    "expected": [
+      "最终形态",
+      "究极九头蛇",
+      "泰坦的坚决"
+    ],
+    "rarities": [
+      "prismatic",
+      "gold",
+      "silver"
+    ],
+    "ambiguous": false,
+    "icon_version": 2
+  },
+  {
+    "file": "1440p_case_05.png",
+    "resolution": "1440p",
+    "screen_height": 1440,
+    "expected": [
+      "大力",
+      "渴血",
+      "扇巴掌"
+    ],
+    "rarities": [
+      "silver",
+      "gold",
+      "prismatic"
+    ],
+    "ambiguous": false,
+    "icon_version": 2
+  },
+  {
+    "file": "1440p_case_06.png",
+    "resolution": "1440p",
+    "screen_height": 1440,
+    "expected": [
+      "命运之武器",
+      "珠光护手",
+      "质变：棱彩阶"
+    ],
+    "rarities": [
+      "prismatic",
+      "gold",
+      "silver"
+    ],
+    "ambiguous": false,
+    "icon_version": 2
+  }
+]
