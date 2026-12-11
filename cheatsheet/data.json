@@ -1,7 +1,7 @@
 {
  "patch": "26.23",
  "source": "arammayhem.com",
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "augments": [
   {
    "slug": "weapon-of-destiny",
@@ -10,7 +10,7 @@
    "rarity": "gold",
    "rank": 1,
    "grade": "S+",
-   "pick_rate": 52.13,
+   "pick_rate": 52.12,
    "icon": "https://arammayhem.com/augments/weapon-of-destiny.webp",
    "effect": "你购买的第一件传说装备会随每次参与击杀获得更强的属性。",
    "top_champions": [
@@ -29,12 +29,12 @@
    "rarity": "gold",
    "rank": 2,
    "grade": "S+",
-   "pick_rate": 55.18,
+   "pick_rate": 55.13,
    "icon": "https://arammayhem.com/augments/bees.webp",
    "effect": "你的技能有时会向敌人投掷一个爆炸蜂巢，造成伤害、减速并施加攻击特效。",
    "top_champions": [
-    "虚空先知",
     "惩戒之箭",
+    "虚空先知",
     "爆破鬼才",
     "远古巫灵",
     "异画师"
@@ -50,7 +50,7 @@
    "rarity": "gold",
    "rank": 3,
    "grade": "S+",
-   "pick_rate": 57.3,
+   "pick_rate": 57.29,
    "icon": "https://arammayhem.com/augments/Transmute_Prismatic_mayhem_augment.webp",
    "effect": "获得1个随机棱彩阶强化符文。",
    "top_champions": [
@@ -69,7 +69,7 @@
    "rarity": "gold",
    "rank": 4,
    "grade": "S+",
-   "pick_rate": 46.25,
+   "pick_rate": 46.35,
    "icon": "https://arammayhem.com/augments/the-boom-and-the-bass.webp",
    "effect": "施放技能后，你在6秒内的下一次普攻变得更快，附带 魔法伤害 攻击特效 ，并为你提供在2秒里持续衰减的 移动速度 。",
    "top_champions": [
@@ -92,7 +92,7 @@
    "rarity": "prismatic",
    "rank": 5,
    "grade": "S+",
-   "pick_rate": 16.42,
+   "pick_rate": 16.49,
    "icon": "https://arammayhem.com/augments/Draw_Your_Sword_mayhem_augment.webp",
    "effect": "变为近战状态，并且获得 30%攻击力 、 30%生命值 、 25%攻击速度 、 20%生命偷取 和 25%移动速度 ，每个属性都基于舍弃的攻击距离提升0-30%（从500开始，每15提升3%）。",
    "top_champions": [
@@ -116,7 +116,7 @@
    "rarity": "prismatic",
    "rank": 6,
    "grade": "S+",
-   "pick_rate": 35.9,
+   "pick_rate": 35.99,
    "icon": "https://arammayhem.com/augments/Infinite_Recursion_mayhem_augment.webp",
    "effect": "获得60技能急速，参与击杀额外获得3技能急速",
    "top_champions": [
@@ -124,7 +124,7 @@
     "时光守护者",
     "暗黑元首",
     "奥术先驱",
-    "远古巫灵"
+    "虚空先知"
    ],
    "tags": [
     "技能急速"
@@ -137,7 +137,7 @@
    "rarity": "gold",
    "rank": 7,
    "grade": "S",
-   "pick_rate": 34.49,
+   "pick_rate": 34.75,
    "icon": "https://arammayhem.com/augments/Tank_Engine_mayhem_augment.webp",
    "effect": "参与击杀时，获得一个层数，使你的体型增大5%并提升 5%最大生命值 。阵亡时损失65%层数。",
    "top_champions": [
@@ -158,7 +158,7 @@
    "rarity": "silver",
    "rank": 8,
    "grade": "S",
-   "pick_rate": 48.13,
+   "pick_rate": 48.25,
    "icon": "https://arammayhem.com/augments/Blunt_Force_mayhem_augment.webp",
    "effect": "获得 20%攻击力 。",
    "top_champions": [
@@ -177,14 +177,14 @@
    "rarity": "gold",
    "rank": 9,
    "grade": "S",
-   "pick_rate": 49.88,
+   "pick_rate": 50.04,
    "icon": "https://arammayhem.com/augments/Shrink_Engine_mayhem_augment.webp",
    "effect": "每次参与击杀敌方英雄会让你变小4%，获得10技能急速和 2%移动速度 ，死亡时损失65%层数",
    "top_champions": [
     "迅捷斥候",
     "时光守护者",
-    "寒冰射手",
     "血港鬼影",
+    "寒冰射手",
     "堕落天使"
    ],
    "tags": [
@@ -199,7 +199,7 @@
    "rarity": "gold",
    "rank": 10,
    "grade": "S",
-   "pick_rate": 37.45,
+   "pick_rate": 37.41,
    "icon": "https://arammayhem.com/augments/still-here.webp",
    "effect": "基于你的已损失生命值获得攻击速度和生命偷取。 基于你的已损失生命值获得攻击速度和生命偷取。 不要刻意维持低血量，爆发伤害仍可能将你击杀。",
    "top_champions": [
@@ -222,7 +222,7 @@
    "rarity": "prismatic",
    "rank": 11,
    "grade": "S",
-   "pick_rate": 31.81,
+   "pick_rate": 31.98,
    "icon": "https://arammayhem.com/augments/Back_To_Basics_mayhem_augment.webp",
    "effect": "你的终极技能已被封印。获得30%技能伤害、 治疗效果 、 护盾 ，和60技能急速。",
    "top_champions": [
@@ -230,7 +230,7 @@
     "符文法师",
     "不屈之枪",
     "铁血狼母",
-    "卡牌大师"
+    "星界游神"
    ],
    "tags": [
     "技能急速",
@@ -245,7 +245,7 @@
    "rarity": "prismatic",
    "rank": 12,
    "grade": "S",
-   "pick_rate": 59.9,
+   "pick_rate": 59.92,
    "icon": "https://arammayhem.com/augments/Jeweled_Gauntlet_mayhem_augment.webp",
    "effect": "你的技能可以造成暴击，造成145%总伤害。获得25% (+ 4.5% AP) %暴击几率。",
    "top_champions": [
@@ -260,34 +260,13 @@
    ]
   },
   {
-   "slug": "recursion",
-   "name_zh": "循环往复",
-   "name_en": "recursion",
-   "rarity": "gold",
-   "rank": 13,
-   "grade": "S",
-   "pick_rate": 53.6,
-   "icon": "https://arammayhem.com/augments/Recursion_mayhem_augment.webp",
-   "effect": "获得60技能急速。",
-   "top_champions": [
-    "蒸汽机器人",
-    "迅捷斥候",
-    "时光守护者",
-    "死亡颂唱者",
-    "寒冰射手"
-   ],
-   "tags": [
-    "技能急速"
-   ]
-  },
-  {
    "slug": "eureka",
    "name_zh": "尤里卡",
    "name_en": "eureka",
    "rarity": "prismatic",
-   "rank": 14,
+   "rank": 13,
    "grade": "S",
-   "pick_rate": 45.69,
+   "pick_rate": 45.66,
    "icon": "https://arammayhem.com/augments/Eureka_mayhem_augment.webp",
    "effect": "获得相当于 30%法术强度 的技能急速。",
    "top_champions": [
@@ -303,11 +282,54 @@
    ]
   },
   {
+   "slug": "recursion",
+   "name_zh": "循环往复",
+   "name_en": "recursion",
+   "rarity": "gold",
+   "rank": 14,
+   "grade": "S",
+   "pick_rate": 53.45,
+   "icon": "https://arammayhem.com/augments/Recursion_mayhem_augment.webp",
+   "effect": "获得60技能急速。",
+   "top_champions": [
+    "蒸汽机器人",
+    "迅捷斥候",
+    "时光守护者",
+    "死亡颂唱者",
+    "寒冰射手"
+   ],
+   "tags": [
+    "技能急速"
+   ]
+  },
+  {
+   "slug": "windspeakers-blessing",
+   "name_zh": "风语者的祝福",
+   "name_en": "windspeaker's blessing",
+   "rarity": "prismatic",
+   "rank": 15,
+   "grade": "S",
+   "pick_rate": 2.24,
+   "icon": "https://arammayhem.com/augments/Windspeaker's_Blessing_mayhem_augment.webp",
+   "effect": "你的 治疗效果 和 护盾效果 还会提升目标30-60的 护甲 和 魔法抗性 ，这些加成持续3秒。",
+   "top_champions": [
+    "魔法猫咪",
+    "仙灵女巫",
+    "众星之子",
+    "琴瑟仙女",
+    "翠神"
+   ],
+   "tags": [
+    "坦克",
+    "治疗护盾"
+   ]
+  },
+  {
    "slug": "tooth-fairy",
    "name_zh": "牙仙子",
    "name_en": "tooth fairy",
    "rarity": "gold",
-   "rank": 15,
+   "rank": 16,
    "grade": "S",
    "pick_rate": 41.03,
    "icon": "https://arammayhem.com/augments/Tooth_Fairy_mayhem_augment.webp",
@@ -324,35 +346,13 @@
    ]
   },
   {
-   "slug": "windspeakers-blessing",
-   "name_zh": "风语者的祝福",
-   "name_en": "windspeaker's blessing",
-   "rarity": "prismatic",
-   "rank": 16,
-   "grade": "S",
-   "pick_rate": 2.2,
-   "icon": "https://arammayhem.com/augments/Windspeaker's_Blessing_mayhem_augment.webp",
-   "effect": "你的 治疗效果 和 护盾效果 还会提升目标30-60的 护甲 和 魔法抗性 ，这些加成持续3秒。",
-   "top_champions": [
-    "琴瑟仙女",
-    "众星之子",
-    "仙灵女巫",
-    "翠神",
-    "魔法猫咪"
-   ],
-   "tags": [
-    "坦克",
-    "治疗护盾"
-   ]
-  },
-  {
    "slug": "goliath",
    "name_zh": "歌利亚巨人",
    "name_en": "goliath",
    "rarity": "prismatic",
    "rank": 17,
    "grade": "S",
-   "pick_rate": 36.7,
+   "pick_rate": 36.91,
    "icon": "https://arammayhem.com/augments/Goliath_mayhem_augment.webp",
    "effect": "体型变大，获得 35%生命值 和 15%适应之力 。",
    "top_champions": [
@@ -373,14 +373,14 @@
    "rarity": "gold",
    "rank": 18,
    "grade": "S",
-   "pick_rate": 25.02,
+   "pick_rate": 25.17,
    "icon": "https://arammayhem.com/augments/Quest_Steel_Your_Heart_mayhem_augment.webp",
    "effect": "需求：持有【心之钢】且层数在300层或以上。 奖励：将你当前及后续的心之钢层数乘以3。",
    "top_champions": [
     "祖安狂人",
     "山隐之焰",
-    "无畏战车",
     "亡灵战神",
+    "无畏战车",
     "海兽祭司"
    ],
    "tags": [
@@ -394,7 +394,7 @@
    "rarity": "gold",
    "rank": 19,
    "grade": "S",
-   "pick_rate": 34.26,
+   "pick_rate": 34.28,
    "icon": "https://arammayhem.com/augments/take-em-down-down-down.webp",
    "effect": "使用普攻和技能对敌方英雄造成五次伤害后，会获得一次爆发治疗并造成额外伤害。",
    "top_champions": [
@@ -402,7 +402,7 @@
     "不祥之刃",
     "战争之影",
     "祖安怒兽",
-    "刀锋舞者"
+    "魔蛇之拥"
    ],
    "tags": [
     "治疗护盾",
@@ -416,7 +416,7 @@
    "rarity": "prismatic",
    "rank": 20,
    "grade": "S",
-   "pick_rate": 37.32,
+   "pick_rate": 37.39,
    "icon": "https://arammayhem.com/augments/Mad_Scientist_mayhem_augment.webp",
    "effect": "获得此强化符文时以及每次复活时，你的体型会变大(获得 30%适应之力 和 20%生命值 ，体型增大40%)或变小(获得 70技能急速 和 40%移动速度 ，体型缩小40%)，两者择一。",
    "top_champions": [
@@ -424,7 +424,7 @@
     "腕豪",
     "虚空恐惧",
     "牧魂人",
-    "诺克萨斯之手"
+    "亡灵战神"
    ],
    "tags": [
     "技能急速",
@@ -439,7 +439,7 @@
    "rarity": "gold",
    "rank": 21,
    "grade": "S",
-   "pick_rate": 39.63,
+   "pick_rate": 39.59,
    "icon": "https://arammayhem.com/augments/Ethereal_Weapon_mayhem_augment.webp",
    "effect": "你的技能可施加 命中 。每个目标有1秒冷却时间。",
    "top_champions": [
@@ -460,7 +460,7 @@
    "rarity": "gold",
    "rank": 22,
    "grade": "S",
-   "pick_rate": 35.94,
+   "pick_rate": 35.83,
    "icon": "https://arammayhem.com/augments/Warlock_Juicebox_mayhem_augment.webp",
    "effect": "获得 若干全能吸血 。",
    "top_champions": [
@@ -475,21 +475,42 @@
    ]
   },
   {
+   "slug": "void-immolation",
+   "name_zh": "艾卡西亚的陷落",
+   "name_en": "icathia's fall",
+   "rarity": "prismatic",
+   "rank": 23,
+   "grade": "S-",
+   "pick_rate": 9.27,
+   "icon": "https://arammayhem.com/augments/Void_Immolation_mayhem_augment.webp",
+   "effect": "即刻：获得一个 斑比的熔渣 并且你可以同时购买两件献祭装备。 需求：持有 【日炎圣盾】 和 【璀璨回响】 。 奖励：将 【日炎圣盾】 和 【璀璨回响】 组合成 【虚空献祭】 。新增被动“荒芜”：击杀敌人时，对其周围造成魔法伤害。",
+   "top_champions": [
+    "披甲龙龟",
+    "圣锤之毅",
+    "弗雷尔卓德之心",
+    "山隐之焰",
+    "亡灵战神"
+   ],
+   "tags": [
+    "法强"
+   ]
+  },
+  {
    "slug": "bouncing-bees",
    "name_zh": "弹跳蜜蜂",
    "name_en": "bouncing bees",
    "rarity": "prismatic",
-   "rank": 23,
+   "rank": 24,
    "grade": "S-",
-   "pick_rate": 12.6,
+   "pick_rate": 12.59,
    "icon": "https://arammayhem.com/augments/bouncing-bees.webp",
    "effect": "施放技能后，下一次普攻会弹射至附近敌人，并优先选择敌方英雄。通过将普攻弹射到敌方英雄身上来完成任务后，会获得额外的弹射次数和攻击力。",
    "top_champions": [
     "疾风剑豪",
-    "刀锋舞者",
     "封魔剑魂",
     "荣耀行刑官",
-    "战争女神"
+    "刀锋舞者",
+    "涤魂圣枪"
    ],
    "tags": [
     "普攻"
@@ -500,17 +521,17 @@
    "name_zh": "逃跑计划",
    "name_en": "escape plan",
    "rarity": "silver",
-   "rank": 24,
+   "rank": 25,
    "grade": "S-",
-   "pick_rate": 31.25,
+   "pick_rate": 31.2,
    "icon": "https://arammayhem.com/augments/Escape_Plan_mayhem_augment.webp",
    "effect": "在降至 35%生命值 时，获得持续衰减的 65%最大生命值 护盾 、持续衰减的 150%移动速度 和持续衰减的缩小效果。(75秒冷却时间)",
    "top_champions": [
+    "蒸汽机器人",
     "离群之刺",
     "蜘蛛女皇",
-    "虚空遁地兽",
-    "蒸汽机器人",
-    "牧魂人"
+    "炼金术士",
+    "灰烬驱魔人"
    ],
    "tags": [
     "技能急速",
@@ -520,34 +541,13 @@
    ]
   },
   {
-   "slug": "void-immolation",
-   "name_zh": "艾卡西亚的陷落",
-   "name_en": "icathia's fall",
-   "rarity": "prismatic",
-   "rank": 25,
-   "grade": "S-",
-   "pick_rate": 9.2,
-   "icon": "https://arammayhem.com/augments/Void_Immolation_mayhem_augment.webp",
-   "effect": "即刻：获得一个 斑比的熔渣 并且你可以同时购买两件献祭装备。 需求：持有 【日炎圣盾】 和 【璀璨回响】 。 奖励：将 【日炎圣盾】 和 【璀璨回响】 组合成 【虚空献祭】 。新增被动“荒芜”：击杀敌人时，对其周围造成魔法伤害。",
-   "top_champions": [
-    "披甲龙龟",
-    "圣锤之毅",
-    "山隐之焰",
-    "亡灵战神",
-    "北地之怒"
-   ],
-   "tags": [
-    "法强"
-   ]
-  },
-  {
    "slug": "heavy-hitter",
    "name_zh": "重量级打击手",
    "name_en": "heavy hitter",
    "rarity": "silver",
    "rank": 26,
    "grade": "S-",
-   "pick_rate": 25.28,
+   "pick_rate": 25.43,
    "icon": "https://arammayhem.com/augments/Heavy_Hitter_mayhem_augment.webp",
    "effect": "你的攻击造成相当于你4% 最大生命值 的额外 物理伤害 。",
    "top_champions": [
@@ -555,7 +555,7 @@
     "暮光之眼",
     "无畏战车",
     "山隐之焰",
-    "亡灵战神"
+    "腕豪"
    ],
    "tags": [
     "坦克"
@@ -568,7 +568,7 @@
    "rarity": "gold",
    "rank": 27,
    "grade": "S-",
-   "pick_rate": 18.69,
+   "pick_rate": 18.7,
    "icon": "https://arammayhem.com/augments/armored-impact.webp",
    "effect": "施放技能后，下一次普攻会根据你的护甲造成额外伤害。",
    "top_champions": [
@@ -590,7 +590,7 @@
    "rarity": "prismatic",
    "rank": 28,
    "grade": "S-",
-   "pick_rate": 32.19,
+   "pick_rate": 32.35,
    "icon": "https://arammayhem.com/augments/Mystic_Punch_mayhem_augment.webp",
    "effect": "命中 使你的各个技能的冷却时间缩减其1.25秒冷却时间。",
    "top_champions": [
@@ -611,47 +611,28 @@
    "rarity": "gold",
    "rank": 29,
    "grade": "S-",
-   "pick_rate": 7.24,
+   "pick_rate": 7.36,
    "icon": "https://arammayhem.com/augments/enchanting-butterflies.webp",
    "effect": "为友军治疗或提供护盾时会召唤蝴蝶。蝴蝶积攒到一定数量后，会飞向你造成伤害的敌人并造成额外伤害。",
    "top_champions": [
     "魔法猫咪",
     "琴瑟仙女",
     "翠神",
-    "风暴之怒",
-    "仙灵女巫"
+    "仙灵女巫",
+    "风暴之怒"
    ],
    "tags": [
     "治疗护盾"
    ]
   },
   {
-   "slug": "ultra-hydra",
-   "name_zh": "究极九头蛇",
-   "name_en": "ultra hydra",
-   "rarity": "prismatic",
-   "rank": 30,
-   "grade": "S-",
-   "pick_rate": 17.32,
-   "icon": "https://arammayhem.com/augments/Ultra_Hydra_mayhem_augment.webp",
-   "effect": "即刻：完成一件九头蛇装备时获得一个 提亚马特 。 需求：持有 【贪欲九头蛇】 、 【亵渎九头蛇】 和 【巨型九头蛇】 。 奖励：获得 【究极九头蛇】 。 金币技巧： 这个操作只适用于 亵渎九头蛇 。购买后立即卖出，利用免费获得的 提亚马特 ，每次约赚 400 金币 。",
-   "top_champions": [
-    "青钢影",
-    "暴怒骑士",
-    "狂战士",
-    "刀锋舞者",
-    "虚空遁地兽"
-   ],
-   "tags": []
-  },
-  {
    "slug": "soul-siphon",
    "name_zh": "灵魂虹吸",
    "name_en": "soul siphon",
    "rarity": "gold",
-   "rank": 31,
+   "rank": 30,
    "grade": "S-",
-   "pick_rate": 29.86,
+   "pick_rate": 29.74,
    "icon": "https://arammayhem.com/augments/Soul_Siphon_mayhem_augment.webp",
    "effect": "获得 25%暴击几率 和作用于 暴击 的 12%生命偷取 。",
    "top_champions": [
@@ -671,70 +652,49 @@
    "name_zh": "暗影疾奔",
    "name_en": "shadow runner",
    "rarity": "silver",
-   "rank": 32,
+   "rank": 31,
    "grade": "S-",
-   "pick_rate": 22.29,
+   "pick_rate": 22.27,
    "icon": "https://arammayhem.com/augments/Shadow_Runner_mayhem_augment.webp",
    "effect": "在使用一个冲刺、跳跃、闪烁或传送类技能或离开 潜行 状态之后，获得持续3秒的 100移动速度 。",
    "top_champions": [
     "血港鬼影",
     "恶魔小丑",
     "潮汐海灵",
-    "元素女皇",
-    "无双剑姬"
+    "无双剑姬",
+    "元素女皇"
    ],
    "tags": [
     "移速"
    ]
   },
   {
-   "slug": "from-beginning-to-end",
-   "name_zh": "有始有终",
-   "name_en": "from beginning to end",
-   "rarity": "gold",
-   "rank": 33,
+   "slug": "ultra-hydra",
+   "name_zh": "究极九头蛇",
+   "name_en": "ultra hydra",
+   "rarity": "prismatic",
+   "rank": 32,
    "grade": "S-",
-   "pick_rate": 26.61,
-   "icon": "https://arammayhem.com/augments/From_Beginning_To_End_mayhem_augment.webp",
-   "effect": "获得 先攻 和 黑暗收割 基石符文。此外，你每拥有一个强化符文，即可获得8黑暗收割层数。",
+   "pick_rate": 17.28,
+   "icon": "https://arammayhem.com/augments/Ultra_Hydra_mayhem_augment.webp",
+   "effect": "即刻：完成一件九头蛇装备时获得一个 提亚马特 。 需求：持有 【贪欲九头蛇】 、 【亵渎九头蛇】 和 【巨型九头蛇】 。 奖励：获得 【究极九头蛇】 。 金币技巧： 这个操作只适用于 亵渎九头蛇 。购买后立即卖出，利用免费获得的 提亚马特 ，每次约赚 400 金币 。",
    "top_champions": [
-    "元素女皇",
-    "虚空掠夺者",
-    "影流之主",
-    "刀锋之影",
-    "影流之镰"
+    "青钢影",
+    "暴怒骑士",
+    "狂战士",
+    "刀锋舞者",
+    "武器大师"
    ],
    "tags": []
-  },
-  {
-   "slug": "dual-wield",
-   "name_zh": "双刀流",
-   "name_en": "dual wield",
-   "rarity": "prismatic",
-   "rank": 34,
-   "grade": "S-",
-   "pick_rate": 25.86,
-   "icon": "https://arammayhem.com/augments/Dual_Wield_mayhem_augment.webp",
-   "effect": "在你攻击时，发射一个次级弩箭，造成40%伤害和40%效能的 命中 。获得 20%总攻击速度 。",
-   "top_champions": [
-    "暗夜猎手",
-    "复仇之矛",
-    "不破之誓",
-    "麦林炮手",
-    "永猎双子"
-   ],
-   "tags": [
-    "攻速"
-   ]
   },
   {
    "slug": "giant-slayer",
    "name_zh": "巨人杀手",
    "name_en": "giant slayer",
    "rarity": "prismatic",
-   "rank": 35,
+   "rank": 33,
    "grade": "S-",
-   "pick_rate": 28.38,
+   "pick_rate": 28.39,
    "icon": "https://arammayhem.com/augments/Giant_Slayer_mayhem_augment.webp",
    "effect": "体型变小，获得 30%移动速度 ，并基于敌方英雄体型大于你的程度造成10%到30%额外伤害。",
    "top_champions": [
@@ -749,24 +709,43 @@
    ]
   },
   {
-   "slug": "blue-barrier",
-   "name_zh": "蓝色屏障",
-   "name_en": "blue barrier",
-   "rarity": "silver",
-   "rank": 36,
+   "slug": "from-beginning-to-end",
+   "name_zh": "有始有终",
+   "name_en": "from beginning to end",
+   "rarity": "gold",
+   "rank": 34,
    "grade": "S-",
-   "pick_rate": 11.3,
-   "icon": "https://arammayhem.com/augments/blue-barrier.webp",
-   "effect": "每次施放技能都会根据该技能的法力消耗获得护盾。",
+   "pick_rate": 26.56,
+   "icon": "https://arammayhem.com/augments/From_Beginning_To_End_mayhem_augment.webp",
+   "effect": "获得 先攻 和 黑暗收割 基石符文。此外，你每拥有一个强化符文，即可获得8黑暗收割层数。",
    "top_champions": [
-    "符文法师",
-    "虚空行者",
-    "琴瑟仙女",
-    "冰晶凤凰",
-    "暗黑元首"
+    "元素女皇",
+    "影流之主",
+    "刀锋之影",
+    "虚空掠夺者",
+    "影流之镰"
+   ],
+   "tags": []
+  },
+  {
+   "slug": "dual-wield",
+   "name_zh": "双刀流",
+   "name_en": "dual wield",
+   "rarity": "prismatic",
+   "rank": 35,
+   "grade": "S-",
+   "pick_rate": 25.82,
+   "icon": "https://arammayhem.com/augments/Dual_Wield_mayhem_augment.webp",
+   "effect": "在你攻击时，发射一个次级弩箭，造成40%伤害和40%效能的 命中 。获得 20%总攻击速度 。",
+   "top_champions": [
+    "暗夜猎手",
+    "复仇之矛",
+    "不破之誓",
+    "麦林炮手",
+    "永猎双子"
    ],
    "tags": [
-    "治疗护盾"
+    "攻速"
    ]
   },
   {
@@ -774,9 +753,9 @@
    "name_zh": "家园卫士",
    "name_en": "homeguard",
    "rarity": "silver",
-   "rank": 37,
+   "rank": 36,
    "grade": "S-",
-   "pick_rate": 25.41,
+   "pick_rate": 25.44,
    "icon": "https://arammayhem.com/augments/Homeguard_mayhem_augment.webp",
    "effect": "获得 100%移动速度 ，在受到伤害后失效3秒。",
    "top_champions": [
@@ -791,24 +770,24 @@
    ]
   },
   {
-   "slug": "phenomenal-evil",
-   "name_zh": "超凡邪恶",
-   "name_en": "phenomenal evil",
-   "rarity": "gold",
-   "rank": 38,
+   "slug": "blue-barrier",
+   "name_zh": "蓝色屏障",
+   "name_en": "blue barrier",
+   "rarity": "silver",
+   "rank": 37,
    "grade": "S-",
-   "pick_rate": 26.2,
-   "icon": "https://arammayhem.com/augments/Phenomenal_Evil_mayhem_augment.webp",
-   "effect": "在你用技能命中敌人时永久获得 1法术强度 。 如果是作为你的第二个强化符文，则自带 40法术强度 。",
+   "pick_rate": 11.4,
+   "icon": "https://arammayhem.com/augments/blue-barrier.webp",
+   "effect": "每次施放技能都会根据该技能的法力消耗获得护盾。",
    "top_champions": [
-    "邪恶小法师",
+    "符文法师",
+    "虚空行者",
+    "冰晶凤凰",
     "魔蛇之拥",
-    "异画师",
-    "含羞蓓蕾",
-    "爆破鬼才"
+    "琴瑟仙女"
    ],
    "tags": [
-    "法强"
+    "治疗护盾"
    ]
   },
   {
@@ -816,21 +795,40 @@
    "name_zh": "任务：沃格勒特的巫师帽",
    "name_en": "quest: wooglet's witchcap",
    "rarity": "prismatic",
-   "rank": 39,
+   "rank": 38,
    "grade": "S-",
-   "pick_rate": 19.55,
+   "pick_rate": 19.48,
    "icon": "https://arammayhem.com/augments/Quest_Wooglets_Witchcap_mayhem_augment.webp",
    "effect": "即刻：获得【无用大棒】。 需求：持有【灭世者的死亡之帽】和【中娅沙漏】。 奖励：获得【沃格勒特的巫师帽】。",
    "top_champions": [
     "发条魔灵",
     "离群之刺",
-    "暮光星灵",
     "蜘蛛女皇",
-    "沙漠皇帝"
+    "奥术先驱",
+    "灰烬驱魔人"
    ],
    "tags": [
     "任务"
    ]
+  },
+  {
+   "slug": "upgrade-immolate",
+   "name_zh": "升级：献祭",
+   "name_en": "upgrade immolate",
+   "rarity": "silver",
+   "rank": 39,
+   "grade": "S-",
+   "pick_rate": 12.87,
+   "icon": "https://arammayhem.com/augments/Upgrade_Immolate_mayhem_augment.webp",
+   "effect": "【璀璨回响】 和 【日炎圣盾】 的【献祭】每影响一个目标，就提供 12金币 。另外获得 250金币 。",
+   "top_champions": [
+    "祖安狂人",
+    "殇之木乃伊",
+    "山隐之焰",
+    "暮光之眼",
+    "镕铁少女"
+   ],
+   "tags": []
   },
   {
    "slug": "goredrink",
@@ -839,69 +837,49 @@
    "rarity": "silver",
    "rank": 40,
    "grade": "S-",
-   "pick_rate": 34.03,
+   "pick_rate": 34.07,
    "icon": "https://arammayhem.com/augments/Goredrink_mayhem_augment.webp",
    "effect": "获得 15%全能吸血 。",
    "top_champions": [
     "祖安怒兽",
-    "解脱者",
+    "魔蛇之拥",
     "灵罗娃娃",
-    "暗裔剑魔",
-    "狂战士"
+    "解脱者",
+    "铁铠冥魂"
    ],
    "tags": [
     "吸血"
    ]
   },
   {
-   "slug": "infernal-conduit",
-   "name_zh": "炼狱导管",
-   "name_en": "infernal conduit",
-   "rarity": "prismatic",
+   "slug": "phenomenal-evil",
+   "name_zh": "超凡邪恶",
+   "name_en": "phenomenal evil",
+   "rarity": "gold",
    "rank": 41,
    "grade": "S-",
-   "pick_rate": 21.94,
-   "icon": "https://arammayhem.com/augments/Infernal_Conduit_mayhem_augment.webp",
-   "effect": "你的技能会施加一层可无限叠加的 灼烧 ，在3秒的持续时间里每秒造成 2 – 20 (基于等级) (+ 2.8%额外AD) (+ 1.2% AP) 魔法伤害 。 你的所有 灼烧 效果会在对敌方英雄造成伤害时使你的各基础技能的冷却时间缩短0.08秒。",
-   "top_champions": [
-    "虚空先知",
-    "复仇焰魂",
-    "含羞蓓蕾",
-    "荆棘之兴",
-    "大发明家"
-   ],
-   "tags": [
-    "法强",
-    "技能急速"
-   ]
-  },
-  {
-   "slug": "stackosaurusrex",
-   "name_zh": "叠角龙",
-   "name_en": "stackosaurus rex",
-   "rarity": "silver",
-   "rank": 42,
-   "grade": "S-",
-   "pick_rate": 6.25,
-   "icon": "https://arammayhem.com/augments/Stackosaurus_Rex_mayhem_augment.webp",
-   "effect": "在你获得一个技能的永久 层数 时，额外获得更多层数！",
+   "pick_rate": 26.14,
+   "icon": "https://arammayhem.com/augments/Phenomenal_Evil_mayhem_augment.webp",
+   "effect": "在你用技能命中敌人时永久获得 1法术强度 。 如果是作为你的第二个强化符文，则自带 40法术强度 。",
    "top_champions": [
     "邪恶小法师",
-    "涤魂圣枪",
-    "沙漠死神",
-    "铸星龙王",
-    "炽炎雏龙"
+    "魔蛇之拥",
+    "含羞蓓蕾",
+    "爆破鬼才",
+    "堕落天使"
    ],
-   "tags": []
+   "tags": [
+    "法强"
+   ]
   },
   {
    "slug": "zealot",
    "name_zh": "狂热者",
    "name_en": "zealot",
    "rarity": "silver",
-   "rank": 43,
+   "rank": 42,
    "grade": "S-",
-   "pick_rate": 29.81,
+   "pick_rate": 29.75,
    "icon": "https://arammayhem.com/augments/Zealot_mayhem_augment.webp",
    "effect": "获得 25%暴击率 （+0.05%AP） 和 35%攻击速度 （+0.05%AP）",
    "top_champions": [
@@ -917,35 +895,13 @@
    ]
   },
   {
-   "slug": "jeweled-bracelet",
-   "name_zh": "珠光手镯",
-   "name_en": "jeweled bracelet",
-   "rarity": "gold",
-   "rank": 44,
-   "grade": "S-",
-   "pick_rate": 30.37,
-   "icon": "https://arammayhem.com/augments/jeweled-bracelet.webp",
-   "effect": "你的终极技能现在可以暴击。",
-   "top_champions": [
-    "荣耀行刑官",
-    "圣枪游侠",
-    "刀锋之影",
-    "皮城女警",
-    "影哨"
-   ],
-   "tags": [
-    "暴击",
-    "大招"
-   ]
-  },
-  {
    "slug": "clown-college",
    "name_zh": "小丑学院",
    "name_en": "clown college",
    "rarity": "prismatic",
-   "rank": 45,
+   "rank": 43,
    "grade": "S-",
-   "pick_rate": 27.59,
+   "pick_rate": 27.39,
    "icon": "https://arammayhem.com/augments/Clown_College_mayhem_augment.webp",
    "effect": "获得召唤师技能 欺诈魔术 ：隐身最多3秒，并在0.125秒延迟后闪现到400单位内的目标位置。你的下一次普通攻击造成 100 （+150%额外AD） （+55%AP） 额外物理伤害 。 获得 背刺 被动：你的普通攻击从背后攻击敌人时，造成 20-35(基于等级) （+50%额外AD） （+35%AP） 额外物理伤害 。 在你阵亡时，生成一个爆炸盒子来对附近的敌人们造成 25%最大生命值 的 真实伤害 和 1秒的恐惧 。",
    "top_champions": [
@@ -963,39 +919,64 @@
    ]
   },
   {
-   "slug": "upgrade-immolate",
-   "name_zh": "升级：献祭",
-   "name_en": "upgrade immolate",
-   "rarity": "silver",
-   "rank": 46,
-   "grade": "A+",
-   "pick_rate": 12.79,
-   "icon": "https://arammayhem.com/augments/Upgrade_Immolate_mayhem_augment.webp",
-   "effect": "【璀璨回响】 和 【日炎圣盾】 的【献祭】每影响一个目标，就提供 12金币 。另外获得 250金币 。",
+   "slug": "infernal-conduit",
+   "name_zh": "炼狱导管",
+   "name_en": "infernal conduit",
+   "rarity": "prismatic",
+   "rank": 44,
+   "grade": "S-",
+   "pick_rate": 21.86,
+   "icon": "https://arammayhem.com/augments/Infernal_Conduit_mayhem_augment.webp",
+   "effect": "你的技能会施加一层可无限叠加的 灼烧 ，在3秒的持续时间里每秒造成 2 – 20 (基于等级) (+ 2.8%额外AD) (+ 1.2% AP) 魔法伤害 。 你的所有 灼烧 效果会在对敌方英雄造成伤害时使你的各基础技能的冷却时间缩短0.08秒。",
    "top_champions": [
-    "暮光之眼",
-    "殇之木乃伊",
-    "山隐之焰",
-    "镕铁少女",
-    "披甲龙龟"
+    "虚空先知",
+    "复仇焰魂",
+    "含羞蓓蕾",
+    "荆棘之兴",
+    "异画师"
    ],
-   "tags": []
+   "tags": [
+    "法强",
+    "技能急速"
+   ]
+  },
+  {
+   "slug": "jeweled-bracelet",
+   "name_zh": "珠光手镯",
+   "name_en": "jeweled bracelet",
+   "rarity": "gold",
+   "rank": 45,
+   "grade": "S-",
+   "pick_rate": 30.51,
+   "icon": "https://arammayhem.com/augments/jeweled-bracelet.webp",
+   "effect": "你的终极技能现在可以暴击。",
+   "top_champions": [
+    "荣耀行刑官",
+    "圣枪游侠",
+    "皮城女警",
+    "刀锋之影",
+    "海洋之灾"
+   ],
+   "tags": [
+    "暴击",
+    "大招"
+   ]
   },
   {
    "slug": "wee-woo-wee-woo",
    "name_zh": "喂呜喂呜",
    "name_en": "wee woo wee woo",
    "rarity": "gold",
-   "rank": 47,
+   "rank": 46,
    "grade": "A+",
-   "pick_rate": 2.56,
+   "pick_rate": 2.55,
    "icon": "https://arammayhem.com/augments/Wee_Woo_Wee_Woo_mayhem_augment.webp",
    "effect": "在朝着低生命值的友军移动时，获得 移动速度 。你的 治疗 和 护盾 获得提升，基于你目标的低生命值程度。",
    "top_champions": [
-    "众星之子",
     "仙灵女巫",
+    "众星之子",
     "翠神",
-    "琴瑟仙女",
+    "魔法猫咪",
     "唤潮鲛姬"
    ],
    "tags": [
@@ -1005,63 +986,40 @@
    ]
   },
   {
-   "slug": "adapt",
-   "name_zh": "物理转魔法",
-   "name_en": "adapt",
+   "slug": "stackosaurusrex",
+   "name_zh": "叠角龙",
+   "name_en": "stackosaurus rex",
    "rarity": "silver",
-   "rank": 48,
+   "rank": 47,
    "grade": "A+",
-   "pick_rate": 37.81,
-   "icon": "https://arammayhem.com/augments/ADAPt_mayhem_augment.webp",
-   "effect": "将 额外攻击力 转化为 法术强度 ，并获得 15%法术强度 。",
+   "pick_rate": 6.27,
+   "icon": "https://arammayhem.com/augments/Stackosaurus_Rex_mayhem_augment.webp",
+   "effect": "在你获得一个技能的永久 层数 时，额外获得更多层数！",
    "top_champions": [
-    "猩红收割者",
-    "奥术先驱",
-    "暗黑元首",
-    "痛苦之拥",
-    "离群之刺"
+    "邪恶小法师",
+    "涤魂圣枪",
+    "虚空恐惧",
+    "沙漠死神",
+    "铸星龙王"
    ],
-   "tags": [
-    "法强"
-   ]
-  },
-  {
-   "slug": "upgrade-infinity-edge",
-   "name_zh": "升级：无尽之刃",
-   "name_en": "upgrade infinity edge",
-   "rarity": "gold",
-   "rank": 49,
-   "grade": "A+",
-   "pick_rate": 32.35,
-   "icon": "https://arammayhem.com/augments/Upgrade_Infinity_Edge_mayhem_augment.webp",
-   "effect": "获得 25%暴击几率 和 500金币 。 装备【无尽之刃】后，你的暴击会随机造成 额外暴击伤害 ，最高可至你暴击几率的50%。",
-   "top_champions": [
-    "残月之肃",
-    "戏命师",
-    "不破之誓",
-    "暴走萝莉",
-    "德玛西亚之翼"
-   ],
-   "tags": [
-    "暴击"
-   ]
+   "tags": []
   },
   {
    "slug": "slime-time",
    "name_zh": "史莱姆时间",
    "name_en": "slime time",
    "rarity": "silver",
-   "rank": 50,
+   "rank": 48,
    "grade": "A+",
-   "pick_rate": 9.78,
+   "pick_rate": 9.7,
    "icon": "https://arammayhem.com/augments/slime-time.webp",
    "effect": "每隔几秒自动喷出粘液，对附近敌人造成魔法伤害；命中英雄后留下液团，走上去可回复生命值。",
    "top_champions": [
     "生化魔人",
-    "暮光之眼",
-    "虚空遁地兽",
     "祖安狂人",
-    "北地之怒"
+    "镕铁少女",
+    "圣锤之毅",
+    "暮光之眼"
    ],
    "tags": [
     "法强",
@@ -1070,21 +1028,42 @@
    ]
   },
   {
-   "slug": "forged-by-the-master",
-   "name_zh": "大师铸就",
-   "name_en": "forged by the master",
+   "slug": "adapt",
+   "name_zh": "物理转魔法",
+   "name_en": "adapt",
    "rarity": "silver",
-   "rank": 51,
+   "rank": 49,
    "grade": "A+",
-   "pick_rate": 30.28,
-   "icon": "https://arammayhem.com/augments/Forged_By_The_Master_mayhem_augment.webp",
-   "effect": "使你的装备和强化符文伤害提升 若干 。",
+   "pick_rate": 37.96,
+   "icon": "https://arammayhem.com/augments/ADAPt_mayhem_augment.webp",
+   "effect": "将 额外攻击力 转化为 法术强度 ，并获得 15%法术强度 。",
    "top_champions": [
-    "虚空之眼",
-    "复仇焰魂",
-    "蜘蛛女皇",
-    "赏金猎人",
-    "暮光之眼"
+    "猩红收割者",
+    "奥术先驱",
+    "暗黑元首",
+    "离群之刺",
+    "痛苦之拥"
+   ],
+   "tags": [
+    "法强"
+   ]
+  },
+  {
+   "slug": "sonata",
+   "name_zh": "咏叹奏鸣",
+   "name_en": "sonata",
+   "rarity": "gold",
+   "rank": 50,
+   "grade": "A+",
+   "pick_rate": 3.66,
+   "icon": "https://arammayhem.com/augments/Sonata_mayhem_augment.webp",
+   "effect": "每10秒交替 自动施放 【坚毅咏叹调】 和 【迅捷奏鸣曲】",
+   "top_champions": [
+    "琴瑟仙女",
+    "仙灵女巫",
+    "魔法猫咪",
+    "风暴之怒",
+    "唤潮鲛姬"
    ],
    "tags": []
   },
@@ -1093,42 +1072,61 @@
    "name_zh": "会心防御",
    "name_en": "tank it or leave it",
    "rarity": "silver",
-   "rank": 52,
+   "rank": 51,
    "grade": "A+",
-   "pick_rate": 17.98,
+   "pick_rate": 18.08,
    "icon": "https://arammayhem.com/augments/Tank_It_Or_Leave_It_mayhem_augment.webp",
    "effect": "你可以使用你的暴击几率(最大50%几率)来进行 会心防御 ，使你有一定几率来使所受伤害降低20%。获得25%暴击几率。",
    "top_champions": [
-    "封魔剑魂",
     "疾风剑豪",
+    "封魔剑魂",
+    "法外狂徒",
     "残月之肃",
-    "逆羽",
-    "祖安花火"
+    "不破之誓"
    ],
    "tags": [
     "暴击"
    ]
   },
   {
-   "slug": "deft",
-   "name_zh": "灵巧",
-   "name_en": "deft",
+   "slug": "upgrade-infinity-edge",
+   "name_zh": "升级：无尽之刃",
+   "name_en": "upgrade infinity edge",
+   "rarity": "gold",
+   "rank": 52,
+   "grade": "A+",
+   "pick_rate": 32.2,
+   "icon": "https://arammayhem.com/augments/Upgrade_Infinity_Edge_mayhem_augment.webp",
+   "effect": "获得 25%暴击几率 和 500金币 。 装备【无尽之刃】后，你的暴击会随机造成 额外暴击伤害 ，最高可至你暴击几率的50%。",
+   "top_champions": [
+    "残月之肃",
+    "戏命师",
+    "不破之誓",
+    "德玛西亚之翼",
+    "逆羽"
+   ],
+   "tags": [
+    "暴击"
+   ]
+  },
+  {
+   "slug": "forged-by-the-master",
+   "name_zh": "大师铸就",
+   "name_en": "forged by the master",
    "rarity": "silver",
    "rank": 53,
    "grade": "A+",
-   "pick_rate": 27.22,
-   "icon": "https://arammayhem.com/augments/Deft_mayhem_augment.webp",
-   "effect": "获得60% 攻击速度 。",
+   "pick_rate": 30.12,
+   "icon": "https://arammayhem.com/augments/Forged_By_The_Master_mayhem_augment.webp",
+   "effect": "使你的装备和强化符文伤害提升 若干 。",
    "top_champions": [
-    "麦林炮手",
-    "不破之誓",
-    "暴走萝莉",
-    "暗夜猎手",
-    "瘟疫之源"
+    "牧魂人",
+    "复仇焰魂",
+    "虚空先知",
+    "流光镜影",
+    "赏金猎人"
    ],
-   "tags": [
-    "攻速"
-   ]
+   "tags": []
   },
   {
    "slug": "purist-caster",
@@ -1137,7 +1135,7 @@
    "rarity": "silver",
    "rank": 54,
    "grade": "A+",
-   "pick_rate": 40.54,
+   "pick_rate": 40.76,
    "icon": "https://arammayhem.com/augments/Purist_-_Caster_mayhem_augment.webp",
    "effect": "获得10%冷却减缩，你的所有攻速转换为技能急速每 1%攻速 转换为0.65技能急速",
    "top_champions": [
@@ -1153,103 +1151,24 @@
    ]
   },
   {
-   "slug": "escapade",
-   "name_zh": "魔法转物理",
-   "name_en": "escapade",
+   "slug": "deft",
+   "name_zh": "灵巧",
+   "name_en": "deft",
    "rarity": "silver",
    "rank": 55,
    "grade": "A+",
-   "pick_rate": 21.49,
-   "icon": "https://arammayhem.com/augments/escAPADe_mayhem_augment.webp",
-   "effect": "将 法术强度 转化为 额外攻击力 ，并获得 15%攻击力 。",
+   "pick_rate": 27.08,
+   "icon": "https://arammayhem.com/augments/Deft_mayhem_augment.webp",
+   "effect": "获得60% 攻击速度 。",
    "top_champions": [
-    "虚空掠夺者",
-    "傲之追猎者",
-    "未来守护者",
-    "元素女皇",
-    "不屈之枪"
+    "麦林炮手",
+    "不破之誓",
+    "暴走萝莉",
+    "暗夜猎手",
+    "瘟疫之源"
    ],
    "tags": [
-    "法强"
-   ]
-  },
-  {
-   "slug": "sonata",
-   "name_zh": "咏叹奏鸣",
-   "name_en": "sonata",
-   "rarity": "gold",
-   "rank": 56,
-   "grade": "A+",
-   "pick_rate": 3.62,
-   "icon": "https://arammayhem.com/augments/Sonata_mayhem_augment.webp",
-   "effect": "每10秒交替 自动施放 【坚毅咏叹调】 和 【迅捷奏鸣曲】",
-   "top_champions": [
-    "琴瑟仙女",
-    "仙灵女巫",
-    "魔法猫咪",
-    "唤潮鲛姬",
-    "风暴之怒"
-   ],
-   "tags": []
-  },
-  {
-   "slug": "upgrade-stormsurge",
-   "name_zh": "升级：风暴狂涌",
-   "name_en": "upgrade stormsurge",
-   "rarity": "gold",
-   "rank": 57,
-   "grade": "A+",
-   "pick_rate": 30.41,
-   "icon": "https://arammayhem.com/augments/upgrade-stormsurge.webp",
-   "effect": "风暴狂涌施加风啸时，风啸会在一片区域内引爆，造成额外伤害，并给敌人施加第二个风啸标记。",
-   "top_champions": [
-    "痛苦之拥",
-    "诡术妖姬",
-    "灰烬驱魔人",
-    "离群之刺",
-    "暮光星灵"
-   ],
-   "tags": []
-  },
-  {
-   "slug": "donation",
-   "name_zh": "捐赠",
-   "name_en": "donation",
-   "rarity": "gold",
-   "rank": 58,
-   "grade": "A+",
-   "pick_rate": 21.68,
-   "icon": "https://arammayhem.com/augments/Donation_mayhem_augment.webp",
-   "effect": "获得 2500金币 。",
-   "top_champions": [
-    "虚空掠夺者",
-    "荣耀行刑官",
-    "残月之肃",
-    "铁血狼母",
-    "影流之主"
-   ],
-   "tags": []
-  },
-  {
-   "slug": "upgrade-deaths-dance",
-   "name_zh": "升级：死亡之舞",
-   "name_en": "upgrade death's dance",
-   "rarity": "silver",
-   "rank": 59,
-   "grade": "A+",
-   "pick_rate": 23.65,
-   "icon": "https://arammayhem.com/augments/Upgrade_Death's_Dance_mayhem_augment.webp",
-   "effect": "升级【死亡之舞】。获得 250金币 。所受伤害的40%/15%会在3秒内持续扣除。参与击杀时，立即回复相当于125%额外攻击力的生命值。",
-   "top_champions": [
-    "封魔剑魂",
-    "刀锋舞者",
-    "铁血狼母",
-    "无双剑姬",
-    "不落魔锋"
-   ],
-   "tags": [
-    "坦克",
-    "治疗护盾"
+    "攻速"
    ]
   },
   {
@@ -1257,9 +1176,9 @@
    "name_zh": "灵魄炸弹",
    "name_en": "spirit bomb",
    "rarity": "prismatic",
-   "rank": 60,
+   "rank": 56,
    "grade": "A+",
-   "pick_rate": 4.46,
+   "pick_rate": 4.56,
    "icon": "https://arammayhem.com/augments/Spirit_Bomb_mayhem_augment.webp",
    "effect": "为友方英雄提供 治疗 和 护盾 时会为你积攒一颗【灵魄炸弹】。在满层时，投掷该炸弹至 生命值最低的那个友军 ，从而对其和附近友军们提供 治疗 和 护盾 。",
    "top_champions": [
@@ -1275,65 +1194,61 @@
    ]
   },
   {
-   "slug": "sap-magic",
-   "name_zh": "吸元秘术",
-   "name_en": "sap magic",
+   "slug": "upgrade-stormsurge",
+   "name_zh": "升级：风暴狂涌",
+   "name_en": "upgrade stormsurge",
    "rarity": "gold",
-   "rank": 61,
+   "rank": 57,
    "grade": "A+",
-   "pick_rate": 15.53,
-   "icon": "https://arammayhem.com/augments/sap-magic.webp",
-   "effect": "每10秒，你的下一次普攻会造成额外伤害并治疗你。",
+   "pick_rate": 30.55,
+   "icon": "https://arammayhem.com/augments/upgrade-stormsurge.webp",
+   "effect": "风暴狂涌施加风啸时，风啸会在一片区域内引爆，造成额外伤害，并给敌人施加第二个风啸标记。",
    "top_champions": [
-    "暗裔剑魔",
-    "虚空遁地兽",
-    "牧魂人",
-    "纳祖芒荣耀",
-    "海兽祭司"
+    "痛苦之拥",
+    "诡术妖姬",
+    "灰烬驱魔人",
+    "离群之刺",
+    "暮光星灵"
    ],
-   "tags": [
-    "治疗护盾",
-    "普攻"
-   ]
+   "tags": []
   },
   {
-   "slug": "salvation",
-   "name_zh": "拯救",
-   "name_en": "salvation",
-   "rarity": "gold",
-   "rank": 62,
+   "slug": "escapade",
+   "name_zh": "魔法转物理",
+   "name_en": "escapade",
+   "rarity": "silver",
+   "rank": 58,
    "grade": "A+",
-   "pick_rate": 13.04,
-   "icon": "https://arammayhem.com/augments/salvation.webp",
-   "effect": "生命值降低到较低水平时，会击退敌人并治疗友军。",
+   "pick_rate": 21.65,
+   "icon": "https://arammayhem.com/augments/escAPADe_mayhem_augment.webp",
+   "effect": "将 法术强度 转化为 额外攻击力 ，并获得 15%攻击力 。",
    "top_champions": [
-    "众星之子",
-    "血港鬼影",
-    "异画师",
-    "翠神",
-    "琴瑟仙女"
-   ],
-   "tags": [
-    "坦克",
-    "治疗护盾"
-   ]
-  },
-  {
-   "slug": "transmute-chaos",
-   "name_zh": "质变：混沌",
-   "name_en": "transmute: chaos",
-   "rarity": "prismatic",
-   "rank": 63,
-   "grade": "A+",
-   "pick_rate": 29.75,
-   "icon": "https://arammayhem.com/augments/Transmute_Chaos_mayhem_augment.webp",
-   "effect": "获得2个随机的强化符文。",
-   "top_champions": [
+    "虚空掠夺者",
     "未来守护者",
-    "暮光星灵",
-    "时光守护者",
+    "元素女皇",
+    "不屈之枪",
+    "英勇投弹手"
+   ],
+   "tags": [
+    "法强"
+   ]
+  },
+  {
+   "slug": "donation",
+   "name_zh": "捐赠",
+   "name_en": "donation",
+   "rarity": "gold",
+   "rank": 59,
+   "grade": "A+",
+   "pick_rate": 21.54,
+   "icon": "https://arammayhem.com/augments/Donation_mayhem_augment.webp",
+   "effect": "获得 2500金币 。",
+   "top_champions": [
+    "元素女皇",
+    "虚空掠夺者",
+    "荣耀行刑官",
     "刀锋之影",
-    "山隐之焰"
+    "残月之肃"
    ],
    "tags": []
   },
@@ -1342,9 +1257,9 @@
    "name_zh": "易损",
    "name_en": "vulnerability",
    "rarity": "gold",
-   "rank": 64,
+   "rank": 60,
    "grade": "A+",
-   "pick_rate": 25.81,
+   "pick_rate": 25.71,
    "icon": "https://arammayhem.com/augments/Vulnerability_mayhem_augment.webp",
    "effect": "你的装备效果和持续伤害效果可以暴击来造成40%额外伤害。获得20%暴击几率。",
    "top_champions": [
@@ -1359,40 +1274,84 @@
    ]
   },
   {
-   "slug": "hand-of-baron",
-   "name_zh": "男爵之手",
-   "name_en": "hand of baron",
-   "rarity": "prismatic",
-   "rank": 65,
+   "slug": "sap-magic",
+   "name_zh": "吸元秘术",
+   "name_en": "sap magic",
+   "rarity": "gold",
+   "rank": 61,
    "grade": "A+",
-   "pick_rate": 4.78,
-   "icon": "https://arammayhem.com/augments/Hand_of_Baron_mayhem_augment.webp",
-   "effect": "获得 33%适应之力 ，附近友方小兵都获得极大增强。",
+   "pick_rate": 15.62,
+   "icon": "https://arammayhem.com/augments/sap-magic.webp",
+   "effect": "每10秒，你的下一次普攻会造成额外伤害并治疗你。",
    "top_champions": [
-    "奥术先驱",
-    "异画师",
-    "远古巫灵",
-    "虚空之眼",
-    "符文法师"
+    "暗裔剑魔",
+    "虚空遁地兽",
+    "纳祖芒荣耀",
+    "暴怒骑士",
+    "海兽祭司"
+   ],
+   "tags": [
+    "治疗护盾",
+    "普攻"
+   ]
+  },
+  {
+   "slug": "transmute-chaos",
+   "name_zh": "质变：混沌",
+   "name_en": "transmute: chaos",
+   "rarity": "prismatic",
+   "rank": 62,
+   "grade": "A+",
+   "pick_rate": 29.77,
+   "icon": "https://arammayhem.com/augments/Transmute_Chaos_mayhem_augment.webp",
+   "effect": "获得2个随机的强化符文。",
+   "top_champions": [
+    "未来守护者",
+    "疾风剑豪",
+    "刀锋之影",
+    "虚空先知",
+    "山隐之焰"
    ],
    "tags": []
+  },
+  {
+   "slug": "upgrade-deaths-dance",
+   "name_zh": "升级：死亡之舞",
+   "name_en": "upgrade death's dance",
+   "rarity": "silver",
+   "rank": 63,
+   "grade": "A+",
+   "pick_rate": 23.65,
+   "icon": "https://arammayhem.com/augments/Upgrade_Death's_Dance_mayhem_augment.webp",
+   "effect": "升级【死亡之舞】。获得 250金币 。所受伤害的40%/15%会在3秒内持续扣除。参与击杀时，立即回复相当于125%额外攻击力的生命值。",
+   "top_champions": [
+    "封魔剑魂",
+    "暗裔剑魔",
+    "刀锋舞者",
+    "铁血狼母",
+    "无双剑姬"
+   ],
+   "tags": [
+    "坦克",
+    "治疗护盾"
+   ]
   },
   {
    "slug": "swift-and-safe",
    "name_zh": "快中求稳",
    "name_en": "swift and safe",
    "rarity": "silver",
-   "rank": 66,
+   "rank": 64,
    "grade": "A+",
-   "pick_rate": 11.05,
+   "pick_rate": 11.0,
    "icon": "https://arammayhem.com/augments/Swift_and_Safe_mayhem_augment.webp",
    "effect": "在冲刺或闪烁后，获得持续2秒的 65-290(基于等级) (+65% 额外AD) (+26% AP) 护盾值 。 (5秒冷却时间)",
    "top_champions": [
     "复仇之矛",
     "铁血狼母",
-    "放逐之刃",
-    "诡术妖姬",
-    "潮汐海灵"
+    "虚空行者",
+    "潮汐海灵",
+    "刀锋舞者"
    ],
    "tags": [
     "技能急速",
@@ -1400,64 +1359,43 @@
    ]
   },
   {
-   "slug": "flow-of-spirit",
-   "name_zh": "灵魂乐流",
-   "name_en": "flow of spirit",
-   "rarity": "silver",
-   "rank": 67,
-   "grade": "A+",
-   "pick_rate": 14.5,
-   "icon": "https://arammayhem.com/augments/flow-of-spirit.webp",
-   "effect": "使用指定技能会获得可叠加的攻击速度。",
-   "top_champions": [
-    "巨魔之王",
-    "沙漠皇帝",
-    "刀锋舞者",
-    "暗夜猎手",
-    "战争女神"
-   ],
-   "tags": [
-    "攻速"
-   ]
-  },
-  {
-   "slug": "lich-brain",
-   "name_zh": "巫妖大脑",
-   "name_en": "lich brain",
-   "rarity": "silver",
-   "rank": 68,
-   "grade": "A+",
-   "pick_rate": 20.25,
-   "icon": "https://arammayhem.com/augments/lich-brain.webp",
-   "effect": "根据额外生命值获得法术强度。",
-   "top_champions": [
-    "诺克萨斯统领",
-    "铁铠冥魂",
-    "猩红收割者",
-    "河流之王",
-    "正义巨像"
-   ],
-   "tags": [
-    "法强",
-    "坦克"
-   ]
-  },
-  {
-   "slug": "scopier-weapons",
-   "name_zh": "更万用的瞄准镜",
-   "name_en": "scopier weapons",
+   "slug": "salvation",
+   "name_zh": "拯救",
+   "name_en": "salvation",
    "rarity": "gold",
-   "rank": 69,
+   "rank": 65,
    "grade": "A+",
-   "pick_rate": 26.89,
-   "icon": "https://arammayhem.com/augments/Scopier_Weapons_mayhem_augment.webp",
-   "effect": "获得200攻击距离，如果你是远程英雄则降低至100攻击距离。",
+   "pick_rate": 13.21,
+   "icon": "https://arammayhem.com/augments/salvation.webp",
+   "effect": "生命值降低到较低水平时，会击退敌人并治疗友军。",
    "top_champions": [
-    "永猎双子",
-    "涤魂圣枪",
-    "正义天使",
-    "复仇之矛",
-    "暗夜猎手"
+    "众星之子",
+    "明烛",
+    "仙灵女巫",
+    "翠神",
+    "琴瑟仙女"
+   ],
+   "tags": [
+    "坦克",
+    "治疗护盾"
+   ]
+  },
+  {
+   "slug": "hand-of-baron",
+   "name_zh": "男爵之手",
+   "name_en": "hand of baron",
+   "rarity": "prismatic",
+   "rank": 66,
+   "grade": "A+",
+   "pick_rate": 4.83,
+   "icon": "https://arammayhem.com/augments/Hand_of_Baron_mayhem_augment.webp",
+   "effect": "获得 33%适应之力 ，附近友方小兵都获得极大增强。",
+   "top_champions": [
+    "虚空之眼",
+    "远古巫灵",
+    "符文法师",
+    "魔蛇之拥",
+    "炽炎雏龙"
    ],
    "tags": []
   },
@@ -1466,9 +1404,9 @@
    "name_zh": "吞噬灵魂",
    "name_en": "soul eater",
    "rarity": "gold",
-   "rank": 70,
+   "rank": 67,
    "grade": "A+",
-   "pick_rate": 7.75,
+   "pick_rate": 7.77,
    "icon": "https://arammayhem.com/augments/Soul_Eater_mayhem_augment.webp",
    "effect": "定身 一个敌方英雄会获得 20最大生命值 26.22 版本改动 定身敌方英雄时，每层提供的最大生命值从 20 提高至 30。 26.22 官方公告",
    "top_champions": [
@@ -1483,13 +1421,34 @@
    ]
   },
   {
+   "slug": "flow-of-spirit",
+   "name_zh": "灵魂乐流",
+   "name_en": "flow of spirit",
+   "rarity": "silver",
+   "rank": 68,
+   "grade": "A+",
+   "pick_rate": 14.42,
+   "icon": "https://arammayhem.com/augments/flow-of-spirit.webp",
+   "effect": "使用指定技能会获得可叠加的攻击速度。",
+   "top_champions": [
+    "巨魔之王",
+    "沙漠皇帝",
+    "刀锋舞者",
+    "暗夜猎手",
+    "战争女神"
+   ],
+   "tags": [
+    "攻速"
+   ]
+  },
+  {
    "slug": "circle-of-death",
    "name_zh": "死亡之环",
    "name_en": "circle of death",
    "rarity": "prismatic",
-   "rank": 71,
+   "rank": 69,
    "grade": "A+",
-   "pick_rate": 9.87,
+   "pick_rate": 9.9,
    "icon": "https://arammayhem.com/augments/Circle_of_Death_mayhem_augment.webp",
    "effect": "你造成的 治疗效果 和 生命回复效果 会对相距最近的那个敌方英雄造成 70%该治疗数额的魔法伤害 。",
    "top_champions": [
@@ -1505,21 +1464,43 @@
    ]
   },
   {
+   "slug": "lich-brain",
+   "name_zh": "巫妖大脑",
+   "name_en": "lich brain",
+   "rarity": "silver",
+   "rank": 70,
+   "grade": "A+",
+   "pick_rate": 20.32,
+   "icon": "https://arammayhem.com/augments/lich-brain.webp",
+   "effect": "根据额外生命值获得法术强度。",
+   "top_champions": [
+    "诺克萨斯统领",
+    "铁铠冥魂",
+    "皎月女神",
+    "猩红收割者",
+    "河流之王"
+   ],
+   "tags": [
+    "法强",
+    "坦克"
+   ]
+  },
+  {
    "slug": "twin-fire",
    "name_zh": "双生火焰",
    "name_en": "twin fire",
    "rarity": "silver",
-   "rank": 72,
+   "rank": 71,
    "grade": "A+",
    "pick_rate": 31.39,
    "icon": "https://arammayhem.com/augments/Twin_Fire_mayhem_augment.webp",
    "effect": "技能会发射1-4个飞弹(基于暴击率)，每个飞弹造成 10-30(基于等级)( +7%额外攻击力 +7%法术强度 )魔法伤害 ，获得 25%暴击几率",
    "top_champions": [
     "爆破鬼才",
-    "荆棘之兴",
     "大发明家",
+    "荆棘之兴",
     "流光镜影",
-    "虚空之眼"
+    "复仇焰魂"
    ],
    "tags": [
     "暴击",
@@ -1527,34 +1508,32 @@
    ]
   },
   {
-   "slug": "mind-to-matter",
-   "name_zh": "由心及物",
-   "name_en": "mind to matter",
-   "rarity": "silver",
-   "rank": 73,
-   "grade": "A",
-   "pick_rate": 15.69,
-   "icon": "https://arammayhem.com/augments/Mind_to_Matter_mayhem_augment.webp",
-   "effect": "使你的 最大生命值 提升，数额相当于你一半的 法力值 。",
+   "slug": "scopier-weapons",
+   "name_zh": "更万用的瞄准镜",
+   "name_en": "scopier weapons",
+   "rarity": "gold",
+   "rank": 72,
+   "grade": "A+",
+   "pick_rate": 26.73,
+   "icon": "https://arammayhem.com/augments/Scopier_Weapons_mayhem_augment.webp",
+   "effect": "获得200攻击距离，如果你是远程英雄则降低至100攻击距离。",
    "top_champions": [
-    "符文法师",
-    "虚空行者",
-    "冰晶凤凰",
-    "邪恶小法师",
-    "魔蛇之拥"
+    "永猎双子",
+    "涤魂圣枪",
+    "正义天使",
+    "复仇之矛",
+    "暗夜猎手"
    ],
-   "tags": [
-    "坦克"
-   ]
+   "tags": []
   },
   {
    "slug": "spin-to-win",
    "name_zh": "旋转至胜",
    "name_en": "spin to win",
    "rarity": "silver",
-   "rank": 74,
+   "rank": 73,
    "grade": "A",
-   "pick_rate": 15.75,
+   "pick_rate": 15.79,
    "icon": "https://arammayhem.com/augments/Spin_To_Win_mayhem_augment.webp",
    "effect": "你的旋转类技能获得30技能急速并且多造成30%伤害！",
    "top_champions": [
@@ -1573,19 +1552,40 @@
    "name_zh": "星界躯体",
    "name_en": "celestial body",
    "rarity": "gold",
-   "rank": 75,
+   "rank": 74,
    "grade": "A",
-   "pick_rate": 18.62,
+   "pick_rate": 18.76,
    "icon": "https://arammayhem.com/augments/Celestial_Body_mayhem_augment.webp",
    "effect": "获得 1500 ，但你造成的伤害降低10%。",
    "top_champions": [
     "祖安狂人",
+    "生化魔人",
     "腕豪",
-    "弗雷尔卓德之心",
-    "山隐之焰",
+    "镕铁少女",
     "暮光之眼"
    ],
    "tags": []
+  },
+  {
+   "slug": "mind-to-matter",
+   "name_zh": "由心及物",
+   "name_en": "mind to matter",
+   "rarity": "silver",
+   "rank": 75,
+   "grade": "A",
+   "pick_rate": 15.71,
+   "icon": "https://arammayhem.com/augments/Mind_to_Matter_mayhem_augment.webp",
+   "effect": "使你的 最大生命值 提升，数额相当于你一半的 法力值 。",
+   "top_champions": [
+    "符文法师",
+    "虚空行者",
+    "冰晶凤凰",
+    "众星之子",
+    "魔蛇之拥"
+   ],
+   "tags": [
+    "坦克"
+   ]
   },
   {
    "slug": "upgrade-collector",
@@ -1594,7 +1594,7 @@
    "rarity": "silver",
    "rank": 76,
    "grade": "A",
-   "pick_rate": 29.37,
+   "pick_rate": 29.35,
    "icon": "https://arammayhem.com/augments/Upgrade_Collector_mayhem_augment.webp",
    "effect": "使用【收集者】的被动处决敌人时的处决阈值提升0.5%，并且提供额外 50金币 。 获得 250金币 。",
    "top_champions": [
@@ -1613,15 +1613,15 @@
    "rarity": "silver",
    "rank": 77,
    "grade": "A",
-   "pick_rate": 21.62,
+   "pick_rate": 21.61,
    "icon": "https://arammayhem.com/augments/Leg_Day_mayhem_augment.webp",
    "effect": "获得 50移动速度 和 40%减速抗性 。",
    "top_champions": [
     "炼金术士",
-    "诺克萨斯之手",
-    "血港鬼影",
     "蒸汽机器人",
-    "雪原双子"
+    "诺克萨斯之手",
+    "含羞蓓蕾",
+    "血港鬼影"
    ],
    "tags": [
     "移速"
@@ -1634,15 +1634,15 @@
    "rarity": "gold",
    "rank": 78,
    "grade": "A",
-   "pick_rate": 7.24,
+   "pick_rate": 7.22,
    "icon": "https://arammayhem.com/augments/Outlaw's_Grit_mayhem_augment.webp",
    "effect": "你的冲刺、跳跃、闪烁或传送类技能会为你提供 12点额外护甲 和 12点额外魔法抗性 ，持续15秒，最多可叠加至5层(共提供60点双抗)。当前层数会在状态栏中显示。",
    "top_champions": [
+    "铁血狼母",
     "复仇之矛",
     "放逐之刃",
-    "铁血狼母",
-    "元素女皇",
-    "刀锋舞者"
+    "刀锋舞者",
+    "纳祖芒荣耀"
    ],
    "tags": [
     "坦克"
@@ -1655,7 +1655,7 @@
    "rarity": "prismatic",
    "rank": 79,
    "grade": "A",
-   "pick_rate": 39.75,
+   "pick_rate": 39.85,
    "icon": "https://arammayhem.com/augments/Archmage_mayhem_augment.webp",
    "effect": "施放一个技能会返还另一个随机技能的花费，数额相当于若干%原技能冷却时间。",
    "top_champions": [
@@ -1663,10 +1663,52 @@
     "迅捷斥候",
     "赏金猎人",
     "寒冰射手",
-    "星籁歌姬"
+    "炼金男爵"
    ],
    "tags": [
     "技能急速"
+   ]
+  },
+  {
+   "slug": "erosion",
+   "name_zh": "侵蚀",
+   "name_en": "erosion",
+   "rarity": "silver",
+   "rank": 80,
+   "grade": "A",
+   "pick_rate": 18.94,
+   "icon": "https://arammayhem.com/augments/Erosion_mayhem_augment.webp",
+   "effect": "对敌人造成伤害时会施加一层持续3秒的5% 护甲 和 魔法抗性 击碎效果，至多在6层时击碎30%。",
+   "top_champions": [
+    "虚空先知",
+    "复仇焰魂",
+    "荆棘之兴",
+    "兽灵行者",
+    "魔蛇之拥"
+   ],
+   "tags": [
+    "坦克"
+   ]
+  },
+  {
+   "slug": "first-aid-kit",
+   "name_zh": "急救用具",
+   "name_en": "first-aid kit",
+   "rarity": "silver",
+   "rank": 81,
+   "grade": "A",
+   "pick_rate": 5.2,
+   "icon": "https://arammayhem.com/augments/First-Aid_Kit_mayhem_augment.webp",
+   "effect": "获得 20%治疗和护盾强度 。",
+   "top_champions": [
+    "众星之子",
+    "魔法猫咪",
+    "琴瑟仙女",
+    "唤潮鲛姬",
+    "仙灵女巫"
+   ],
+   "tags": [
+    "治疗护盾"
    ]
   },
   {
@@ -1674,14 +1716,14 @@
    "name_zh": "大腕",
    "name_en": "big shot",
    "rarity": "prismatic",
-   "rank": 80,
+   "rank": 82,
    "grade": "A",
-   "pick_rate": 27.19,
+   "pick_rate": 27.04,
    "icon": "https://arammayhem.com/augments/big-shot.webp",
    "effect": "相当一部分的攻击速度会转换为暴击伤害。",
    "top_champions": [
-    "戏命师",
     "荣耀行刑官",
+    "戏命师",
     "海洋之灾",
     "皮城女警",
     "影哨"
@@ -1696,102 +1738,59 @@
    "name_zh": "巫师式思考",
    "name_en": "witchful thinking",
    "rarity": "silver",
-   "rank": 81,
+   "rank": 83,
    "grade": "A",
-   "pick_rate": 27.55,
+   "pick_rate": 27.58,
    "icon": "https://arammayhem.com/augments/Witchful_Thinking_mayhem_augment.webp",
    "effect": "获得 20-80(基于等级)法术强度 。",
    "top_champions": [
-    "愁云使者",
-    "光辉女郎",
     "狂野女猎手",
     "远古巫灵",
-    "诡术妖姬"
+    "诡术妖姬",
+    "愁云使者",
+    "光辉女郎"
    ],
    "tags": [
     "法强"
    ]
   },
   {
-   "slug": "erosion",
-   "name_zh": "侵蚀",
-   "name_en": "erosion",
+   "slug": "stay-resolute",
+   "name_zh": "保持坚定",
+   "name_en": "stay resolute",
    "rarity": "silver",
-   "rank": 82,
+   "rank": 84,
    "grade": "A",
-   "pick_rate": 18.77,
-   "icon": "https://arammayhem.com/augments/Erosion_mayhem_augment.webp",
-   "effect": "对敌人造成伤害时会施加一层持续3秒的5% 护甲 和 魔法抗性 击碎效果，至多在6层时击碎30%。",
+   "pick_rate": 7.64,
+   "icon": "https://arammayhem.com/augments/Stay_Resolute_mayhem_augment.webp",
+   "effect": "当【所选技能】技能对敌方英雄造成伤害时，获得若干 护甲 和 魔法抗性 。 26.22 版本改动 每次触发获得的护甲或魔法抗性，在 1–6 级从 1 提高至 2。7–10 级仍为 2，11 级起仍为 3。 26.22 官方公告",
    "top_champions": [
-    "虚空先知",
-    "复仇焰魂",
-    "荆棘之兴",
-    "迅捷斥候",
-    "异画师"
+    "殇之木乃伊",
+    "牛头酋长",
+    "生化魔人",
+    "荒漠屠夫",
+    "战争之影"
    ],
    "tags": [
     "坦克"
    ]
   },
   {
-   "slug": "ocean-soul",
-   "name_zh": "海洋龙魂",
-   "name_en": "ocean soul",
-   "rarity": "silver",
-   "rank": 83,
-   "grade": "A",
-   "pick_rate": 14.34,
-   "icon": "https://arammayhem.com/augments/Ocean_Soul_mayhem_augment.webp",
-   "effect": "获得【海洋龙魂】，在对敌方英雄造成伤害后提供高额的 生命 和 法力 回复。",
-   "top_champions": [
-    "暮光之眼",
-    "奥术先驱",
-    "爆破鬼才",
-    "异画师",
-    "星籁歌姬"
-   ],
-   "tags": [
-    "治疗护盾"
-   ]
-  },
-  {
-   "slug": "magic-missile",
-   "name_zh": "魔法飞弹",
-   "name_en": "magic missile",
-   "rarity": "gold",
-   "rank": 84,
-   "grade": "A",
-   "pick_rate": 21.86,
-   "icon": "https://arammayhem.com/augments/Magic_Missile_mayhem_augment.webp",
-   "effect": "用一个技能造成伤害时，会对每个被命中的敌人发射3个魔法飞弹，每个魔法飞弹基于飞行距离至多造成 1%最大生命值的真实伤害 。",
-   "top_champions": [
-    "魔蛇之拥",
-    "爆破鬼才",
-    "荆棘之兴",
-    "远古巫灵",
-    "复仇焰魂"
-   ],
-   "tags": [
-    "坦克",
-    "真实伤害"
-   ]
-  },
-  {
-   "slug": "first-aid-kit",
-   "name_zh": "急救用具",
-   "name_en": "first-aid kit",
-   "rarity": "silver",
+   "slug": "group-hug",
+   "name_zh": "一起抱抱",
+   "name_en": "group hug",
+   "rarity": "prismatic",
    "rank": 85,
    "grade": "A",
-   "pick_rate": 5.15,
-   "icon": "https://arammayhem.com/augments/First-Aid_Kit_mayhem_augment.webp",
-   "effect": "获得 20%治疗和护盾强度 。",
+   "pick_rate": 1.73,
+   "icon": "https://arammayhem.com/augments/group-hug.webp",
+   "effect": "你的一个带有治疗或护盾效果的技能，也会为附近友军提供治疗或护盾。",
    "top_champions": [
-    "众星之子",
+    "翠神",
+    "仙灵女巫",
+    "风暴之怒",
     "魔法猫咪",
-    "琴瑟仙女",
-    "唤潮鲛姬",
-    "翠神"
+    "天启者"
    ],
    "tags": [
     "治疗护盾"
@@ -1804,15 +1803,15 @@
    "rarity": "silver",
    "rank": 86,
    "grade": "A",
-   "pick_rate": 43.0,
+   "pick_rate": 42.86,
    "icon": "https://arammayhem.com/augments/ultimate-recursion.webp",
    "effect": "获得50终极技能急速。",
    "top_champions": [
     "黑暗之女",
     "炼金男爵",
     "狂暴之心",
-    "万花通灵",
-    "机械公敌"
+    "寒冰射手",
+    "迅捷斥候"
    ],
    "tags": [
     "技能急速",
@@ -1820,24 +1819,46 @@
    ]
   },
   {
-   "slug": "stay-resolute",
-   "name_zh": "保持坚定",
-   "name_en": "stay resolute",
-   "rarity": "silver",
+   "slug": "magic-missile",
+   "name_zh": "魔法飞弹",
+   "name_en": "magic missile",
+   "rarity": "gold",
    "rank": 87,
    "grade": "A",
-   "pick_rate": 7.6,
-   "icon": "https://arammayhem.com/augments/Stay_Resolute_mayhem_augment.webp",
-   "effect": "当【所选技能】技能对敌方英雄造成伤害时，获得若干 护甲 和 魔法抗性 。 26.22 版本改动 每次触发获得的护甲或魔法抗性，在 1–6 级从 1 提高至 2。7–10 级仍为 2，11 级起仍为 3。 26.22 官方公告",
+   "pick_rate": 21.67,
+   "icon": "https://arammayhem.com/augments/Magic_Missile_mayhem_augment.webp",
+   "effect": "用一个技能造成伤害时，会对每个被命中的敌人发射3个魔法飞弹，每个魔法飞弹基于飞行距离至多造成 1%最大生命值的真实伤害 。",
    "top_champions": [
-    "殇之木乃伊",
-    "牛头酋长",
-    "诺克萨斯之手",
-    "生化魔人",
-    "战争之影"
+    "魔蛇之拥",
+    "爆破鬼才",
+    "荆棘之兴",
+    "异画师",
+    "远古巫灵"
    ],
    "tags": [
-    "坦克"
+    "坦克",
+    "真实伤害"
+   ]
+  },
+  {
+   "slug": "ocean-soul",
+   "name_zh": "海洋龙魂",
+   "name_en": "ocean soul",
+   "rarity": "silver",
+   "rank": 88,
+   "grade": "A",
+   "pick_rate": 14.28,
+   "icon": "https://arammayhem.com/augments/Ocean_Soul_mayhem_augment.webp",
+   "effect": "获得【海洋龙魂】，在对敌方英雄造成伤害后提供高额的 生命 和 法力 回复。",
+   "top_champions": [
+    "光辉女郎",
+    "虚空先知",
+    "诺克萨斯统领",
+    "远古巫灵",
+    "爆破鬼才"
+   ],
+   "tags": [
+    "治疗护盾"
    ]
   },
   {
@@ -1845,9 +1866,9 @@
    "name_zh": "最终形态",
    "name_en": "final form",
    "rarity": "prismatic",
-   "rank": 88,
+   "rank": 89,
    "grade": "A",
-   "pick_rate": 21.93,
+   "pick_rate": 21.79,
    "icon": "https://arammayhem.com/augments/Final_Form_mayhem_augment.webp",
    "effect": "在施放你的终极技能时，获得持续10秒的 50%最大生命值护盾 、 20%全能吸血 和 30%额外移动速度 。(20秒冷却时间)",
    "top_champions": [
@@ -1867,45 +1888,25 @@
    ]
   },
   {
-   "slug": "quest-urfs-champion",
-   "name_zh": "任务：海牛阿福的勇士",
-   "name_en": "quest: urf's champion",
-   "rarity": "prismatic",
-   "rank": 89,
-   "grade": "A",
-   "pick_rate": 15.04,
-   "icon": "https://arammayhem.com/augments/Quest_Urf's_Champion_mayhem_augment.webp",
-   "effect": "需求：参与击杀18次。 奖励：金铲铲",
-   "top_champions": [
-    "残月之肃",
-    "虚空之女",
-    "麦林炮手",
-    "战争女神",
-    "祖安花火"
-   ],
-   "tags": [
-    "任务"
-   ]
-  },
-  {
-   "slug": "group-hug",
-   "name_zh": "一起抱抱",
-   "name_en": "group hug",
-   "rarity": "prismatic",
+   "slug": "sound-barrier",
+   "name_zh": "音之屏障",
+   "name_en": "sound barrier",
+   "rarity": "silver",
    "rank": 90,
    "grade": "A",
-   "pick_rate": 1.74,
-   "icon": "https://arammayhem.com/augments/group-hug.webp",
-   "effect": "你的一个带有治疗或护盾效果的技能，也会为附近友军提供治疗或护盾。",
+   "pick_rate": 2.17,
+   "icon": "https://arammayhem.com/augments/sound-barrier.webp",
+   "effect": "你的护盾会提供移动速度。",
    "top_champions": [
+    "魔法猫咪",
+    "琴瑟仙女",
     "翠神",
     "仙灵女巫",
-    "风暴之怒",
-    "天启者",
-    "魔法猫咪"
+    "风暴之怒"
    ],
    "tags": [
-    "治疗护盾"
+    "治疗护盾",
+    "移速"
    ]
   },
   {
@@ -1915,15 +1916,15 @@
    "rarity": "prismatic",
    "rank": 91,
    "grade": "A",
-   "pick_rate": 26.45,
+   "pick_rate": 26.28,
    "icon": "https://arammayhem.com/augments/Biggest_Snowball_Ever_mayhem_augment.webp",
    "effect": "你的 雪球 获得100技能急速。 你的雪球现在变得 非常大 ，并且可以穿过小兵。它会对敌人造成持续2秒的20% 减速 ， 将他们 击飞 0.75秒，并造成额外 200-350(基于等级) (+100% 额外AD) (+ 60%AP) 伤害 。 如果你没有雪球，则获得一个 雪球 。",
    "top_champions": [
     "暮光星灵",
-    "迷失之牙",
-    "万花通灵",
     "兽灵行者",
-    "冰霜女巫"
+    "冰霜女巫",
+    "雪原双子",
+    "迷失之牙"
    ],
    "tags": [
     "技能急速",
@@ -1931,23 +1932,25 @@
    ]
   },
   {
-   "slug": "omni-soul",
-   "name_zh": "全能龙魂",
-   "name_en": "omni soul",
+   "slug": "quest-urfs-champion",
+   "name_zh": "任务：海牛阿福的勇士",
+   "name_en": "quest: urf's champion",
    "rarity": "prismatic",
    "rank": 92,
    "grade": "A",
-   "pick_rate": 8.98,
-   "icon": "https://arammayhem.com/augments/Omni_Soul_mayhem_augment.webp",
-   "effect": "获得3个随机龙魂。",
+   "pick_rate": 14.96,
+   "icon": "https://arammayhem.com/augments/Quest_Urf's_Champion_mayhem_augment.webp",
+   "effect": "需求：参与击杀18次。 奖励：金铲铲",
    "top_champions": [
-    "远古巫灵",
-    "铸星龙王",
-    "上古领主",
-    "弗雷尔卓德之心",
-    "披甲龙龟"
+    "残月之肃",
+    "复仇之矛",
+    "虚空之女",
+    "惩戒之箭",
+    "不破之誓"
    ],
-   "tags": []
+   "tags": [
+    "任务"
+   ]
   },
   {
    "slug": "ravenous-bind",
@@ -1956,14 +1959,14 @@
    "rarity": "gold",
    "rank": 93,
    "grade": "A",
-   "pick_rate": 17.08,
+   "pick_rate": 17.15,
    "icon": "https://arammayhem.com/augments/Ravenous_Bind_mayhem_augment.webp",
    "effect": "用你的【所选技能】技能 定身 或 缚地 敌方英雄时造成额外 伤害 并 对你进行治疗 。 26.22 版本改动 基础治疗量从 50–200 提高至 75–300，随英雄等级成长。额外生命值加成从 10% 提高至 12%。 26.22 官方公告",
    "top_champions": [
     "暗裔剑魔",
     "巨魔之王",
-    "幻翎",
     "诺克萨斯统领",
+    "幻翎",
     "镕铁少女"
    ],
    "tags": [
@@ -1972,21 +1975,80 @@
    ]
   },
   {
+   "slug": "omni-soul",
+   "name_zh": "全能龙魂",
+   "name_en": "omni soul",
+   "rarity": "prismatic",
+   "rank": 94,
+   "grade": "A",
+   "pick_rate": 8.94,
+   "icon": "https://arammayhem.com/augments/Omni_Soul_mayhem_augment.webp",
+   "effect": "获得3个随机龙魂。",
+   "top_champions": [
+    "发条魔灵",
+    "祖安狂人",
+    "铸星龙王",
+    "弗雷尔卓德之心",
+    "披甲龙龟"
+   ],
+   "tags": []
+  },
+  {
+   "slug": "slap-around",
+   "name_zh": "扇巴掌",
+   "name_en": "slap around",
+   "rarity": "silver",
+   "rank": 95,
+   "grade": "A",
+   "pick_rate": 12.81,
+   "icon": "https://arammayhem.com/augments/Slap_Around_mayhem_augment.webp",
+   "effect": "每当你 定身 或 缚地 一个敌人时，获得一层可叠加的 20 适应之力 。阵亡时损失50%层数。",
+   "top_champions": [
+    "牛头酋长",
+    "扭曲树精",
+    "诺克萨斯统领",
+    "万花通灵",
+    "暗裔剑魔"
+   ],
+   "tags": []
+  },
+  {
    "slug": "steadfaster-presence",
    "name_zh": "超坚定风采",
    "name_en": "steadfaster presence",
    "rarity": "gold",
-   "rank": 94,
+   "rank": 96,
    "grade": "A",
-   "pick_rate": 23.63,
+   "pick_rate": 23.49,
    "icon": "https://arammayhem.com/augments/steadfaster-presence.webp",
    "effect": "获得额外护甲、魔法抗性和韧性；生命值低于 40% 最大生命值时，加成提升。",
    "top_champions": [
     "纳祖芒荣耀",
+    "幻翎",
     "披甲龙龟",
     "弗雷尔卓德之心",
-    "圣锤之毅",
-    "深海泰坦"
+    "曙光女神"
+   ],
+   "tags": [
+    "坦克"
+   ]
+  },
+  {
+   "slug": "fruitify",
+   "name_zh": "水果化",
+   "name_en": "fruitify",
+   "rarity": "silver",
+   "rank": 97,
+   "grade": "A",
+   "pick_rate": 7.13,
+   "icon": "https://arammayhem.com/augments/fruitify.webp",
+   "effect": "参与击杀敌方英雄时会生成果实，你和队友拾取后可恢复生命值。",
+   "top_champions": [
+    "唤潮鲛姬",
+    "众星之子",
+    "魔法猫咪",
+    "翠神",
+    "明烛"
    ],
    "tags": [
     "坦克"
@@ -1997,9 +2059,9 @@
    "name_zh": "神射法师",
    "name_en": "marksmage",
    "rarity": "gold",
-   "rank": 95,
+   "rank": 98,
    "grade": "A",
-   "pick_rate": 17.8,
+   "pick_rate": 17.75,
    "icon": "https://arammayhem.com/augments/Marksmage_mayhem_augment.webp",
    "effect": "你的攻击造成相当于你 75%法术强度 的额外 物理伤害 。",
    "top_champions": [
@@ -2018,16 +2080,16 @@
    "name_zh": "狙神飞星",
    "name_en": "from downtown",
    "rarity": "gold",
-   "rank": 96,
+   "rank": 99,
    "grade": "A",
-   "pick_rate": 13.63,
+   "pick_rate": 13.58,
    "icon": "https://arammayhem.com/augments/From_Downtown_mayhem_augment.webp",
    "effect": "任务：用技能 狙击 若干个敌方英雄 奖励：一颗流星会飞向被 狙击 的敌方英雄，在其周围的一个区域内造成 魔法伤害",
    "top_champions": [
     "星籁歌姬",
-    "异画师",
     "爆破鬼才",
     "远古巫灵",
+    "异画师",
     "光辉女郎"
    ],
    "tags": [
@@ -2036,42 +2098,84 @@
    ]
   },
   {
-   "slug": "fruitify",
-   "name_zh": "水果化",
-   "name_en": "fruitify",
-   "rarity": "silver",
-   "rank": 97,
+   "slug": "skilled-sniper",
+   "name_zh": "老练狙神",
+   "name_en": "skilled sniper",
+   "rarity": "gold",
+   "rank": 100,
    "grade": "A",
-   "pick_rate": 7.16,
-   "icon": "https://arammayhem.com/augments/fruitify.webp",
-   "effect": "参与击杀敌方英雄时会生成果实，你和队友拾取后可恢复生命值。",
+   "pick_rate": 22.81,
+   "icon": "https://arammayhem.com/augments/Skilled_Sniper_mayhem_augment.webp",
+   "effect": "用一个非终极技能命中一个600码距离外的敌人时，返还该技能80%冷却时间(周期性技能返还65%)。",
    "top_champions": [
-    "众星之子",
-    "唤潮鲛姬",
-    "魔法猫咪",
-    "翠神",
-    "仙灵女巫"
+    "赏金猎人",
+    "堕落天使",
+    "虚空之眼",
+    "流光镜影",
+    "万花通灵"
    ],
    "tags": [
-    "坦克"
+    "技能急速",
+    "大招"
    ]
+  },
+  {
+   "slug": "sonic-boom",
+   "name_zh": "天音爆",
+   "name_en": "sonic boom",
+   "rarity": "silver",
+   "rank": 101,
+   "grade": "A",
+   "pick_rate": 4.27,
+   "icon": "https://arammayhem.com/augments/Sonic_Boom_mayhem_augment.webp",
+   "effect": "在为你的友军提供增益效果、 治疗效果 或 护盾效果 时，会对其附近的敌人造成 30 - 150(基于等级)真实伤害 和持续2秒的30% 减速 。",
+   "top_champions": [
+    "瓦洛兰之盾",
+    "众星之子",
+    "琴瑟仙女",
+    "唤潮鲛姬",
+    "魔法猫咪"
+   ],
+   "tags": [
+    "治疗护盾",
+    "真实伤害"
+   ]
+  },
+  {
+   "slug": "scopiest-weapons",
+   "name_zh": "最万用的瞄准镜",
+   "name_en": "scopiest weapons",
+   "rarity": "prismatic",
+   "rank": 102,
+   "grade": "A",
+   "pick_rate": 20.15,
+   "icon": "https://arammayhem.com/augments/Scopiest_Weapons_mayhem_augment.webp",
+   "effect": "获得300攻击距离，如果你是远程英雄则降低至150攻击距离。",
+   "top_champions": [
+    "蛮族之王",
+    "永猎双子",
+    "麦林炮手",
+    "暴走萝莉",
+    "涤魂圣枪"
+   ],
+   "tags": []
   },
   {
    "slug": "dawnbringers-resolve",
    "name_zh": "黎明使者的坚决",
    "name_en": "dawnbringer's resolve",
    "rarity": "gold",
-   "rank": 98,
-   "grade": "A",
-   "pick_rate": 11.14,
+   "rank": 103,
+   "grade": "A-",
+   "pick_rate": 11.11,
    "icon": "https://arammayhem.com/augments/Dawnbringer's_Resolve_mayhem_augment.webp",
    "effect": "在跌到 50%生命值 以下时， 在3秒里持续回复共35%最大生命值 。（45秒冷却时间） 26.22 版本改动 生命值低于 50% 时触发的治疗，从 3 秒内回复 30% 最大生命值提高至 35%。",
    "top_champions": [
     "祖安狂人",
-    "炼金术士",
     "诺克萨斯统领",
     "弗雷尔卓德之心",
-    "披甲龙龟"
+    "披甲龙龟",
+    "生化魔人"
    ],
    "tags": [
     "技能急速",
@@ -2080,59 +2184,42 @@
    ]
   },
   {
-   "slug": "slap-around",
-   "name_zh": "扇巴掌",
-   "name_en": "slap around",
+   "slug": "dont-blink",
+   "name_zh": "唯快不破",
+   "name_en": "don't blink",
    "rarity": "silver",
-   "rank": 99,
-   "grade": "A",
-   "pick_rate": 12.72,
-   "icon": "https://arammayhem.com/augments/Slap_Around_mayhem_augment.webp",
-   "effect": "每当你 定身 或 缚地 一个敌人时，获得一层可叠加的 20 适应之力 。阵亡时损失50%层数。",
+   "rank": 104,
+   "grade": "A-",
+   "pick_rate": 6.57,
+   "icon": "https://arammayhem.com/augments/Don't_Blink_mayhem_augment.webp",
+   "effect": "你每比目标多 10移动速度 ，则对其多造成1%额外伤害。",
    "top_champions": [
-    "牛头酋长",
-    "扭曲树精",
-    "暗裔剑魔",
-    "诺克萨斯统领",
-    "镕铁少女"
+    "含羞蓓蕾",
+    "血港鬼影",
+    "赏金猎人",
+    "祖安花火",
+    "戏命师"
    ],
-   "tags": []
-  },
-  {
-   "slug": "scopiest-weapons",
-   "name_zh": "最万用的瞄准镜",
-   "name_en": "scopiest weapons",
-   "rarity": "prismatic",
-   "rank": 100,
-   "grade": "A",
-   "pick_rate": 20.2,
-   "icon": "https://arammayhem.com/augments/Scopiest_Weapons_mayhem_augment.webp",
-   "effect": "获得300攻击距离，如果你是远程英雄则降低至150攻击距离。",
-   "top_champions": [
-    "蛮族之王",
-    "永猎双子",
-    "暴走萝莉",
-    "麦林炮手",
-    "涤魂圣枪"
-   ],
-   "tags": []
+   "tags": [
+    "移速"
+   ]
   },
   {
    "slug": "upgrade-zhonyas",
    "name_zh": "升级：中娅",
    "name_en": "upgrade zhonya's",
    "rarity": "silver",
-   "rank": 101,
-   "grade": "A",
-   "pick_rate": 19.1,
+   "rank": 105,
+   "grade": "A-",
+   "pick_rate": 18.94,
    "icon": "https://arammayhem.com/augments/Upgrade_Zhonyas_mayhem_augment.webp",
    "effect": "升级你的【探索者的护臂】、【沃格勒特的巫师帽】和【中娅沙漏】，使你能够在静滞效果期间移动，并在静滞期间获得 50%额外移动速度 。此外，【中娅沙漏】的静滞冷却时间降低至45秒。",
    "top_champions": [
     "远古恐惧",
-    "冰霜女巫",
-    "狂暴之心",
     "机械公敌",
-    "万花通灵"
+    "万花通灵",
+    "冰霜女巫",
+    "狂暴之心"
    ],
    "tags": [
     "技能急速",
@@ -2140,76 +2227,35 @@
    ]
   },
   {
-   "slug": "with-haste",
-   "name_zh": "急急小子",
-   "name_en": "with haste",
-   "rarity": "gold",
-   "rank": 102,
-   "grade": "A",
-   "pick_rate": 15.43,
-   "icon": "https://arammayhem.com/augments/With_Haste_mayhem_augment.webp",
-   "effect": "获得 移动速度 ，相当于你的70%技能急速。",
+   "slug": "protein-shake",
+   "name_zh": "蛋白粉奶昔",
+   "name_en": "protein shake",
+   "rarity": "prismatic",
+   "rank": 106,
+   "grade": "A-",
+   "pick_rate": 3.51,
+   "icon": "https://arammayhem.com/augments/Protein_Shake_mayhem_augment.webp",
+   "effect": "获得25% (+35%额外护甲) (+35%额外魔抗) 治疗和护盾强度 。",
    "top_champions": [
-    "时光守护者",
-    "血港鬼影",
-    "光辉女郎",
-    "堕落天使",
-    "暗黑元首"
+    "瓦洛兰之盾",
+    "众星之子",
+    "琴瑟仙女",
+    "翠神",
+    "仙灵女巫"
    ],
    "tags": [
-    "技能急速",
-    "移速"
+    "坦克",
+    "治疗护盾"
    ]
-  },
-  {
-   "slug": "skilled-sniper",
-   "name_zh": "老练狙神",
-   "name_en": "skilled sniper",
-   "rarity": "gold",
-   "rank": 103,
-   "grade": "A-",
-   "pick_rate": 22.83,
-   "icon": "https://arammayhem.com/augments/Skilled_Sniper_mayhem_augment.webp",
-   "effect": "用一个非终极技能命中一个600码距离外的敌人时，返还该技能80%冷却时间(周期性技能返还65%)。",
-   "top_champions": [
-    "赏金猎人",
-    "堕落天使",
-    "虚空之眼",
-    "星籁歌姬",
-    "流光镜影"
-   ],
-   "tags": [
-    "技能急速",
-    "大招"
-   ]
-  },
-  {
-   "slug": "stats-on-stats",
-   "name_zh": "属性叠属性！",
-   "name_en": "stats on stats!",
-   "rarity": "gold",
-   "rank": 104,
-   "grade": "A-",
-   "pick_rate": 13.06,
-   "icon": "https://arammayhem.com/augments/Stats_on_Stats!_mayhem_augment.webp",
-   "effect": "获得4个 属性锻造器 ，有更高几率出现黄金阶和棱彩阶锻造器！",
-   "top_champions": [
-    "未来守护者",
-    "痛苦之拥",
-    "残月之肃",
-    "死亡颂唱者",
-    "虚空掠夺者"
-   ],
-   "tags": []
   },
   {
    "slug": "one-hit-wonder",
    "name_zh": "单曲红人",
    "name_en": "one hit wonder",
    "rarity": "gold",
-   "rank": 105,
+   "rank": 107,
    "grade": "A-",
-   "pick_rate": 25.2,
+   "pick_rate": 25.46,
    "icon": "https://arammayhem.com/augments/one-hit-wonder.webp",
    "effect": "一个技能的伤害随你的技能急速提升，但该技能不再受益于技能急速。",
    "top_champions": [
@@ -2224,13 +2270,32 @@
    ]
   },
   {
+   "slug": "stats-on-stats",
+   "name_zh": "属性叠属性！",
+   "name_en": "stats on stats!",
+   "rarity": "gold",
+   "rank": 108,
+   "grade": "A-",
+   "pick_rate": 12.94,
+   "icon": "https://arammayhem.com/augments/Stats_on_Stats!_mayhem_augment.webp",
+   "effect": "获得4个 属性锻造器 ，有更高几率出现黄金阶和棱彩阶锻造器！",
+   "top_champions": [
+    "诡术妖姬",
+    "时间刺客",
+    "魔法猫咪",
+    "死亡颂唱者",
+    "血港鬼影"
+   ],
+   "tags": []
+  },
+  {
    "slug": "echo-cast",
    "name_zh": "回响施放",
    "name_en": "echo cast",
    "rarity": "prismatic",
-   "rank": 106,
+   "rank": 109,
    "grade": "A-",
-   "pick_rate": 8.37,
+   "pick_rate": 8.38,
    "icon": "https://arammayhem.com/augments/Echo_Cast_mayhem_augment.webp",
    "effect": "施放你的【所选技能】技能时会朝你的鼠标位置派出一个复制体并再次施放该技能。",
    "top_champions": [
@@ -2243,46 +2308,68 @@
    "tags": []
   },
   {
-   "slug": "sound-barrier",
-   "name_zh": "音之屏障",
-   "name_en": "sound barrier",
-   "rarity": "silver",
-   "rank": 107,
+   "slug": "with-haste",
+   "name_zh": "急急小子",
+   "name_en": "with haste",
+   "rarity": "gold",
+   "rank": 110,
    "grade": "A-",
-   "pick_rate": 2.16,
-   "icon": "https://arammayhem.com/augments/sound-barrier.webp",
-   "effect": "你的护盾会提供移动速度。",
+   "pick_rate": 15.38,
+   "icon": "https://arammayhem.com/augments/With_Haste_mayhem_augment.webp",
+   "effect": "获得 移动速度 ，相当于你的70%技能急速。",
    "top_champions": [
-    "魔法猫咪",
-    "琴瑟仙女",
-    "仙灵女巫",
-    "翠神",
-    "风暴之怒"
+    "时光守护者",
+    "血港鬼影",
+    "堕落天使",
+    "迅捷斥候",
+    "虚空先知"
    ],
    "tags": [
-    "治疗护盾",
+    "技能急速",
     "移速"
    ]
   },
   {
-   "slug": "dont-blink",
-   "name_zh": "唯快不破",
-   "name_en": "don't blink",
+   "slug": "fortified",
+   "name_zh": "坚不可破",
+   "name_en": "fortified",
    "rarity": "silver",
-   "rank": 108,
+   "rank": 111,
    "grade": "A-",
-   "pick_rate": 6.59,
-   "icon": "https://arammayhem.com/augments/Don't_Blink_mayhem_augment.webp",
-   "effect": "你每比目标多 10移动速度 ，则对其多造成1%额外伤害。",
+   "pick_rate": 16.73,
+   "icon": "https://arammayhem.com/augments/fortified.webp",
+   "effect": "获得 20 护甲，然后额外护甲提高 25%。",
    "top_champions": [
-    "含羞蓓蕾",
-    "炼金术士",
-    "赏金猎人",
-    "祖安花火",
-    "戏命师"
+    "披甲龙龟",
+    "幻翎",
+    "山隐之焰",
+    "弗雷尔卓德之心",
+    "纳祖芒荣耀"
    ],
    "tags": [
-    "移速"
+    "坦克"
+   ]
+  },
+  {
+   "slug": "lonely-warrior",
+   "name_zh": "孤勇者",
+   "name_en": "lonely warrior",
+   "rarity": "silver",
+   "rank": 112,
+   "grade": "A-",
+   "pick_rate": 16.9,
+   "icon": "https://arammayhem.com/augments/lonely-warrior.webp",
+   "effect": "身边每有一名敌方英雄，都会获得护甲、魔法抗性和攻击速度。",
+   "top_champions": [
+    "暴怒骑士",
+    "纳祖芒荣耀",
+    "暮光之眼",
+    "圣锤之毅",
+    "祖安怒兽"
+   ],
+   "tags": [
+    "攻速",
+    "坦克"
    ]
   },
   {
@@ -2290,14 +2377,14 @@
    "name_zh": "生机迸发",
    "name_en": "growth spurt",
    "rarity": "gold",
-   "rank": 109,
+   "rank": 113,
    "grade": "A-",
-   "pick_rate": 11.68,
+   "pick_rate": 11.74,
    "icon": "https://arammayhem.com/augments/Growth_Spurt_mayhem_augment.webp",
    "effect": "获得 【生机迸发】 召唤师技能。 【生机迸发】 会猛然提升你的体型， 击飞 附近的敌人们并提供 300（+20%生命值）最大生命值 。",
    "top_champions": [
-    "弗雷尔卓德之心",
     "生化魔人",
+    "弗雷尔卓德之心",
     "山隐之焰",
     "幻翎",
     "正义巨像"
@@ -2308,108 +2395,21 @@
    ]
   },
   {
-   "slug": "fortified",
-   "name_zh": "坚不可破",
-   "name_en": "fortified",
-   "rarity": "silver",
-   "rank": 110,
-   "grade": "A-",
-   "pick_rate": 16.75,
-   "icon": "https://arammayhem.com/augments/fortified.webp",
-   "effect": "获得 20 护甲，然后额外护甲提高 25%。",
-   "top_champions": [
-    "披甲龙龟",
-    "弗雷尔卓德之心",
-    "幻翎",
-    "山隐之焰",
-    "纳祖芒荣耀"
-   ],
-   "tags": [
-    "坦克"
-   ]
-  },
-  {
-   "slug": "protein-shake",
-   "name_zh": "蛋白粉奶昔",
-   "name_en": "protein shake",
-   "rarity": "prismatic",
-   "rank": 111,
-   "grade": "A-",
-   "pick_rate": 3.47,
-   "icon": "https://arammayhem.com/augments/Protein_Shake_mayhem_augment.webp",
-   "effect": "获得25% (+35%额外护甲) (+35%额外魔抗) 治疗和护盾强度 。",
-   "top_champions": [
-    "瓦洛兰之盾",
-    "众星之子",
-    "琴瑟仙女",
-    "翠神",
-    "明烛"
-   ],
-   "tags": [
-    "坦克",
-    "治疗护盾"
-   ]
-  },
-  {
-   "slug": "lonely-warrior",
-   "name_zh": "孤勇者",
-   "name_en": "lonely warrior",
-   "rarity": "silver",
-   "rank": 112,
-   "grade": "A-",
-   "pick_rate": 16.85,
-   "icon": "https://arammayhem.com/augments/lonely-warrior.webp",
-   "effect": "身边每有一名敌方英雄，都会获得护甲、魔法抗性和攻击速度。",
-   "top_champions": [
-    "纳祖芒荣耀",
-    "圣锤之毅",
-    "弗雷尔卓德之心",
-    "迷失之牙",
-    "北地之怒"
-   ],
-   "tags": [
-    "攻速",
-    "坦克"
-   ]
-  },
-  {
-   "slug": "sonic-boom",
-   "name_zh": "天音爆",
-   "name_en": "sonic boom",
-   "rarity": "silver",
-   "rank": 113,
-   "grade": "A-",
-   "pick_rate": 4.25,
-   "icon": "https://arammayhem.com/augments/Sonic_Boom_mayhem_augment.webp",
-   "effect": "在为你的友军提供增益效果、 治疗效果 或 护盾效果 时，会对其附近的敌人造成 30 - 150(基于等级)真实伤害 和持续2秒的30% 减速 。",
-   "top_champions": [
-    "瓦洛兰之盾",
-    "众星之子",
-    "唤潮鲛姬",
-    "琴瑟仙女",
-    "魔法猫咪"
-   ],
-   "tags": [
-    "治疗护盾",
-    "真实伤害"
-   ]
-  },
-  {
    "slug": "heavy-is-the-crown",
    "name_zh": "王冠之重",
    "name_en": "heavy is the crown",
    "rarity": "gold",
    "rank": 114,
    "grade": "A-",
-   "pick_rate": 15.03,
+   "pick_rate": 15.24,
    "icon": "https://arammayhem.com/augments/heavy-is-the-crown.webp",
    "effect": "获得攻击力、法术强度和攻击速度，但自身移动速度降低。每次参与击杀都会增强这一效果，死亡则会削弱效果。",
    "top_champions": [
     "不祥之刃",
-    "死亡颂唱者",
     "虚空之女",
-    "铁血狼母",
-    "百裂冥犬"
+    "傲之追猎者",
+    "沙漠玫瑰",
+    "铁血狼母"
    ],
    "tags": [
     "攻速",
@@ -2418,84 +2418,20 @@
    ]
   },
   {
-   "slug": "bread-and-butter",
-   "name_zh": "面包和黄油",
-   "name_en": "bread and butter",
-   "rarity": "gold",
-   "rank": 115,
-   "grade": "A-",
-   "pick_rate": 24.87,
-   "icon": "https://arammayhem.com/augments/Bread_And_Butter_mayhem_augment.webp",
-   "effect": "你的Q获得100技能急速。",
-   "top_champions": [
-    "无双剑姬",
-    "影流之镰",
-    "战争之影",
-    "无极剑圣",
-    "河流之王"
-   ],
-   "tags": [
-    "技能急速"
-   ]
-  },
-  {
-   "slug": "no-mana-no-problem",
-   "name_zh": "没法力，没问题",
-   "name_en": "no mana, no problem",
-   "rarity": "silver",
-   "rank": 116,
-   "grade": "A-",
-   "pick_rate": 17.47,
-   "icon": "https://arammayhem.com/augments/no-mana-no-problem.webp",
-   "effect": "来自装备的所有法力值都转换为法术强度。",
-   "top_champions": [
-    "兽灵行者",
-    "痛苦之拥",
-    "暗黑元首",
-    "蜘蛛女皇",
-    "冰霜女巫"
-   ],
-   "tags": [
-    "法强"
-   ]
-  },
-  {
-   "slug": "big-brain",
-   "name_zh": "超强大脑",
-   "name_en": "big brain",
-   "rarity": "gold",
-   "rank": 117,
-   "grade": "A-",
-   "pick_rate": 8.49,
-   "icon": "https://arammayhem.com/augments/Big_Brain_mayhem_augment.webp",
-   "effect": "获得一个可吸收 300%法术强度 伤害的护盾，护盾被打破前持续生效。护盾会在阵亡时或每70秒刷新一次。",
-   "top_champions": [
-    "符文法师",
-    "诡术妖姬",
-    "邪恶小法师",
-    "魔蛇之拥",
-    "愁云使者"
-   ],
-   "tags": [
-    "法强",
-    "治疗护盾"
-   ]
-  },
-  {
    "slug": "critical-rhythm",
    "name_zh": "暴击律动",
    "name_en": "critical rhythm",
    "rarity": "gold",
-   "rank": 118,
+   "rank": 115,
    "grade": "A-",
-   "pick_rate": 19.26,
+   "pick_rate": 19.12,
    "icon": "https://arammayhem.com/augments/Critical_Rhythm_mayhem_augment.webp",
    "effect": "获得 25%暴击几率 。你的普攻在 暴击 时获得可叠加的6%攻击速度。(至多至10层)",
    "top_champions": [
-    "暴走萝莉",
     "战争女神",
     "德玛西亚之翼",
     "复仇之矛",
+    "暴走萝莉",
     "麦林炮手"
    ],
    "tags": [
@@ -2505,13 +2441,56 @@
    ]
   },
   {
+   "slug": "bread-and-butter",
+   "name_zh": "面包和黄油",
+   "name_en": "bread and butter",
+   "rarity": "gold",
+   "rank": 116,
+   "grade": "A-",
+   "pick_rate": 24.71,
+   "icon": "https://arammayhem.com/augments/Bread_And_Butter_mayhem_augment.webp",
+   "effect": "你的Q获得100技能急速。",
+   "top_champions": [
+    "影流之镰",
+    "战争之影",
+    "无双剑姬",
+    "无极剑圣",
+    "河流之王"
+   ],
+   "tags": [
+    "技能急速"
+   ]
+  },
+  {
+   "slug": "big-brain",
+   "name_zh": "超强大脑",
+   "name_en": "big brain",
+   "rarity": "gold",
+   "rank": 117,
+   "grade": "A-",
+   "pick_rate": 8.44,
+   "icon": "https://arammayhem.com/augments/Big_Brain_mayhem_augment.webp",
+   "effect": "获得一个可吸收 300%法术强度 伤害的护盾，护盾被打破前持续生效。护盾会在阵亡时或每70秒刷新一次。",
+   "top_champions": [
+    "诡术妖姬",
+    "愁云使者",
+    "邪恶小法师",
+    "离群之刺",
+    "虚空行者"
+   ],
+   "tags": [
+    "法强",
+    "治疗护盾"
+   ]
+  },
+  {
    "slug": "bonk",
    "name_zh": "邦！",
    "name_en": "bonk!",
    "rarity": "gold",
-   "rank": 119,
+   "rank": 118,
    "grade": "A-",
-   "pick_rate": 7.89,
+   "pick_rate": 7.87,
    "icon": "https://arammayhem.com/augments/BONK_mayhem_augment.webp",
    "effect": "被【所选技能】技能强化的攻击或技能会对目标和附近的敌人们造成额外伤害。",
    "top_champions": [
@@ -2524,97 +2503,78 @@
    "tags": []
   },
   {
-   "slug": "empyrean-promise",
-   "name_zh": "至高天诺言",
-   "name_en": "empyrean promise",
-   "rarity": "prismatic",
-   "rank": 120,
-   "grade": "A-",
-   "pick_rate": 1.52,
-   "icon": "https://arammayhem.com/augments/Empyrean_Promise_mayhem_augment.webp",
-   "effect": "获得15% 治疗和护盾强度 ，获得 至高天诺言 召唤师技能。 警惕 传送至你的友军并在着陆时提供持续3秒的 100 - 250(基于等级) + 100%AP + 10%额外生命值 护盾值 。",
-   "top_champions": [
-    "众星之子",
-    "翠神",
-    "琴瑟仙女",
-    "仙灵女巫",
-    "明烛"
-   ],
-   "tags": [
-    "坦克",
-    "治疗护盾",
-    "召唤师技能"
-   ]
-  },
-  {
-   "slug": "dont-change-the-channel",
-   "name_zh": "别停止引导",
-   "name_en": "don't change the channel",
-   "rarity": "silver",
-   "rank": 121,
-   "grade": "A-",
-   "pick_rate": 5.76,
-   "icon": "https://arammayhem.com/augments/Dont_Change_the_Channel_mayhem_augment.webp",
-   "effect": "你每 引导 一秒都会获得 护盾值 。",
-   "top_champions": [
-    "铸星龙王",
-    "雪原双子",
-    "远古恐惧",
-    "披甲龙龟",
-    "不祥之刃"
-   ],
-   "tags": [
-    "治疗护盾"
-   ]
-  },
-  {
    "slug": "overflow",
    "name_zh": "溢流",
    "name_en": "overflow",
    "rarity": "gold",
-   "rank": 122,
+   "rank": 119,
    "grade": "A-",
-   "pick_rate": 9.59,
+   "pick_rate": 9.55,
    "icon": "https://arammayhem.com/augments/Overflow_mayhem_augment.webp",
    "effect": "你的 法力值 消耗翻倍。你的技能的 治疗效果 、 护盾效果 和伤害的效能提升 10% （每 100最大法力值+ 0.5 % ） 。",
    "top_champions": [
     "符文法师",
+    "魔蛇之拥",
     "探险家",
     "海洋之灾",
-    "魔法猫咪",
-    "虚空行者"
+    "远古恐惧"
    ],
    "tags": [
     "治疗护盾"
    ]
   },
   {
-   "slug": "terraind",
-   "name_zh": "地形专家",
-   "name_en": "terrain'd",
-   "rarity": "gold",
-   "rank": 123,
+   "slug": "no-mana-no-problem",
+   "name_zh": "没法力，没问题",
+   "name_en": "no mana, no problem",
+   "rarity": "silver",
+   "rank": 120,
    "grade": "A-",
-   "pick_rate": 4.03,
-   "icon": "https://arammayhem.com/augments/Terrain_d_mayhem_augment.webp",
-   "effect": "你的【所选技能】技能会在它周围的一个区域内造成伤害。",
+   "pick_rate": 17.32,
+   "icon": "https://arammayhem.com/augments/no-mana-no-problem.webp",
+   "effect": "来自装备的所有法力值都转换为法术强度。",
    "top_champions": [
-    "巨魔之王",
-    "冰晶凤凰",
-    "山隐之焰",
-    "德玛西亚皇子",
-    "沙漠皇帝"
+    "兽灵行者",
+    "冰霜女巫",
+    "机械公敌",
+    "暗黑元首",
+    "光辉女郎"
    ],
-   "tags": []
+   "tags": [
+    "法强"
+   ]
+  },
+  {
+   "slug": "goldrend",
+   "name_zh": "夺金",
+   "name_en": "goldrend",
+   "rarity": "prismatic",
+   "rank": 121,
+   "grade": "A-",
+   "pick_rate": 7.27,
+   "icon": "https://arammayhem.com/augments/Goldrend_mayhem_augment.webp",
+   "effect": "用攻击或技能对一个英雄造成伤害时会造成额外 50-150(基于等级) +40%额外AD +20%AP 魔法伤害 ，并为你提供 30 金币和持续1.5秒的 25%移动速度 (每个英雄有30秒冷却时间)。",
+   "top_champions": [
+    "铸星龙王",
+    "爆破鬼才",
+    "死亡颂唱者",
+    "流光镜影",
+    "远古巫灵"
+   ],
+   "tags": [
+    "法强",
+    "技能急速",
+    "移速"
+   ]
   },
   {
    "slug": "ice-cold",
    "name_zh": "冰寒",
    "name_en": "ice cold",
    "rarity": "silver",
-   "rank": 124,
+   "rank": 122,
    "grade": "A-",
-   "pick_rate": 19.48,
+   "pick_rate": 19.37,
    "icon": "https://arammayhem.com/augments/Ice_Cold_mayhem_augment.webp",
    "effect": "你的 减速 效果可使 移动速度 降低额外的100。",
    "top_champions": [
@@ -2629,65 +2589,169 @@
    ]
   },
   {
+   "slug": "empyrean-promise",
+   "name_zh": "至高天诺言",
+   "name_en": "empyrean promise",
+   "rarity": "prismatic",
+   "rank": 123,
+   "grade": "A-",
+   "pick_rate": 1.53,
+   "icon": "https://arammayhem.com/augments/Empyrean_Promise_mayhem_augment.webp",
+   "effect": "获得15% 治疗和护盾强度 ，获得 至高天诺言 召唤师技能。 警惕 传送至你的友军并在着陆时提供持续3秒的 100 - 250(基于等级) + 100%AP + 10%额外生命值 护盾值 。",
+   "top_champions": [
+    "众星之子",
+    "仙灵女巫",
+    "翠神",
+    "琴瑟仙女",
+    "风暴之怒"
+   ],
+   "tags": [
+    "坦克",
+    "治疗护盾",
+    "召唤师技能"
+   ]
+  },
+  {
+   "slug": "all-for-you",
+   "name_zh": "全心为你",
+   "name_en": "all for you",
+   "rarity": "gold",
+   "rank": 124,
+   "grade": "A-",
+   "pick_rate": 3.22,
+   "icon": "https://arammayhem.com/augments/All_For_You_mayhem_augment.webp",
+   "effect": "你的 治疗 和 护盾 在用在一个友军身上时会变强30%。",
+   "top_champions": [
+    "魔法猫咪",
+    "仙灵女巫",
+    "众星之子",
+    "翠神",
+    "琴瑟仙女"
+   ],
+   "tags": [
+    "治疗护盾"
+   ]
+  },
+  {
+   "slug": "terraind",
+   "name_zh": "地形专家",
+   "name_en": "terrain'd",
+   "rarity": "gold",
+   "rank": 125,
+   "grade": "A-",
+   "pick_rate": 4.02,
+   "icon": "https://arammayhem.com/augments/Terrain_d_mayhem_augment.webp",
+   "effect": "你的【所选技能】技能会在它周围的一个区域内造成伤害。",
+   "top_champions": [
+    "冰晶凤凰",
+    "巨魔之王",
+    "德玛西亚皇子",
+    "山隐之焰",
+    "岩雀"
+   ],
+   "tags": []
+  },
+  {
+   "slug": "dont-change-the-channel",
+   "name_zh": "别停止引导",
+   "name_en": "don't change the channel",
+   "rarity": "silver",
+   "rank": 126,
+   "grade": "A-",
+   "pick_rate": 5.77,
+   "icon": "https://arammayhem.com/augments/Dont_Change_the_Channel_mayhem_augment.webp",
+   "effect": "你每 引导 一秒都会获得 护盾值 。",
+   "top_champions": [
+    "铸星龙王",
+    "雪原双子",
+    "远古恐惧",
+    "披甲龙龟",
+    "不祥之刃"
+   ],
+   "tags": [
+    "治疗护盾"
+   ]
+  },
+  {
+   "slug": "mercys-strike",
+   "name_zh": "仁慈打击",
+   "name_en": "mercy's strike",
+   "rarity": "gold",
+   "rank": 127,
+   "grade": "A-",
+   "pick_rate": 2.2,
+   "icon": "https://arammayhem.com/augments/Mercy_s_Strike_mayhem_augment.webp",
+   "effect": "在使用【所选技能】技能之后，你的下一次普攻获得 攻击距离 、 攻击速度 并造成额外 最大生命值魔法伤害 。",
+   "top_champions": [
+    "琴瑟仙女",
+    "星界游神",
+    "涤魂圣枪",
+    "仙灵女巫",
+    "炼金男爵"
+   ],
+   "tags": [
+    "攻速",
+    "法强",
+    "坦克",
+    "普攻"
+   ]
+  },
+  {
    "slug": "crimson-cobalt",
    "name_zh": "深红钴蓝闪光",
    "name_en": "crimson cobalt",
    "rarity": "gold",
-   "rank": 125,
+   "rank": 128,
    "grade": "A-",
-   "pick_rate": 22.15,
+   "pick_rate": 22.0,
    "icon": "https://arammayhem.com/augments/crimson-cobalt.webp",
    "effect": "你的一个技能会标记敌方英雄；消耗标记会造成额外伤害，并减少该技能的冷却时间。",
    "top_champions": [
     "荒漠屠夫",
     "齐天大圣",
     "沙漠皇帝",
-    "武器大师",
-    "涤魂圣枪"
+    "河流之王",
+    "刀锋之影"
    ],
    "tags": [
     "技能急速"
    ]
   },
   {
-   "slug": "goldrend",
-   "name_zh": "夺金",
-   "name_en": "goldrend",
-   "rarity": "prismatic",
-   "rank": 126,
+   "slug": "recoil",
+   "name_zh": "反冲",
+   "name_en": "recoil",
+   "rarity": "gold",
+   "rank": 129,
    "grade": "A-",
-   "pick_rate": 7.16,
-   "icon": "https://arammayhem.com/augments/Goldrend_mayhem_augment.webp",
-   "effect": "用攻击或技能对一个英雄造成伤害时会造成额外 50-150(基于等级) +40%额外AD +20%AP 魔法伤害 ，并为你提供 30 金币和持续1.5秒的 25%移动速度 (每个英雄有30秒冷却时间)。",
+   "pick_rate": 9.45,
+   "icon": "https://arammayhem.com/augments/recoil.webp",
+   "effect": "施放你的某个技能时，会把你向后弹开。",
    "top_champions": [
+    "卡牌大师",
     "远古巫灵",
-    "虚空先知",
-    "铸星龙王",
-    "死亡颂唱者",
-    "爆破鬼才"
+    "愁云使者",
+    "邪恶小法师",
+    "离群之刺"
    ],
-   "tags": [
-    "法强",
-    "技能急速",
-    "移速"
-   ]
+   "tags": []
   },
   {
    "slug": "siphon",
    "name_zh": "虹吸",
    "name_en": "siphon",
    "rarity": "silver",
-   "rank": 127,
+   "rank": 130,
    "grade": "A-",
-   "pick_rate": 14.42,
+   "pick_rate": 14.44,
    "icon": "https://arammayhem.com/augments/Siphon_mayhem_augment.webp",
    "effect": "用【所选技能】技能伤害敌方英雄时会 治疗 你。",
    "top_champions": [
-    "魔蛇之拥",
     "炽炎雏龙",
     "青钢影",
-    "疾风剑豪",
-    "铸星龙王"
+    "生化魔人",
+    "巨魔之王",
+    "疾风剑豪"
    ],
    "tags": [
     "治疗护盾"
@@ -2698,9 +2762,9 @@
    "name_zh": "奥术公理",
    "name_en": "arcane axiom",
    "rarity": "gold",
-   "rank": 128,
+   "rank": 131,
    "grade": "A-",
-   "pick_rate": 30.44,
+   "pick_rate": 30.27,
    "icon": "https://arammayhem.com/augments/arcane-axiom.webp",
    "effect": "参与击杀会返还一部分终极技能冷却时间。",
    "top_champions": [
@@ -2716,67 +2780,24 @@
    ]
   },
   {
-   "slug": "titans-resolve",
-   "name_zh": "泰坦的坚决",
-   "name_en": "titan's resolve",
-   "rarity": "prismatic",
-   "rank": 129,
-   "grade": "A-",
-   "pick_rate": 20.97,
-   "icon": "https://arammayhem.com/augments/Titan_s_Resolve_mayhem_augment.webp",
-   "effect": "在承受或造成伤害时获得层数。每若干层，获得 适应之力 、 护甲 、 魔法抗性 、 体型 和 韧性 。 26.22 版本改动 每获得一次适应之力、护甲、魔法抗性、体型和韧性加成所需的战神附体层数从 10 层降至 7 层。 26.22 官方公告",
+   "slug": "endless-decimation",
+   "name_zh": "无尽大杀四方",
+   "name_en": "endless decimation",
+   "rarity": "gold",
+   "rank": 132,
+   "grade": "B+",
+   "pick_rate": 16.59,
+   "icon": "https://arammayhem.com/augments/Endless_Decimation_mayhem_augment.webp",
+   "effect": "在战斗状态下， 自动施放 一次环形斧头挥舞从而造成 物理伤害 。被斧刃命中的敌人们受到额外伤害并 治疗 你。",
    "top_champions": [
-    "亡灵战神",
-    "山隐之焰",
+    "诺克萨斯之手",
+    "暮光之眼",
     "圣锤之毅",
-    "纳祖芒荣耀",
-    "弗雷尔卓德之心"
+    "荒漠屠夫",
+    "亡灵战神"
    ],
    "tags": [
-    "坦克"
-   ]
-  },
-  {
-   "slug": "recoil",
-   "name_zh": "反冲",
-   "name_en": "recoil",
-   "rarity": "gold",
-   "rank": 130,
-   "grade": "A-",
-   "pick_rate": 9.45,
-   "icon": "https://arammayhem.com/augments/recoil.webp",
-   "effect": "施放你的某个技能时，会把你向后弹开。",
-   "top_champions": [
-    "卡牌大师",
-    "邪恶小法师",
-    "远古巫灵",
-    "愁云使者",
-    "爆破鬼才"
-   ],
-   "tags": []
-  },
-  {
-   "slug": "mercys-strike",
-   "name_zh": "仁慈打击",
-   "name_en": "mercy's strike",
-   "rarity": "gold",
-   "rank": 131,
-   "grade": "A-",
-   "pick_rate": 2.18,
-   "icon": "https://arammayhem.com/augments/Mercy_s_Strike_mayhem_augment.webp",
-   "effect": "在使用【所选技能】技能之后，你的下一次普攻获得 攻击距离 、 攻击速度 并造成额外 最大生命值魔法伤害 。",
-   "top_champions": [
-    "琴瑟仙女",
-    "涤魂圣枪",
-    "星界游神",
-    "炼金男爵",
-    "翠神"
-   ],
-   "tags": [
-    "攻速",
-    "法强",
-    "坦克",
-    "普攻"
+    "治疗护盾"
    ]
   },
   {
@@ -2784,61 +2805,39 @@
    "name_zh": "战争交响乐",
    "name_en": "symphony of war",
    "rarity": "prismatic",
-   "rank": 132,
+   "rank": 133,
    "grade": "B+",
-   "pick_rate": 12.73,
+   "pick_rate": 12.67,
    "icon": "https://arammayhem.com/augments/Symphony_of_War_mayhem_augment.webp",
    "effect": "获得 致命节奏 和 征服者 基石符文。",
    "top_champions": [
     "虚空女皇",
     "封魔剑魂",
-    "疾风剑豪",
+    "复仇之矛",
     "暴走萝莉",
-    "复仇之矛"
+    "祖安花火"
    ],
    "tags": []
   },
   {
-   "slug": "endless-decimation",
-   "name_zh": "无尽大杀四方",
-   "name_en": "endless decimation",
-   "rarity": "gold",
-   "rank": 133,
-   "grade": "B+",
-   "pick_rate": 16.67,
-   "icon": "https://arammayhem.com/augments/Endless_Decimation_mayhem_augment.webp",
-   "effect": "在战斗状态下， 自动施放 一次环形斧头挥舞从而造成 物理伤害 。被斧刃命中的敌人们受到额外伤害并 治疗 你。",
-   "top_champions": [
-    "诺克萨斯之手",
-    "暴怒骑士",
-    "暮光之眼",
-    "荒漠屠夫",
-    "圣锤之毅"
-   ],
-   "tags": [
-    "治疗护盾"
-   ]
-  },
-  {
-   "slug": "get-excited",
-   "name_zh": "罪恶快感",
-   "name_en": "get excited!",
-   "rarity": "gold",
+   "slug": "titans-resolve",
+   "name_zh": "泰坦的坚决",
+   "name_en": "titan's resolve",
+   "rarity": "prismatic",
    "rank": 134,
    "grade": "B+",
-   "pick_rate": 14.53,
-   "icon": "https://arammayhem.com/augments/Get_Excited!_mayhem_augment.webp",
-   "effect": "参与击杀后，获得持续4秒的 100%移动速度 和 15%总攻击速度 。",
+   "pick_rate": 21.33,
+   "icon": "https://arammayhem.com/augments/Titan_s_Resolve_mayhem_augment.webp",
+   "effect": "在承受或造成伤害时获得层数。每若干层，获得 适应之力 、 护甲 、 魔法抗性 、 体型 和 韧性 。 26.22 版本改动 每获得一次适应之力、护甲、魔法抗性、体型和韧性加成所需的战神附体层数从 10 层降至 7 层。 26.22 官方公告",
    "top_champions": [
-    "狂战士",
-    "暴走萝莉",
-    "沙漠玫瑰",
-    "蛮族之王",
-    "诺克萨斯之手"
+    "山隐之焰",
+    "亡灵战神",
+    "披甲龙龟",
+    "圣锤之毅",
+    "纳祖芒荣耀"
    ],
    "tags": [
-    "攻速",
-    "移速"
+    "坦克"
    ]
   },
   {
@@ -2848,7 +2847,7 @@
    "rarity": "prismatic",
    "rank": 135,
    "grade": "B+",
-   "pick_rate": 9.54,
+   "pick_rate": 9.59,
    "icon": "https://arammayhem.com/augments/Courage_of_the_Colossus_mayhem_augment.webp",
    "effect": "定身 或 缚地 一个敌方英雄后获得 100 – 300(基于等级) （+ 5%最大生命值） 护盾值 。",
    "top_champions": [
@@ -2864,53 +2863,13 @@
    ]
   },
   {
-   "slug": "all-for-you",
-   "name_zh": "全心为你",
-   "name_en": "all for you",
-   "rarity": "gold",
-   "rank": 136,
-   "grade": "B+",
-   "pick_rate": 3.19,
-   "icon": "https://arammayhem.com/augments/All_For_You_mayhem_augment.webp",
-   "effect": "你的 治疗 和 护盾 在用在一个友军身上时会变强30%。",
-   "top_champions": [
-    "魔法猫咪",
-    "众星之子",
-    "仙灵女巫",
-    "翠神",
-    "琴瑟仙女"
-   ],
-   "tags": [
-    "治疗护盾"
-   ]
-  },
-  {
-   "slug": "scoped-weapons",
-   "name_zh": "万用瞄准镜",
-   "name_en": "scoped weapons",
-   "rarity": "silver",
-   "rank": 137,
-   "grade": "B+",
-   "pick_rate": 19.59,
-   "icon": "https://arammayhem.com/augments/Scoped_Weapons_mayhem_augment.webp",
-   "effect": "获得100攻击距离，如果你是远程英雄则降低至50攻击距离。",
-   "top_champions": [
-    "复仇之矛",
-    "沙漠死神",
-    "暴走萝莉",
-    "蛮族之王",
-    "不破之誓"
-   ],
-   "tags": []
-  },
-  {
    "slug": "pursuit-of-haste",
    "name_zh": "急速之追求",
    "name_en": "pursuit of haste",
    "rarity": "gold",
-   "rank": 138,
+   "rank": 136,
    "grade": "B+",
-   "pick_rate": 21.45,
+   "pick_rate": 21.34,
    "icon": "https://arammayhem.com/augments/Pursuit_of_Haste_mayhem_augment.webp",
    "effect": "任务：用【所选技能】技能命中敌方英雄若干次 奖励：【所选技能】技能获得技能急速，基于任务等级，至多至若干。",
    "top_champions": [
@@ -2918,7 +2877,7 @@
     "无双剑姬",
     "时光守护者",
     "虚空之女",
-    "恶魔小丑"
+    "唤潮鲛姬"
    ],
    "tags": [
     "技能急速",
@@ -2926,20 +2885,84 @@
    ]
   },
   {
+   "slug": "get-excited",
+   "name_zh": "罪恶快感",
+   "name_en": "get excited!",
+   "rarity": "gold",
+   "rank": 137,
+   "grade": "B+",
+   "pick_rate": 14.38,
+   "icon": "https://arammayhem.com/augments/Get_Excited!_mayhem_augment.webp",
+   "effect": "参与击杀后，获得持续4秒的 100%移动速度 和 15%总攻击速度 。",
+   "top_champions": [
+    "狂战士",
+    "暴走萝莉",
+    "蛮族之王",
+    "诺克萨斯之手",
+    "复仇之矛"
+   ],
+   "tags": [
+    "攻速",
+    "移速"
+   ]
+  },
+  {
+   "slug": "bread-and-cheese",
+   "name_zh": "面包和奶酪",
+   "name_en": "bread and cheese",
+   "rarity": "gold",
+   "rank": 138,
+   "grade": "B+",
+   "pick_rate": 18.18,
+   "icon": "https://arammayhem.com/augments/Bread_and_Cheese_mayhem_augment.webp",
+   "effect": "你的E获得100技能急速。",
+   "top_champions": [
+    "铸星龙王",
+    "赏金猎人",
+    "魔法猫咪",
+    "翠神",
+    "天启者"
+   ],
+   "tags": [
+    "技能急速"
+   ]
+  },
+  {
+   "slug": "master-of-duality",
+   "name_zh": "物法皆修",
+   "name_en": "master of duality",
+   "rarity": "prismatic",
+   "rank": 139,
+   "grade": "B+",
+   "pick_rate": 11.8,
+   "icon": "https://arammayhem.com/augments/Master_of_Duality_mayhem_augment.webp",
+   "effect": "你的每次攻击为你提供 6 - 18 法术强度 ，并且你的每次技能为你提供 3 - 9 攻击力 增益可无限叠加并刷新，但有5秒的持续时间。",
+   "top_champions": [
+    "正义天使",
+    "德邦总管",
+    "灵罗娃娃",
+    "沙漠皇帝",
+    "星界游神"
+   ],
+   "tags": [
+    "法强"
+   ]
+  },
+  {
    "slug": "dive-bomber",
    "name_zh": "俯冲轰炸",
    "name_en": "dive bomber",
    "rarity": "silver",
-   "rank": 139,
+   "rank": 140,
    "grade": "B+",
-   "pick_rate": 19.72,
+   "pick_rate": 19.53,
    "icon": "https://arammayhem.com/augments/Dive_Bomber_mayhem_augment.webp",
    "effect": "在你阵亡时爆炸，对附近的敌人们造成 目标20%最大生命值的真实伤害 。",
    "top_champions": [
-    "兽灵行者",
     "熔岩巨兽",
     "亡灵战神",
     "永恒梦魇",
+    "兽灵行者",
     "雪原双子"
    ],
    "tags": [
@@ -2952,9 +2975,9 @@
    "name_zh": "踢踏舞",
    "name_en": "tap dancer",
    "rarity": "prismatic",
-   "rank": 140,
+   "rank": 141,
    "grade": "B+",
-   "pick_rate": 11.34,
+   "pick_rate": 11.31,
    "icon": "https://arammayhem.com/augments/Tap_Dancer_mayhem_augment.webp",
    "effect": "你的攻击会为你提供 10移动速度 。获得相当于你10% 移动速度 的 攻击速度 。 增益可无限叠加并刷新，但有5秒的持续时间。",
    "top_champions": [
@@ -2970,86 +2993,84 @@
    ]
   },
   {
-   "slug": "bread-and-cheese",
-   "name_zh": "面包和奶酪",
-   "name_en": "bread and cheese",
-   "rarity": "gold",
-   "rank": 141,
+   "slug": "scoped-weapons",
+   "name_zh": "万用瞄准镜",
+   "name_en": "scoped weapons",
+   "rarity": "silver",
+   "rank": 142,
    "grade": "B+",
-   "pick_rate": 18.34,
-   "icon": "https://arammayhem.com/augments/Bread_and_Cheese_mayhem_augment.webp",
-   "effect": "你的E获得100技能急速。",
+   "pick_rate": 19.49,
+   "icon": "https://arammayhem.com/augments/Scoped_Weapons_mayhem_augment.webp",
+   "effect": "获得100攻击距离，如果你是远程英雄则降低至50攻击距离。",
    "top_champions": [
-    "铸星龙王",
-    "赏金猎人",
-    "潮汐海灵",
-    "魔法猫咪",
-    "天启者"
+    "复仇之矛",
+    "暴走萝莉",
+    "蛮族之王",
+    "沙漠死神",
+    "皮城女警"
    ],
-   "tags": [
-    "技能急速"
-   ]
+   "tags": []
   },
   {
    "slug": "overextender",
    "name_zh": "过量延伸者",
    "name_en": "overextender",
    "rarity": "gold",
-   "rank": 142,
+   "rank": 143,
    "grade": "B+",
-   "pick_rate": 2.46,
+   "pick_rate": 2.45,
    "icon": "https://arammayhem.com/augments/Overextender_mayhem_augment.webp",
    "effect": "回城并进入到你的加农炮发射器。它的距离、飞行速度和伤害已经得到显著提升。",
    "top_champions": [
-    "虚空之眼",
-    "血港鬼影",
-    "暗黑元首",
-    "不破之誓",
-    "镕铁少女"
+    "爆破鬼才",
+    "冰晶凤凰",
+    "沙漠玫瑰",
+    "异画师",
+    "暗黑元首"
    ],
    "tags": []
   },
   {
-   "slug": "master-of-duality",
-   "name_zh": "物法皆修",
-   "name_en": "master of duality",
-   "rarity": "prismatic",
-   "rank": 143,
-   "grade": "B+",
-   "pick_rate": 11.66,
-   "icon": "https://arammayhem.com/augments/Master_of_Duality_mayhem_augment.webp",
-   "effect": "你的每次攻击为你提供 6 - 18 法术强度 ，并且你的每次技能为你提供 3 - 9 攻击力 增益可无限叠加并刷新，但有5秒的持续时间。",
-   "top_champions": [
-    "正义天使",
-    "德邦总管",
-    "沙漠皇帝",
-    "灵罗娃娃",
-    "不祥之刃"
-   ],
-   "tags": [
-    "法强"
-   ]
-  },
-  {
-   "slug": "critical-healing",
-   "name_zh": "会心治疗",
-   "name_en": "critical healing",
+   "slug": "get-jinxed",
+   "name_zh": "罪恶快感！",
+   "name_en": "get jinxed",
    "rarity": "gold",
    "rank": 144,
    "grade": "B+",
-   "pick_rate": 3.0,
-   "icon": "https://arammayhem.com/augments/Critical_Healing_mayhem_augment.webp",
-   "effect": "你的 治疗 和 护盾 可以暴击，获得40%额外数额的效果。获得25%暴击几率。",
+   "pick_rate": 16.4,
+   "icon": "https://arammayhem.com/augments/get-jinxed.webp",
+   "effect": "获得一个召唤师技能，可以跳上具有破坏力的火箭，驾驶它冲向敌人。",
    "top_champions": [
-    "众星之子",
-    "琴瑟仙女",
-    "仙灵女巫",
-    "翠神",
-    "唤潮鲛姬"
+    "血港鬼影",
+    "铁血狼母",
+    "刀锋之影",
+    "德玛西亚皇子",
+    "狂厄蔷薇"
    ],
    "tags": [
-    "暴击",
-    "治疗护盾"
+    "召唤师技能"
+   ]
+  },
+  {
+   "slug": "pressure-cooker",
+   "name_zh": "高压锅",
+   "name_en": "pressure cooker",
+   "rarity": "gold",
+   "rank": 145,
+   "grade": "B+",
+   "pick_rate": 12.18,
+   "icon": "https://arammayhem.com/augments/Pressure_Cooker_mayhem_augment.webp",
+   "effect": "每一秒，对附近的敌方英雄们施加一层可叠加的 灼烧 ，这个效果受益于你的 最大生命值 。 任务：对敌方英雄造成 灼烧 伤害 奖励：提升【高压锅】的规模和伤害，基于任务等级。",
+   "top_champions": [
+    "山隐之焰",
+    "披甲龙龟",
+    "镕铁少女",
+    "亡灵战神",
+    "北地之怒"
+   ],
+   "tags": [
+    "坦克",
+    "任务"
    ]
   },
   {
@@ -3057,9 +3078,9 @@
    "name_zh": "终极唤醒",
    "name_en": "ultimate awakening",
    "rarity": "prismatic",
-   "rank": 145,
+   "rank": 146,
    "grade": "B+",
-   "pick_rate": 22.74,
+   "pick_rate": 22.64,
    "icon": "https://arammayhem.com/augments/Ultimate_Awakening_mayhem_augment.webp",
    "effect": "你的 终极技能 获得30技能急速。在施放你的 终极技能 后，重置你所有基础技能的冷却时间并获得持续15秒的300基础技能急速。(20秒冷却时间)",
    "top_champions": [
@@ -3075,136 +3096,13 @@
    ]
   },
   {
-   "slug": "get-jinxed",
-   "name_zh": "罪恶快感！",
-   "name_en": "get jinxed",
-   "rarity": "gold",
-   "rank": 146,
-   "grade": "B+",
-   "pick_rate": 16.51,
-   "icon": "https://arammayhem.com/augments/get-jinxed.webp",
-   "effect": "获得一个召唤师技能，可以跳上具有破坏力的火箭，驾驶它冲向敌人。",
-   "top_champions": [
-    "血港鬼影",
-    "刀锋之影",
-    "铁血狼母",
-    "德玛西亚皇子",
-    "炼金术士"
-   ],
-   "tags": [
-    "召唤师技能"
-   ]
-  },
-  {
-   "slug": "stats-on-stats-on-stats",
-   "name_zh": "属性叠属性叠属性！",
-   "name_en": "stats on stats on stats!",
-   "rarity": "prismatic",
-   "rank": 147,
-   "grade": "B+",
-   "pick_rate": 7.48,
-   "icon": "https://arammayhem.com/augments/Stats_on_Stats_on_Stats!_mayhem_augment.webp",
-   "effect": "获得5个 属性锻造器 ，有更高几率出现黄金阶和棱彩阶锻造器！ 在你的下一次强化符文选取时，每个栏位获得一次额外的刷新。",
-   "top_champions": [
-    "暴走萝莉",
-    "符文法师",
-    "时光守护者",
-    "流光镜影",
-    "邪恶小法师"
-   ],
-   "tags": []
-  },
-  {
-   "slug": "pressure-cooker",
-   "name_zh": "高压锅",
-   "name_en": "pressure cooker",
-   "rarity": "gold",
-   "rank": 148,
-   "grade": "B+",
-   "pick_rate": 12.07,
-   "icon": "https://arammayhem.com/augments/Pressure_Cooker_mayhem_augment.webp",
-   "effect": "每一秒，对附近的敌方英雄们施加一层可叠加的 灼烧 ，这个效果受益于你的 最大生命值 。 任务：对敌方英雄造成 灼烧 伤害 奖励：提升【高压锅】的规模和伤害，基于任务等级。",
-   "top_champions": [
-    "曙光女神",
-    "山隐之焰",
-    "暮光之眼",
-    "披甲龙龟",
-    "亡灵战神"
-   ],
-   "tags": [
-    "坦克",
-    "任务"
-   ]
-  },
-  {
-   "slug": "hextech-soul",
-   "name_zh": "海克斯科技龙魂",
-   "name_en": "hextech soul",
-   "rarity": "silver",
-   "rank": 149,
-   "grade": "B+",
-   "pick_rate": 14.89,
-   "icon": "https://arammayhem.com/augments/Hextech_Soul_mayhem_augment.webp",
-   "effect": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和 减速 。",
-   "top_champions": [
-    "狂野女猎手",
-    "赏金猎人",
-    "爆破鬼才",
-    "虚空之女",
-    "远古巫灵"
-   ],
-   "tags": []
-  },
-  {
-   "slug": "cruelty",
-   "name_zh": "残忍",
-   "name_en": "cruelty",
-   "rarity": "prismatic",
-   "rank": 150,
-   "grade": "B+",
-   "pick_rate": 9.3,
-   "icon": "https://arammayhem.com/augments/Cruelty_mayhem_augment.webp",
-   "effect": "定身 或 缚地 一个敌方英雄时，召唤一颗彗星至敌人上方。彗星会在1秒后着陆，在区域内造成 50-150(基于等级) (+ 40%AP) (+ 4%最大生命值) 魔法伤害 。 这个效果对每次技能施放和每个目标都有6秒冷却时间。",
-   "top_champions": [
-    "镕铁少女",
-    "牛头酋长",
-    "幻翎",
-    "曙光女神",
-    "深海泰坦"
-   ],
-   "tags": [
-    "法强",
-    "技能急速",
-    "坦克"
-   ]
-  },
-  {
-   "slug": "spell-split",
-   "name_zh": "咒语裂变",
-   "name_en": "spell split",
-   "rarity": "prismatic",
-   "rank": 151,
-   "grade": "B+",
-   "pick_rate": 9.4,
-   "icon": "https://arammayhem.com/augments/Spellsplit_mayhem_augment.webp",
-   "effect": "在命中时、最大距离时或 再次施放 时，你的【所选技能】技能的飞弹会分裂为两部分。",
-   "top_champions": [
-    "狂野女猎手",
-    "蒸汽机器人",
-    "堕落天使",
-    "邪恶小法师",
-    "时间刺客"
-   ],
-   "tags": []
-  },
-  {
    "slug": "lil-extra-help",
    "name_zh": "小小的额外帮助",
    "name_en": "lil' extra help",
    "rarity": "gold",
-   "rank": 152,
+   "rank": 147,
    "grade": "B+",
-   "pick_rate": 12.02,
+   "pick_rate": 11.93,
    "icon": "https://arammayhem.com/augments/Lil_Extra_Help_mayhem_augment.webp",
    "effect": "在你的【所选技能】技能持续期间获得若干攻击距离和若干 攻击速度 。",
    "top_champions": [
@@ -3219,21 +3117,101 @@
    ]
   },
   {
+   "slug": "stats-on-stats-on-stats",
+   "name_zh": "属性叠属性叠属性！",
+   "name_en": "stats on stats on stats!",
+   "rarity": "prismatic",
+   "rank": 148,
+   "grade": "B+",
+   "pick_rate": 7.46,
+   "icon": "https://arammayhem.com/augments/Stats_on_Stats_on_Stats!_mayhem_augment.webp",
+   "effect": "获得5个 属性锻造器 ，有更高几率出现黄金阶和棱彩阶锻造器！ 在你的下一次强化符文选取时，每个栏位获得一次额外的刷新。",
+   "top_champions": [
+    "符文法师",
+    "海洋之灾",
+    "时光守护者",
+    "荣耀行刑官",
+    "暴走萝莉"
+   ],
+   "tags": []
+  },
+  {
+   "slug": "cruelty",
+   "name_zh": "残忍",
+   "name_en": "cruelty",
+   "rarity": "prismatic",
+   "rank": 149,
+   "grade": "B+",
+   "pick_rate": 9.28,
+   "icon": "https://arammayhem.com/augments/Cruelty_mayhem_augment.webp",
+   "effect": "定身 或 缚地 一个敌方英雄时，召唤一颗彗星至敌人上方。彗星会在1秒后着陆，在区域内造成 50-150(基于等级) (+ 40%AP) (+ 4%最大生命值) 魔法伤害 。 这个效果对每次技能施放和每个目标都有6秒冷却时间。",
+   "top_champions": [
+    "镕铁少女",
+    "牛头酋长",
+    "曙光女神",
+    "深海泰坦",
+    "正义巨像"
+   ],
+   "tags": [
+    "法强",
+    "技能急速",
+    "坦克"
+   ]
+  },
+  {
+   "slug": "hextech-soul",
+   "name_zh": "海克斯科技龙魂",
+   "name_en": "hextech soul",
+   "rarity": "silver",
+   "rank": 150,
+   "grade": "B+",
+   "pick_rate": 14.91,
+   "icon": "https://arammayhem.com/augments/Hextech_Soul_mayhem_augment.webp",
+   "effect": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和 减速 。",
+   "top_champions": [
+    "暮光星灵",
+    "赏金猎人",
+    "狂野女猎手",
+    "远古巫灵",
+    "爆破鬼才"
+   ],
+   "tags": []
+  },
+  {
+   "slug": "spell-split",
+   "name_zh": "咒语裂变",
+   "name_en": "spell split",
+   "rarity": "prismatic",
+   "rank": 151,
+   "grade": "B+",
+   "pick_rate": 9.39,
+   "icon": "https://arammayhem.com/augments/Spellsplit_mayhem_augment.webp",
+   "effect": "在命中时、最大距离时或 再次施放 时，你的【所选技能】技能的飞弹会分裂为两部分。",
+   "top_champions": [
+    "狂野女猎手",
+    "蒸汽机器人",
+    "堕落天使",
+    "时间刺客",
+    "寒冰射手"
+   ],
+   "tags": []
+  },
+  {
    "slug": "en-passant",
    "name_zh": "吃过路兵",
    "name_en": "en passant",
    "rarity": "prismatic",
-   "rank": 153,
+   "rank": 152,
    "grade": "B+",
-   "pick_rate": 6.83,
+   "pick_rate": 6.78,
    "icon": "https://arammayhem.com/augments/En_Passant_mayhem_augment.webp",
    "effect": "周期性地识别出敌方英雄身上的 破绽 。 用攻击或技能命中它们时，会造成 最大生命值真实伤害 、 回复生命值 并提供 移动速度 。这些效果可以叠加。",
    "top_champions": [
     "炼金术士",
     "无双剑姬",
+    "离群之刺",
     "含羞蓓蕾",
-    "复仇焰魂",
-    "无畏战车"
+    "魔蛇之拥"
    ],
    "tags": [
     "坦克",
@@ -3243,21 +3221,168 @@
    ]
   },
   {
+   "slug": "critical-healing",
+   "name_zh": "会心治疗",
+   "name_en": "critical healing",
+   "rarity": "gold",
+   "rank": 153,
+   "grade": "B+",
+   "pick_rate": 3.03,
+   "icon": "https://arammayhem.com/augments/Critical_Healing_mayhem_augment.webp",
+   "effect": "你的 治疗 和 护盾 可以暴击，获得40%额外数额的效果。获得25%暴击几率。",
+   "top_champions": [
+    "琴瑟仙女",
+    "众星之子",
+    "翠神",
+    "仙灵女巫",
+    "唤潮鲛姬"
+   ],
+   "tags": [
+    "暴击",
+    "治疗护盾"
+   ]
+  },
+  {
+   "slug": "typhoon",
+   "name_zh": "台风",
+   "name_en": "typhoon",
+   "rarity": "silver",
+   "rank": 154,
+   "grade": "B+",
+   "pick_rate": 14.19,
+   "icon": "https://arammayhem.com/augments/Typhoon_mayhem_augment.webp",
+   "effect": "你的攻击会对一个额外目标发射一根弩箭，这个弩箭会造成削减过的伤害并施加 命中 。",
+   "top_champions": [
+    "深渊巨口",
+    "涤魂圣枪",
+    "德邦总管",
+    "虚空女皇",
+    "无畏战车"
+   ],
+   "tags": []
+  },
+  {
+   "slug": "upgrade-sheen",
+   "name_zh": "升级：耀光",
+   "name_en": "upgrade sheen",
+   "rarity": "gold",
+   "rank": 155,
+   "grade": "B+",
+   "pick_rate": 11.8,
+   "icon": "https://arammayhem.com/augments/Upgrade_Sheen_mayhem_augment.webp",
+   "effect": "你的 【咒刃】 效果造成额外 目标最大生命值物理伤害 并 治疗 你自身。此外，获得 250金币 。",
+   "top_champions": [
+    "青钢影",
+    "探险家",
+    "沙漠死神",
+    "星界游神",
+    "炽炎雏龙"
+   ],
+   "tags": [
+    "坦克",
+    "治疗护盾"
+   ]
+  },
+  {
+   "slug": "double-time",
+   "name_zh": "翻倍时间",
+   "name_en": "double time",
+   "rarity": "gold",
+   "rank": 156,
+   "grade": "B+",
+   "pick_rate": 8.5,
+   "icon": "https://arammayhem.com/augments/double-time.webp",
+   "effect": "短时间内用两个不同技能伤害敌方英雄，会永久增加法力值并造成额外伤害。",
+   "top_champions": [
+    "符文法师",
+    "虚空行者",
+    "冰晶凤凰",
+    "含羞蓓蕾",
+    "战争之影"
+   ],
+   "tags": []
+  },
+  {
+   "slug": "firefox",
+   "name_zh": "火狐",
+   "name_en": "firefox",
+   "rarity": "silver",
+   "rank": 157,
+   "grade": "B+",
+   "pick_rate": 8.37,
+   "icon": "https://arammayhem.com/augments/FireFox_mayhem_augment.webp",
+   "effect": "周期性地自动施放阿狸的W技能【妖异狐火】，获得在2秒内衰减的 25%移动速度 ，并生成三团围绕自身的狐火。狐火造成35-160(基于等级)( +25%额外攻击力 +25%法术强度 )自适应伤害；同一个目标被多团狐火命中时，后续的狐火只造成30%伤害。(7秒冷却时间)",
+   "top_champions": [
+    "九尾妖狐",
+    "暮光星灵",
+    "猩红收割者",
+    "诡术妖姬",
+    "蜘蛛女皇"
+   ],
+   "tags": [
+    "法强",
+    "技能急速",
+    "移速"
+   ]
+  },
+  {
+   "slug": "its-critical",
+   "name_zh": "关键暴击",
+   "name_en": "it's critical",
+   "rarity": "gold",
+   "rank": 158,
+   "grade": "B+",
+   "pick_rate": 12.71,
+   "icon": "https://arammayhem.com/augments/It's_Critical_mayhem_augment.webp",
+   "effect": "获得 20%暴击几率 。",
+   "top_champions": [
+    "傲之追猎者",
+    "沙漠玫瑰",
+    "皮城女警",
+    "不羁之悦",
+    "虚空女皇"
+   ],
+   "tags": [
+    "暴击"
+   ]
+  },
+  {
+   "slug": "blade-waltz",
+   "name_zh": "利刃华尔兹",
+   "name_en": "blade waltz",
+   "rarity": "prismatic",
+   "rank": 159,
+   "grade": "B",
+   "pick_rate": 11.37,
+   "icon": "https://arammayhem.com/augments/Blade_Waltz_mayhem_augment.webp",
+   "effect": "获得召唤师技能 利刃华尔兹 。 利刃华尔兹 会让你进入不可被选取状态，在此期间对敌人进行反复突进并造成伤害。",
+   "top_champions": [
+    "德玛西亚之力",
+    "皮城执法官",
+    "兽灵行者",
+    "不灭狂雷",
+    "无畏战车"
+   ],
+   "tags": [
+    "召唤师技能"
+   ]
+  },
+  {
    "slug": "thread-the-needle",
    "name_zh": "穿针引线",
    "name_en": "thread the needle",
    "rarity": "gold",
-   "rank": 154,
-   "grade": "B+",
-   "pick_rate": 23.17,
+   "rank": 160,
+   "grade": "B",
+   "pick_rate": 23.0,
    "icon": "https://arammayhem.com/augments/Thread_the_Needle_mayhem_augment.webp",
    "effect": "获得18% 护甲穿透 和 法术穿透 。",
    "top_champions": [
-    "虚空掠夺者",
+    "德玛西亚之翼",
     "未来守护者",
-    "血港鬼影",
-    "刀锋之影",
-    "诡术妖姬"
+    "影流之主",
+    "诡术妖姬",
+    "痛苦之拥"
    ],
    "tags": [
     "坦克",
@@ -3269,9 +3394,9 @@
    "name_zh": "全凭身法",
    "name_en": "dashing",
    "rarity": "prismatic",
-   "rank": 155,
-   "grade": "B+",
-   "pick_rate": 16.76,
+   "rank": 161,
+   "grade": "B",
+   "pick_rate": 16.69,
    "icon": "https://arammayhem.com/augments/Dashing_mayhem_augment.webp",
    "effect": "你的冲刺、跳跃、闪烁或传送类技能获得100技能急速。",
    "top_champions": [
@@ -3286,34 +3411,13 @@
    ]
   },
   {
-   "slug": "its-critical",
-   "name_zh": "关键暴击",
-   "name_en": "it's critical",
-   "rarity": "gold",
-   "rank": 156,
-   "grade": "B+",
-   "pick_rate": 12.77,
-   "icon": "https://arammayhem.com/augments/It's_Critical_mayhem_augment.webp",
-   "effect": "获得 20%暴击几率 。",
-   "top_champions": [
-    "傲之追猎者",
-    "沙漠玫瑰",
-    "破败之王",
-    "皮城女警",
-    "无极剑圣"
-   ],
-   "tags": [
-    "暴击"
-   ]
-  },
-  {
    "slug": "minionmancer",
    "name_zh": "仆从大师",
    "name_en": "minionmancer",
    "rarity": "gold",
-   "rank": 157,
-   "grade": "B+",
-   "pick_rate": 5.66,
+   "rank": 162,
+   "grade": "B",
+   "pick_rate": 5.63,
    "icon": "https://arammayhem.com/augments/Minionmancer_mayhem_augment.webp",
    "effect": "你的召唤物获得40%体型提升、生命值和伤害。",
    "top_champions": [
@@ -3328,146 +3432,83 @@
    ]
   },
   {
-   "slug": "upgrade-sheen",
-   "name_zh": "升级：耀光",
-   "name_en": "upgrade sheen",
-   "rarity": "gold",
-   "rank": 158,
-   "grade": "B+",
-   "pick_rate": 11.91,
-   "icon": "https://arammayhem.com/augments/Upgrade_Sheen_mayhem_augment.webp",
-   "effect": "你的 【咒刃】 效果造成额外 目标最大生命值物理伤害 并 治疗 你自身。此外，获得 250金币 。",
-   "top_champions": [
-    "青钢影",
-    "沙漠死神",
-    "探险家",
-    "武器大师",
-    "牧魂人"
-   ],
-   "tags": [
-    "坦克",
-    "治疗护盾"
-   ]
-  },
-  {
-   "slug": "firefox",
-   "name_zh": "火狐",
-   "name_en": "firefox",
-   "rarity": "silver",
-   "rank": 159,
-   "grade": "B",
-   "pick_rate": 8.42,
-   "icon": "https://arammayhem.com/augments/FireFox_mayhem_augment.webp",
-   "effect": "周期性地自动施放阿狸的W技能【妖异狐火】，获得在2秒内衰减的 25%移动速度 ，并生成三团围绕自身的狐火。狐火造成35-160(基于等级)( +25%额外攻击力 +25%法术强度 )自适应伤害；同一个目标被多团狐火命中时，后续的狐火只造成30%伤害。(7秒冷却时间)",
-   "top_champions": [
-    "九尾妖狐",
-    "暮光星灵",
-    "诡术妖姬",
-    "猩红收割者",
-    "魔法猫咪"
-   ],
-   "tags": [
-    "法强",
-    "技能急速",
-    "移速"
-   ]
-  },
-  {
-   "slug": "typhoon",
-   "name_zh": "台风",
-   "name_en": "typhoon",
-   "rarity": "silver",
-   "rank": 160,
-   "grade": "B",
-   "pick_rate": 14.24,
-   "icon": "https://arammayhem.com/augments/Typhoon_mayhem_augment.webp",
-   "effect": "你的攻击会对一个额外目标发射一根弩箭，这个弩箭会造成削减过的伤害并施加 命中 。",
-   "top_champions": [
-    "深渊巨口",
-    "德邦总管",
-    "星界游神",
-    "虚空女皇",
-    "无畏战车"
-   ],
-   "tags": []
-  },
-  {
-   "slug": "double-time",
-   "name_zh": "翻倍时间",
-   "name_en": "double time",
-   "rarity": "gold",
-   "rank": 161,
-   "grade": "B",
-   "pick_rate": 8.43,
-   "icon": "https://arammayhem.com/augments/double-time.webp",
-   "effect": "短时间内用两个不同技能伤害敌方英雄，会永久增加法力值并造成额外伤害。",
-   "top_champions": [
-    "符文法师",
-    "虚空行者",
-    "冰晶凤凰",
-    "魔蛇之拥",
-    "诡术妖姬"
-   ],
-   "tags": []
-  },
-  {
    "slug": "mystic-guard",
    "name_zh": "秘术卫士",
    "name_en": "mystic guard",
    "rarity": "silver",
-   "rank": 162,
+   "rank": 163,
    "grade": "B",
-   "pick_rate": 12.82,
+   "pick_rate": 12.78,
    "icon": "https://arammayhem.com/augments/mystic-guard.webp",
    "effect": "获得 20 魔法抗性，然后额外魔法抗性提高 25%。",
    "top_champions": [
     "弗雷尔卓德之心",
     "纳祖芒荣耀",
     "魂锁典狱长",
-    "牧魂人",
-    "披甲龙龟"
+    "披甲龙龟",
+    "山隐之焰"
    ],
    "tags": [
     "坦克"
    ]
   },
   {
-   "slug": "blade-waltz",
-   "name_zh": "利刃华尔兹",
-   "name_en": "blade waltz",
-   "rarity": "prismatic",
-   "rank": 163,
+   "slug": "kill-secured",
+   "name_zh": "杀意翻涌",
+   "name_en": "kill secured",
+   "rarity": "silver",
+   "rank": 164,
    "grade": "B",
-   "pick_rate": 11.35,
-   "icon": "https://arammayhem.com/augments/Blade_Waltz_mayhem_augment.webp",
-   "effect": "获得召唤师技能 利刃华尔兹 。 利刃华尔兹 会让你进入不可被选取状态，在此期间对敌人进行反复突进并造成伤害。",
+   "pick_rate": 8.16,
+   "icon": "https://arammayhem.com/augments/Kill_Secured_mayhem_augment.webp",
+   "effect": "朝着生命值低于40%的敌方英雄时获得 100%移动速度 。",
    "top_champions": [
-    "德玛西亚之力",
-    "永恒梦魇",
-    "皮城执法官",
-    "兽灵行者",
-    "无极剑圣"
+    "诺克萨斯之手",
+    "狂战士",
+    "血港鬼影",
+    "亡灵战神",
+    "戏命师"
    ],
    "tags": [
-    "召唤师技能"
+    "坦克",
+    "移速"
    ]
+  },
+  {
+   "slug": "ok-boomerang",
+   "name_zh": "回力OK镖",
+   "name_en": "ok boomerang",
+   "rarity": "gold",
+   "rank": 165,
+   "grade": "B",
+   "pick_rate": 2.38,
+   "icon": "https://arammayhem.com/augments/Ok_Boomerang_mayhem_augment.webp",
+   "effect": "每7秒朝着一个附近的敌人 自动施放 投掷一个回力镖，对命中的敌人们造成40 – 200 (基于等级) (+ 30%额外AD) (+ 20% AP) 自适应伤害。",
+   "top_champions": [
+    "魔法猫咪",
+    "爆破鬼才",
+    "迷失之牙",
+    "远古巫灵",
+    "暗黑元首"
+   ],
+   "tags": []
   },
   {
    "slug": "mighty-shield",
    "name_zh": "强力护盾",
    "name_en": "mighty shield",
    "rarity": "silver",
-   "rank": 164,
+   "rank": 166,
    "grade": "B",
-   "pick_rate": 2.81,
+   "pick_rate": 2.8,
    "icon": "https://arammayhem.com/augments/Mighty_Shield_mayhem_augment.webp",
    "effect": "当你获得护盾时，获得 40-100(基于等级)适应之力 ，持续3秒。(5秒冷却时间)",
    "top_champions": [
+    "封魔剑魂",
     "疾风剑豪",
     "放逐之刃",
     "铁血狼母",
-    "封魔剑魂",
-    "天启者"
+    "皎月女神"
    ],
    "tags": [
     "技能急速",
@@ -3479,100 +3520,36 @@
    "name_zh": "炼狱龙魂",
    "name_en": "infernal soul",
    "rarity": "silver",
-   "rank": 165,
+   "rank": 167,
    "grade": "B",
-   "pick_rate": 13.23,
+   "pick_rate": 13.17,
    "icon": "https://arammayhem.com/augments/Infernal_Soul_mayhem_augment.webp",
    "effect": "你获得炼狱龙魂，使用技能或攻击命中敌人时造成额外伤害。",
    "top_champions": [
-    "远古巫灵",
-    "狂暴之心",
-    "大发明家",
     "狂野女猎手",
-    "未来守护者"
+    "远古巫灵",
+    "未来守护者",
+    "虚空掠夺者",
+    "爆破鬼才"
    ],
    "tags": []
-  },
-  {
-   "slug": "kill-secured",
-   "name_zh": "杀意翻涌",
-   "name_en": "kill secured",
-   "rarity": "silver",
-   "rank": 166,
-   "grade": "B",
-   "pick_rate": 8.23,
-   "icon": "https://arammayhem.com/augments/Kill_Secured_mayhem_augment.webp",
-   "effect": "朝着生命值低于40%的敌方英雄时获得 100%移动速度 。",
-   "top_champions": [
-    "血港鬼影",
-    "虚空掠夺者",
-    "猩红收割者",
-    "诺克萨斯之手",
-    "戏命师"
-   ],
-   "tags": [
-    "坦克",
-    "移速"
-   ]
-  },
-  {
-   "slug": "pursuit-of-power",
-   "name_zh": "威能之追求",
-   "name_en": "pursuit of power",
-   "rarity": "gold",
-   "rank": 167,
-   "grade": "B",
-   "pick_rate": 19.83,
-   "icon": "https://arammayhem.com/augments/Pursuit_of_Power_mayhem_augment.webp",
-   "effect": "任务：用【所选技能】技能命中敌人若干次。 奖励：永久提升【所选技能】技能伤害。",
-   "top_champions": [
-    "狂野女猎手",
-    "岩雀",
-    "铸星龙王",
-    "探险家",
-    "海洋之灾"
-   ],
-   "tags": [
-    "任务"
-   ]
-  },
-  {
-   "slug": "empowered-by-the-faithful",
-   "name_zh": "信念者的强化",
-   "name_en": "empowered by the faithful",
-   "rarity": "prismatic",
-   "rank": 168,
-   "grade": "B",
-   "pick_rate": 3.3,
-   "icon": "https://arammayhem.com/augments/Empowered_By_The_Faithful_mayhem_augment.webp",
-   "effect": "为友军提供治疗或护盾会赐福他们8秒。当被赐福的友军对敌方英雄造成伤害时，你会获得 【虔诚】 层数。在50层 【虔诚】 时，释放一道冲击波来造成50-300(基于等级) (+75000%治疗和护盾强度) 伤害，并斩杀 (25%治疗和护盾强度) 的敌人。",
-   "top_champions": [
-    "魔法猫咪",
-    "明烛",
-    "唤潮鲛姬",
-    "众星之子",
-    "仙灵女巫"
-   ],
-   "tags": [
-    "治疗护盾"
-   ]
   },
   {
    "slug": "ominous-pact",
    "name_zh": "不祥契约",
    "name_en": "ominous pact",
    "rarity": "prismatic",
-   "rank": 169,
+   "rank": 168,
    "grade": "B",
-   "pick_rate": 8.87,
+   "pick_rate": 8.88,
    "icon": "https://arammayhem.com/augments/Ominous_Pact_mayhem_augment.webp",
    "effect": "基于 已损失生命值 ，获得至多 75 - 150(基于等级)法术强度 ， 50%移动速度 和 20%全能吸血 。施放技能会消耗你的5%当前生命值。 在30%生命值时获得最大增益。",
    "top_champions": [
     "灵罗娃娃",
     "炼金术士",
     "猩红收割者",
-    "含羞蓓蕾",
-    "痛苦之拥"
+    "星界游神",
+    "含羞蓓蕾"
    ],
    "tags": [
     "法强",
@@ -3582,21 +3559,63 @@
    ]
   },
   {
+   "slug": "empowered-by-the-faithful",
+   "name_zh": "信念者的强化",
+   "name_en": "empowered by the faithful",
+   "rarity": "prismatic",
+   "rank": 169,
+   "grade": "B",
+   "pick_rate": 3.34,
+   "icon": "https://arammayhem.com/augments/Empowered_By_The_Faithful_mayhem_augment.webp",
+   "effect": "为友军提供治疗或护盾会赐福他们8秒。当被赐福的友军对敌方英雄造成伤害时，你会获得 【虔诚】 层数。在50层 【虔诚】 时，释放一道冲击波来造成50-300(基于等级) (+75000%治疗和护盾强度) 伤害，并斩杀 (25%治疗和护盾强度) 的敌人。",
+   "top_champions": [
+    "魔法猫咪",
+    "明烛",
+    "唤潮鲛姬",
+    "众星之子",
+    "琴瑟仙女"
+   ],
+   "tags": [
+    "治疗护盾"
+   ]
+  },
+  {
+   "slug": "pursuit-of-power",
+   "name_zh": "威能之追求",
+   "name_en": "pursuit of power",
+   "rarity": "gold",
+   "rank": 170,
+   "grade": "B",
+   "pick_rate": 19.73,
+   "icon": "https://arammayhem.com/augments/Pursuit_of_Power_mayhem_augment.webp",
+   "effect": "任务：用【所选技能】技能命中敌人若干次。 奖励：永久提升【所选技能】技能伤害。",
+   "top_champions": [
+    "狂野女猎手",
+    "岩雀",
+    "铸星龙王",
+    "探险家",
+    "死亡颂唱者"
+   ],
+   "tags": [
+    "任务"
+   ]
+  },
+  {
    "slug": "juiced",
    "name_zh": "注魔",
    "name_en": "juiced",
    "rarity": "silver",
-   "rank": 170,
+   "rank": 171,
    "grade": "B",
-   "pick_rate": 12.46,
+   "pick_rate": 12.44,
    "icon": "https://arammayhem.com/augments/Juiced_mayhem_augment.webp",
    "effect": "攻击会消耗2.5% 最大法力值 ，造成相当于3.5% 最大法力值 的 魔法伤害 ，该伤害可以暴击",
    "top_champions": [
     "探险家",
-    "不破之誓",
-    "不灭狂雷",
+    "星界游神",
     "虚空行者",
-    "虚空之女"
+    "深渊巨口",
+    "时间刺客"
    ],
    "tags": [
     "暴击",
@@ -3604,51 +3623,114 @@
    ]
   },
   {
-   "slug": "hellbent",
-   "name_zh": "濒死悟道",
-   "name_en": "hellbent",
-   "rarity": "prismatic",
-   "rank": 171,
+   "slug": "stats",
+   "name_zh": "属性！",
+   "name_en": "stats!",
+   "rarity": "silver",
+   "rank": 172,
    "grade": "B",
-   "pick_rate": 5.42,
-   "icon": "https://arammayhem.com/augments/Hellbent_mayhem_augment.webp",
-   "effect": "用攻击或技能伤害敌方英雄时会提供层数。在满层时，你在阵亡时 会进行强化复活 。",
+   "pick_rate": 7.51,
+   "icon": "https://arammayhem.com/augments/Stats!_mayhem_augment.webp",
+   "effect": "获得3个 属性锻造器",
    "top_champions": [
-    "虚空女皇",
-    "山隐之焰",
-    "破败之王",
-    "残月之肃",
-    "法外狂徒"
+    "符文法师",
+    "封魔剑魂",
+    "虚空先知",
+    "魔法猫咪",
+    "不破之誓"
    ],
    "tags": []
   },
   {
-   "slug": "ok-boomerang",
-   "name_zh": "回力OK镖",
-   "name_en": "ok boomerang",
-   "rarity": "gold",
-   "rank": 172,
+   "slug": "hellbent",
+   "name_zh": "濒死悟道",
+   "name_en": "hellbent",
+   "rarity": "prismatic",
+   "rank": 173,
    "grade": "B",
-   "pick_rate": 2.39,
-   "icon": "https://arammayhem.com/augments/Ok_Boomerang_mayhem_augment.webp",
-   "effect": "每7秒朝着一个附近的敌人 自动施放 投掷一个回力镖，对命中的敌人们造成40 – 200 (基于等级) (+ 30%额外AD) (+ 20% AP) 自适应伤害。",
+   "pick_rate": 5.38,
+   "icon": "https://arammayhem.com/augments/Hellbent_mayhem_augment.webp",
+   "effect": "用攻击或技能伤害敌方英雄时会提供层数。在满层时，你在阵亡时 会进行强化复活 。",
    "top_champions": [
-    "魔法猫咪",
-    "诡术妖姬",
-    "愁云使者",
-    "爆破鬼才",
-    "异画师"
+    "虚空女皇",
+    "海兽祭司",
+    "亡灵战神",
+    "封魔剑魂",
+    "沙漠玫瑰"
    ],
    "tags": []
+  },
+  {
+   "slug": "overloaded",
+   "name_zh": "超负荷",
+   "name_en": "overloaded",
+   "rarity": "prismatic",
+   "rank": 174,
+   "grade": "B",
+   "pick_rate": 15.38,
+   "icon": "https://arammayhem.com/augments/Overloaded_mayhem_augment.webp",
+   "effect": "使用另一个技能会重置【所选技能】技能的冷却时间。",
+   "top_champions": [
+    "元素女皇",
+    "符文法师",
+    "上古领主",
+    "龙血武姬",
+    "翠神"
+   ],
+   "tags": [
+    "技能急速"
+   ]
+  },
+  {
+   "slug": "its-go-time",
+   "name_zh": "前进时间到",
+   "name_en": "it's go time",
+   "rarity": "silver",
+   "rank": 175,
+   "grade": "B",
+   "pick_rate": 6.71,
+   "icon": "https://arammayhem.com/augments/It_s_Go_Time_mayhem_augment.webp",
+   "effect": "激活【所选技能】技能会在其持续期间为你提供 移动速度 。",
+   "top_champions": [
+    "深渊巨口",
+    "沙漠死神",
+    "不破之誓",
+    "荒漠屠夫",
+    "蒸汽机器人"
+   ],
+   "tags": [
+    "移速"
+   ]
+  },
+  {
+   "slug": "light-em-up",
+   "name_zh": "点亮他们！",
+   "name_en": "light 'em up!",
+   "rarity": "silver",
+   "rank": 176,
+   "grade": "B",
+   "pick_rate": 6.64,
+   "icon": "https://arammayhem.com/augments/Light_'em_Up!_mayhem_augment.webp",
+   "effect": "每第4次攻击造成额外 44 – 320 (基于等级) (+ 140%额外AD) (+ 76% AP) 魔法伤害 。",
+   "top_champions": [
+    "不破之誓",
+    "正义天使",
+    "深渊巨口",
+    "星界游神",
+    "惩戒之箭"
+   ],
+   "tags": [
+    "法强"
+   ]
   },
   {
    "slug": "double-defense",
    "name_zh": "双重防御",
    "name_en": "double defense",
    "rarity": "silver",
-   "rank": 173,
+   "rank": 177,
    "grade": "B",
-   "pick_rate": 6.45,
+   "pick_rate": 6.48,
    "icon": "https://arammayhem.com/augments/Double_Defense_mayhem_augment.webp",
    "effect": "来自【所选技能】技能的护盾变得更强并且受益于目标的已损失生命值。",
    "top_champions": [
@@ -3664,39 +3746,82 @@
    ]
   },
   {
-   "slug": "stats",
-   "name_zh": "属性！",
-   "name_en": "stats!",
-   "rarity": "silver",
-   "rank": 174,
+   "slug": "tripleshot",
+   "name_zh": "三重射击",
+   "name_en": "tripleshot",
+   "rarity": "prismatic",
+   "rank": 178,
    "grade": "B",
-   "pick_rate": 7.52,
-   "icon": "https://arammayhem.com/augments/Stats!_mayhem_augment.webp",
-   "effect": "获得3个 属性锻造器",
+   "pick_rate": 5.11,
+   "icon": "https://arammayhem.com/augments/Tripleshot_mayhem_augment.webp",
+   "effect": "你的【所选技能】技能会瞄准你前方2个额外的敌人。",
    "top_champions": [
-    "荣耀行刑官",
-    "影流之镰",
-    "众星之子",
-    "琴瑟仙女",
-    "符文法师"
+    "魔蛇之拥",
+    "黑暗之女",
+    "诡术妖姬",
+    "符文法师",
+    "戏命师"
    ],
    "tags": []
+  },
+  {
+   "slug": "rejuvenation",
+   "name_zh": "活力焕发",
+   "name_en": "rejuvenation",
+   "rarity": "gold",
+   "rank": 179,
+   "grade": "B",
+   "pick_rate": 2.51,
+   "icon": "https://arammayhem.com/augments/Rejuvenation_mayhem_augment.webp",
+   "effect": "使用【所选技能】技能时回复 生命值 。",
+   "top_champions": [
+    "众星之子",
+    "幻翎",
+    "铁铠冥魂",
+    "披甲龙龟",
+    "荆棘之兴"
+   ],
+   "tags": [
+    "坦克",
+    "治疗护盾"
+   ]
+  },
+  {
+   "slug": "double-tap",
+   "name_zh": "双发快射",
+   "name_en": "double tap",
+   "rarity": "prismatic",
+   "rank": 180,
+   "grade": "B",
+   "pick_rate": 12.86,
+   "icon": "https://arammayhem.com/augments/Double_Tap_mayhem_augment.webp",
+   "effect": "获得 25%暴击率 ，暴击时会额外施加一次 命中",
+   "top_champions": [
+    "暗夜猎手",
+    "麦林炮手",
+    "不破之誓",
+    "复仇之矛",
+    "虚空女皇"
+   ],
+   "tags": [
+    "暴击"
+   ]
   },
   {
    "slug": "third-times-the-harm",
    "name_zh": "伤不过三",
    "name_en": "third times the harm",
    "rarity": "prismatic",
-   "rank": 175,
+   "rank": 181,
    "grade": "B",
-   "pick_rate": 8.0,
+   "pick_rate": 7.97,
    "icon": "https://arammayhem.com/augments/third-times-the-harm.webp",
    "effect": "对敌方英雄普攻三次会造成一次爆发伤害，并提供爆发性的攻击速度加成。",
    "top_champions": [
     "虚空女皇",
     "不祥之刃",
-    "无极剑圣",
     "祖安怒兽",
+    "无极剑圣",
     "德邦总管"
    ],
    "tags": [
@@ -3705,171 +3830,24 @@
    ]
   },
   {
-   "slug": "overloaded",
-   "name_zh": "超负荷",
-   "name_en": "overloaded",
-   "rarity": "prismatic",
-   "rank": 176,
-   "grade": "B",
-   "pick_rate": 15.46,
-   "icon": "https://arammayhem.com/augments/Overloaded_mayhem_augment.webp",
-   "effect": "使用另一个技能会重置【所选技能】技能的冷却时间。",
-   "top_champions": [
-    "元素女皇",
-    "符文法师",
-    "上古领主",
-    "龙血武姬",
-    "唤潮鲛姬"
-   ],
-   "tags": [
-    "技能急速"
-   ]
-  },
-  {
-   "slug": "light-em-up",
-   "name_zh": "点亮他们！",
-   "name_en": "light 'em up!",
-   "rarity": "silver",
-   "rank": 177,
-   "grade": "B",
-   "pick_rate": 6.68,
-   "icon": "https://arammayhem.com/augments/Light_'em_Up!_mayhem_augment.webp",
-   "effect": "每第4次攻击造成额外 44 – 320 (基于等级) (+ 140%额外AD) (+ 76% AP) 魔法伤害 。",
-   "top_champions": [
-    "正义天使",
-    "不破之誓",
-    "深渊巨口",
-    "麦林炮手",
-    "复仇之矛"
-   ],
-   "tags": [
-    "法强"
-   ]
-  },
-  {
-   "slug": "tripleshot",
-   "name_zh": "三重射击",
-   "name_en": "tripleshot",
-   "rarity": "prismatic",
-   "rank": 178,
-   "grade": "B",
-   "pick_rate": 5.13,
-   "icon": "https://arammayhem.com/augments/Tripleshot_mayhem_augment.webp",
-   "effect": "你的【所选技能】技能会瞄准你前方2个额外的敌人。",
-   "top_champions": [
-    "魔蛇之拥",
-    "诡术妖姬",
-    "黑暗之女",
-    "符文法师",
-    "戏命师"
-   ],
-   "tags": []
-  },
-  {
-   "slug": "its-go-time",
-   "name_zh": "前进时间到",
-   "name_en": "it's go time",
-   "rarity": "silver",
-   "rank": 179,
-   "grade": "B",
-   "pick_rate": 6.72,
-   "icon": "https://arammayhem.com/augments/It_s_Go_Time_mayhem_augment.webp",
-   "effect": "激活【所选技能】技能会在其持续期间为你提供 移动速度 。",
-   "top_champions": [
-    "深渊巨口",
-    "沙漠死神",
-    "狂战士",
-    "荒漠屠夫",
-    "蒸汽机器人"
-   ],
-   "tags": [
-    "移速"
-   ]
-  },
-  {
-   "slug": "rejuvenation",
-   "name_zh": "活力焕发",
-   "name_en": "rejuvenation",
-   "rarity": "gold",
-   "rank": 180,
-   "grade": "B",
-   "pick_rate": 2.51,
-   "icon": "https://arammayhem.com/augments/Rejuvenation_mayhem_augment.webp",
-   "effect": "使用【所选技能】技能时回复 生命值 。",
-   "top_champions": [
-    "众星之子",
-    "明烛",
-    "披甲龙龟",
-    "荆棘之兴",
-    "盲僧"
-   ],
-   "tags": [
-    "坦克",
-    "治疗护盾"
-   ]
-  },
-  {
    "slug": "bread-and-jam",
    "name_zh": "面包和果酱",
    "name_en": "bread and jam",
    "rarity": "gold",
-   "rank": 181,
-   "grade": "B",
-   "pick_rate": 15.22,
+   "rank": 182,
+   "grade": "B-",
+   "pick_rate": 15.13,
    "icon": "https://arammayhem.com/augments/Bread_And_Jam_mayhem_augment.webp",
    "effect": "你的W获得100技能急速。",
    "top_champions": [
     "虚空之女",
-    "恶魔小丑",
     "唤潮鲛姬",
+    "恶魔小丑",
     "琴瑟仙女",
-    "正义巨像"
+    "幻翎"
    ],
    "tags": [
     "技能急速"
-   ]
-  },
-  {
-   "slug": "double-tap",
-   "name_zh": "双发快射",
-   "name_en": "double tap",
-   "rarity": "prismatic",
-   "rank": 182,
-   "grade": "B-",
-   "pick_rate": 12.95,
-   "icon": "https://arammayhem.com/augments/Double_Tap_mayhem_augment.webp",
-   "effect": "获得 25%暴击率 ，暴击时会额外施加一次 命中",
-   "top_champions": [
-    "暗夜猎手",
-    "复仇之矛",
-    "瘟疫之源",
-    "无极剑圣",
-    "虚空女皇"
-   ],
-   "tags": [
-    "暴击"
-   ]
-  },
-  {
-   "slug": "firebrand",
-   "name_zh": "火上浇油",
-   "name_en": "firebrand",
-   "rarity": "gold",
-   "rank": 183,
-   "grade": "B-",
-   "pick_rate": 9.74,
-   "icon": "https://arammayhem.com/augments/Firebrand_mayhem_augment.webp",
-   "effect": "你的攻击还会 灼烧 敌人，在5秒的持续时间里每秒持续造成 0.4%最大生命值的魔法伤害 。 灼烧 可无限叠加。",
-   "top_champions": [
-    "复仇之矛",
-    "虚空女皇",
-    "正义天使",
-    "不祥之刃",
-    "战争女神"
-   ],
-   "tags": [
-    "法强",
-    "坦克"
    ]
   },
   {
@@ -3877,9 +3855,9 @@
    "name_zh": "扳机炼狱",
    "name_en": "triggered inferno",
    "rarity": "prismatic",
-   "rank": 184,
+   "rank": 183,
    "grade": "B-",
-   "pick_rate": 15.17,
+   "pick_rate": 15.15,
    "icon": "https://arammayhem.com/augments/Triggered_Inferno_mayhem_augment.webp",
    "effect": "获得 悍勇本色 。在你达到S 评价等级 时，自动使用 炼狱扳机 。 悍勇本色 - 使用与前一个不同的技能或攻击对敌人造成伤害时，会获得 评价等级 (从F到S)。从每 评价等级 中获得 2.8%-3.5%(基于等级)移动速度 。 炼狱扳机 - 倾泻出大量的子弹，在2秒里持续对周围所有敌人进行10次射击。每颗子弹造成 10-40(基于等级) (+35%AD) (+20%AP) 物理伤害 。低于 30%生命值 的敌人们会被暴击，受到 20-80(基于等级) (+70%AD) (+40%AP) 物理伤害 。这个效果有15秒冷却时间",
    "top_champions": [
@@ -3897,24 +3875,89 @@
    ]
   },
   {
+   "slug": "firebrand",
+   "name_zh": "火上浇油",
+   "name_en": "firebrand",
+   "rarity": "gold",
+   "rank": 184,
+   "grade": "B-",
+   "pick_rate": 9.71,
+   "icon": "https://arammayhem.com/augments/Firebrand_mayhem_augment.webp",
+   "effect": "你的攻击还会 灼烧 敌人，在5秒的持续时间里每秒持续造成 0.4%最大生命值的魔法伤害 。 灼烧 可无限叠加。",
+   "top_champions": [
+    "复仇之矛",
+    "正义天使",
+    "不祥之刃",
+    "无畏战车",
+    "战争女神"
+   ],
+   "tags": [
+    "法强",
+    "坦克"
+   ]
+  },
+  {
+   "slug": "searing-dawn",
+   "name_zh": "炽烈黎明",
+   "name_en": "searing dawn",
+   "rarity": "gold",
+   "rank": 185,
+   "grade": "B-",
+   "pick_rate": 3.05,
+   "icon": "https://arammayhem.com/augments/Searing_Dawn_mayhem_augment.webp",
+   "effect": "你的技能会标记敌人，使其在被你的友军的下一个攻击或技能命中时会受到额外 40-200(基于等级)魔法伤害 。",
+   "top_champions": [
+    "炼金男爵",
+    "炼金术士",
+    "魔法猫咪",
+    "翠神",
+    "堕落天使"
+   ],
+   "tags": [
+    "法强"
+   ]
+  },
+  {
    "slug": "apex-inventor",
    "name_zh": "尖端发明家",
    "name_en": "apex inventor",
    "rarity": "gold",
-   "rank": 185,
+   "rank": 186,
    "grade": "B-",
-   "pick_rate": 10.01,
+   "pick_rate": 9.97,
    "icon": "https://arammayhem.com/augments/Apex_Inventor_mayhem_augment.webp",
    "effect": "获得 100装备急速 (相当于50%装备冷却缩减)。 装备急速可缩减所有装备技能的冷却时间。",
    "top_champions": [
+    "亡灵战神",
+    "山隐之焰",
     "虚空遁地兽",
     "祖安狂人",
-    "山隐之焰",
-    "亡灵战神",
-    "镕铁少女"
+    "深海泰坦"
    ],
    "tags": [
     "技能急速"
+   ]
+  },
+  {
+   "slug": "mosh-monster",
+   "name_zh": "热舞怪兽",
+   "name_en": "mosh monster",
+   "rarity": "prismatic",
+   "rank": 187,
+   "grade": "B-",
+   "pick_rate": 2.46,
+   "icon": "https://arammayhem.com/augments/mosh-monster.webp",
+   "effect": "施放终极技能会增加你的生命值，并在周围形成减速敌方英雄的区域。参与击杀会提高获得的额外生命值，并扩大减速区域。",
+   "top_champions": [
+    "狂战士",
+    "炼金术士",
+    "远古恐惧",
+    "暗裔剑魔",
+    "沙漠死神"
+   ],
+   "tags": [
+    "大招",
+    "坦克"
    ]
   },
   {
@@ -3922,36 +3965,36 @@
    "name_zh": "潘朵拉的盒子",
    "name_en": "pandora's box",
    "rarity": "prismatic",
-   "rank": 186,
+   "rank": 188,
    "grade": "B-",
-   "pick_rate": 20.11,
+   "pick_rate": 20.14,
    "icon": "https://arammayhem.com/augments/PandorasBox_mayhem_augment.webp",
    "effect": "将你的所有强化符文变为随机的棱彩阶强化符文。",
    "top_champions": [
-    "复仇之矛",
     "岩雀",
     "时光守护者",
-    "寒冰射手",
-    "死亡颂唱者"
+    "虚空先知",
+    "复仇焰魂",
+    "迷失之牙"
    ],
    "tags": []
   },
   {
-   "slug": "cant-touch-this",
-   "name_zh": "你摸不到",
-   "name_en": "can't touch this",
+   "slug": "ultimate-revolution",
+   "name_zh": "终极刷新",
+   "name_en": "ultimate revolution",
    "rarity": "prismatic",
-   "rank": 187,
+   "rank": 189,
    "grade": "B-",
-   "pick_rate": 12.76,
-   "icon": "https://arammayhem.com/augments/Cant_Touch_This_mayhem_augment.webp",
-   "effect": "施放你的终极技能会使你进入持续2秒的 免疫伤害 状态(8秒冷却时间)。",
+   "pick_rate": 21.15,
+   "icon": "https://arammayhem.com/augments/Ultimate_Revolution_mayhem_augment.webp",
+   "effect": "在施放 终极技能 后刷新你的 终极技能 。(75秒冷却时间或阵亡时重置)",
    "top_champions": [
-    "虚空行者",
-    "不祥之刃",
-    "破败之王",
-    "冰晶凤凰",
-    "狂暴之心"
+    "熔岩巨兽",
+    "死亡颂唱者",
+    "炼金男爵",
+    "殇之木乃伊",
+    "蛮族之王"
    ],
    "tags": [
     "技能急速",
@@ -3963,9 +4006,9 @@
    "name_zh": "杀戮时间到了",
    "name_en": "it's killing time",
    "rarity": "gold",
-   "rank": 188,
+   "rank": 190,
    "grade": "B-",
-   "pick_rate": 18.13,
+   "pick_rate": 18.16,
    "icon": "https://arammayhem.com/augments/Its_Killing_Time_mayhem_augment.webp",
    "effect": "在施放你的终极技能后，将所有敌人打上死亡标记。这个标记会将你对其造成的40%伤害储存起来，然后在5秒后引爆，造成已储存的伤害(8秒冷却时间)。",
    "top_champions": [
@@ -3981,64 +4024,21 @@
    ]
   },
   {
-   "slug": "mosh-monster",
-   "name_zh": "热舞怪兽",
-   "name_en": "mosh monster",
-   "rarity": "prismatic",
-   "rank": 189,
-   "grade": "B-",
-   "pick_rate": 2.46,
-   "icon": "https://arammayhem.com/augments/mosh-monster.webp",
-   "effect": "施放终极技能会增加你的生命值，并在周围形成减速敌方英雄的区域。参与击杀会提高获得的额外生命值，并扩大减速区域。",
-   "top_champions": [
-    "狂战士",
-    "炼金术士",
-    "远古恐惧",
-    "暗裔剑魔",
-    "纳祖芒荣耀"
-   ],
-   "tags": [
-    "大招",
-    "坦克"
-   ]
-  },
-  {
-   "slug": "searing-dawn",
-   "name_zh": "炽烈黎明",
-   "name_en": "searing dawn",
-   "rarity": "gold",
-   "rank": 190,
-   "grade": "B-",
-   "pick_rate": 3.07,
-   "icon": "https://arammayhem.com/augments/Searing_Dawn_mayhem_augment.webp",
-   "effect": "你的技能会标记敌人，使其在被你的友军的下一个攻击或技能命中时会受到额外 40-200(基于等级)魔法伤害 。",
-   "top_champions": [
-    "魔法猫咪",
-    "炼金男爵",
-    "堕落天使",
-    "翠神",
-    "唤潮鲛姬"
-   ],
-   "tags": [
-    "法强"
-   ]
-  },
-  {
-   "slug": "ultimate-revolution",
-   "name_zh": "终极刷新",
-   "name_en": "ultimate revolution",
+   "slug": "cant-touch-this",
+   "name_zh": "你摸不到",
+   "name_en": "can't touch this",
    "rarity": "prismatic",
    "rank": 191,
    "grade": "B-",
-   "pick_rate": 21.21,
-   "icon": "https://arammayhem.com/augments/Ultimate_Revolution_mayhem_augment.webp",
-   "effect": "在施放 终极技能 后刷新你的 终极技能 。(75秒冷却时间或阵亡时重置)",
+   "pick_rate": 12.69,
+   "icon": "https://arammayhem.com/augments/Cant_Touch_This_mayhem_augment.webp",
+   "effect": "施放你的终极技能会使你进入持续2秒的 免疫伤害 状态(8秒冷却时间)。",
    "top_champions": [
-    "熔岩巨兽",
-    "炼金男爵",
-    "死亡颂唱者",
-    "殇之木乃伊",
-    "蛮族之王"
+    "虚空行者",
+    "不祥之刃",
+    "破败之王",
+    "诡术妖姬",
+    "英勇投弹手"
    ],
    "tags": [
     "技能急速",
@@ -4052,15 +4052,15 @@
    "rarity": "prismatic",
    "rank": 192,
    "grade": "B-",
-   "pick_rate": 4.4,
+   "pick_rate": 4.41,
    "icon": "https://arammayhem.com/augments/Squishy_Slappy_Grab_mayhem_augment.webp",
    "effect": "偶尔对所有附近的敌方英雄放出软弹啪叽的手，然后用灵链系住。你的下次攻击将拉拽所有被系住的敌人。 26.22 版本改动 每拉回一名敌人获得的护盾，基础值从 50–200 提高至 100–300，随英雄等级成长。额外护甲加成与额外魔法抗性加成都从 50% 提高至 70%。 26.22 官方公告",
    "top_champions": [
-    "山隐之焰",
-    "生化魔人",
-    "北地之怒",
     "弗雷尔卓德之心",
-    "亡灵战神"
+    "亡灵战神",
+    "山隐之焰",
+    "魂锁典狱长",
+    "纳祖芒荣耀"
    ],
    "tags": [
     "坦克",
@@ -4068,26 +4068,23 @@
    ]
   },
   {
-   "slug": "ultimate-unstoppable",
-   "name_zh": "终极不可阻挡",
-   "name_en": "ultimate unstoppable",
+   "slug": "trusty-weapon",
+   "name_zh": "可靠武器",
+   "name_en": "trusty weapon",
    "rarity": "silver",
    "rank": 193,
    "grade": "B-",
-   "pick_rate": 17.22,
-   "icon": "https://arammayhem.com/augments/Ultimate_Unstoppable_mayhem_augment.webp",
-   "effect": "在你使用你的 终极技能 后，你获得持续3秒的控制免疫。 (8秒冷却时间)。",
+   "pick_rate": 6.92,
+   "icon": "https://arammayhem.com/augments/Trusty_Weapon_mayhem_augment.webp",
+   "effect": "用【所选技能】技能打击敌方英雄时会铸造一条 友谊 纽带。 【所选技能】技能基于你的 友谊 等级获得到临时提升伤害",
    "top_champions": [
-    "不祥之刃",
-    "沙漠玫瑰",
-    "虚空行者",
-    "百裂冥犬",
-    "破败之王"
+    "战争之影",
+    "符文法师",
+    "魔蛇之拥",
+    "卡牌大师",
+    "爆破鬼才"
    ],
-   "tags": [
-    "技能急速",
-    "大招"
-   ]
+   "tags": []
   },
   {
    "slug": "nightstalking",
@@ -4096,55 +4093,15 @@
    "rarity": "gold",
    "rank": 194,
    "grade": "B-",
-   "pick_rate": 13.47,
+   "pick_rate": 13.36,
    "icon": "https://arammayhem.com/augments/Nightstalking_mayhem_augment.webp",
    "effect": "在对敌人造成伤害的3秒内参与击杀该敌人会使你进入1.5秒的隐身状态。",
    "top_champions": [
     "虚空掠夺者",
     "血港鬼影",
-    "刀锋之影",
     "傲之追猎者",
+    "刀锋之影",
     "恶魔小丑"
-   ],
-   "tags": []
-  },
-  {
-   "slug": "mountainsoul",
-   "name_zh": "山脉龙魂",
-   "name_en": "mountain soul",
-   "rarity": "silver",
-   "rank": 195,
-   "grade": "B-",
-   "pick_rate": 3.09,
-   "icon": "https://arammayhem.com/augments/MountainSoul_mayhem_augment.webp",
-   "effect": "你获得山脉龙魂，在脱离战斗之后获得一个持续一小段时间的 护盾 。",
-   "top_champions": [
-    "皮城女警",
-    "异画师",
-    "众星之子",
-    "暗黑元首",
-    "大发明家"
-   ],
-   "tags": [
-    "治疗护盾"
-   ]
-  },
-  {
-   "slug": "porcupine",
-   "name_zh": "豪猪",
-   "name_en": "porcupine",
-   "rarity": "gold",
-   "rank": 196,
-   "grade": "B-",
-   "pick_rate": 5.75,
-   "icon": "https://arammayhem.com/augments/Porcupine_mayhem_augment.webp",
-   "effect": "承受来自英雄的伤害会积攒一次尖针迸发，这些尖针会从你身上飞出，对附近的敌人们造成伤害和减速。",
-   "top_champions": [
-    "披甲龙龟",
-    "纳祖芒荣耀",
-    "亡灵战神",
-    "圣锤之毅",
-    "山隐之焰"
    ],
    "tags": []
   },
@@ -4153,38 +4110,81 @@
    "name_zh": "不动如山",
    "name_en": "impassable",
    "rarity": "gold",
-   "rank": 197,
+   "rank": 195,
    "grade": "B-",
-   "pick_rate": 4.05,
+   "pick_rate": 4.03,
    "icon": "https://arammayhem.com/augments/Impassable_mayhem_augment.webp",
    "effect": "获 余震 和 冰川增幅 基石符文。",
    "top_champions": [
+    "深海泰坦",
     "披甲龙龟",
     "曙光女神",
-    "深海泰坦",
-    "牛头酋长",
-    "北地之怒"
+    "魂锁典狱长",
+    "镕铁少女"
    ],
    "tags": []
   },
   {
-   "slug": "trusty-weapon",
-   "name_zh": "可靠武器",
-   "name_en": "trusty weapon",
+   "slug": "porcupine",
+   "name_zh": "豪猪",
+   "name_en": "porcupine",
+   "rarity": "gold",
+   "rank": 196,
+   "grade": "B-",
+   "pick_rate": 5.86,
+   "icon": "https://arammayhem.com/augments/Porcupine_mayhem_augment.webp",
+   "effect": "承受来自英雄的伤害会积攒一次尖针迸发，这些尖针会从你身上飞出，对附近的敌人们造成伤害和减速。",
+   "top_champions": [
+    "披甲龙龟",
+    "纳祖芒荣耀",
+    "山隐之焰",
+    "曙光女神",
+    "亡灵战神"
+   ],
+   "tags": []
+  },
+  {
+   "slug": "ultimate-unstoppable",
+   "name_zh": "终极不可阻挡",
+   "name_en": "ultimate unstoppable",
+   "rarity": "silver",
+   "rank": 197,
+   "grade": "B-",
+   "pick_rate": 17.08,
+   "icon": "https://arammayhem.com/augments/Ultimate_Unstoppable_mayhem_augment.webp",
+   "effect": "在你使用你的 终极技能 后，你获得持续3秒的控制免疫。 (8秒冷却时间)。",
+   "top_champions": [
+    "不祥之刃",
+    "沙漠玫瑰",
+    "狂暴之心",
+    "虚空行者",
+    "刀锋之影"
+   ],
+   "tags": [
+    "技能急速",
+    "大招"
+   ]
+  },
+  {
+   "slug": "mountainsoul",
+   "name_zh": "山脉龙魂",
+   "name_en": "mountain soul",
    "rarity": "silver",
    "rank": 198,
    "grade": "B-",
-   "pick_rate": 6.95,
-   "icon": "https://arammayhem.com/augments/Trusty_Weapon_mayhem_augment.webp",
-   "effect": "用【所选技能】技能打击敌方英雄时会铸造一条 友谊 纽带。 【所选技能】技能基于你的 友谊 等级获得到临时提升伤害",
+   "pick_rate": 3.08,
+   "icon": "https://arammayhem.com/augments/MountainSoul_mayhem_augment.webp",
+   "effect": "你获得山脉龙魂，在脱离战斗之后获得一个持续一小段时间的 护盾 。",
    "top_champions": [
-    "战争之影",
-    "符文法师",
-    "卡牌大师",
-    "邪恶小法师",
-    "爆破鬼才"
+    "山隐之焰",
+    "岩雀",
+    "戏命师",
+    "北地之怒",
+    "麦林炮手"
    ],
-   "tags": []
+   "tags": [
+    "治疗护盾"
+   ]
   },
   {
    "slug": "divine-intervention",
@@ -4193,37 +4193,37 @@
    "rarity": "gold",
    "rank": 199,
    "grade": "B-",
-   "pick_rate": 7.47,
+   "pick_rate": 7.41,
    "icon": "https://arammayhem.com/augments/Divine_Intervention_mayhem_augment.webp",
    "effect": "每35秒，召唤护体星星缓慢地降落在你身上。在它着陆时，你和附近的友军们进入2.5秒的免疫伤害状态。",
    "top_champions": [
     "魔法猫咪",
-    "瓦洛兰之盾",
-    "炼金男爵",
+    "弗雷尔卓德之心",
     "仙灵女巫",
-    "弗雷尔卓德之心"
+    "炼金男爵",
+    "唤潮鲛姬"
    ],
    "tags": []
   },
   {
-   "slug": "gift-of-the-drowned",
-   "name_zh": "溺水之赠礼",
-   "name_en": "gift of the drowned",
-   "rarity": "silver",
+   "slug": "stuck-in-here-with-me",
+   "name_zh": "和我一起困在这里",
+   "name_en": "stuck in here with me",
+   "rarity": "prismatic",
    "rank": 200,
    "grade": "C",
-   "pick_rate": 9.85,
-   "icon": "https://arammayhem.com/augments/gift-of-the-drowned.webp",
-   "effect": "来自装备的所有额外生命值都转换为穿甲。",
+   "pick_rate": 5.59,
+   "icon": "https://arammayhem.com/augments/Stuck_In_Here_With_Me_mayhem_augment.webp",
+   "effect": "使用你的终极技能时会 嘲讽 附近的敌人们并提供给你持续2秒的40%伤害减免。",
    "top_champions": [
-    "永恒梦魇",
-    "荣耀行刑官",
-    "影哨",
-    "圣枪游侠",
-    "戏命师"
+    "披甲龙龟",
+    "祖安狂人",
+    "远古恐惧",
+    "熔岩巨兽",
+    "狂战士"
    ],
    "tags": [
-    "坦克"
+    "大招"
    ]
   },
   {
@@ -4233,60 +4233,61 @@
    "rarity": "prismatic",
    "rank": 201,
    "grade": "C",
-   "pick_rate": 5.16,
+   "pick_rate": 5.13,
    "icon": "https://arammayhem.com/augments/totentanz.webp",
    "effect": "获得一个召唤师技能，让你可以“与死神共舞”：进入5秒不死状态，但如果期间没有参与击杀，就会被拖入冥界。",
    "top_champions": [
-    "残月之肃",
-    "荣耀行刑官",
-    "死亡颂唱者",
     "灰烬驱魔人",
-    "傲之追猎者"
+    "虚空掠夺者",
+    "荣耀行刑官",
+    "沙漠玫瑰",
+    "残月之肃"
    ],
    "tags": [
     "召唤师技能"
    ]
   },
   {
-   "slug": "flashbang",
-   "name_zh": "闪光弹",
-   "name_en": "flashbang",
-   "rarity": "silver",
+   "slug": "nature-is-healing",
+   "name_zh": "自然即是治愈",
+   "name_en": "nature is healing",
+   "rarity": "gold",
    "rank": 202,
    "grade": "C",
-   "pick_rate": 0.41,
-   "icon": "https://arammayhem.com/augments/Flashbang_mayhem_augment.webp",
-   "effect": "你在【闪现】时会在你周围引发爆炸，造成 70 - 240 (基于等级) (+ 70% AD) (+ 60% AP) 魔法伤害 和持续1.25秒的35% 减速 。每次阵亡时重置闪现。",
+   "pick_rate": 5.08,
+   "icon": "https://arammayhem.com/augments/Nature_is_Healing_mayhem_augment.webp",
+   "effect": "站在 草丛 中时，每秒回复 若干最大生命值 。",
    "top_champions": [
-    "刀锋之影",
-    "仙灵女巫",
-    "炼金男爵",
-    "披甲龙龟",
-    "上古领主"
+    "众星之子",
+    "炼金术士",
+    "祖安狂人",
+    "弗雷尔卓德之心",
+    "北地之怒"
    ],
    "tags": [
-    "法强"
+    "坦克",
+    "治疗护盾"
    ]
   },
   {
-   "slug": "stuck-in-here-with-me",
-   "name_zh": "和我一起困在这里",
-   "name_en": "stuck in here with me",
-   "rarity": "prismatic",
+   "slug": "gift-of-the-drowned",
+   "name_zh": "溺水之赠礼",
+   "name_en": "gift of the drowned",
+   "rarity": "silver",
    "rank": 203,
    "grade": "C",
-   "pick_rate": 5.6,
-   "icon": "https://arammayhem.com/augments/Stuck_In_Here_With_Me_mayhem_augment.webp",
-   "effect": "使用你的终极技能时会 嘲讽 附近的敌人们并提供给你持续2秒的40%伤害减免。",
+   "pick_rate": 9.62,
+   "icon": "https://arammayhem.com/augments/gift-of-the-drowned.webp",
+   "effect": "来自装备的所有额外生命值都转换为穿甲。",
    "top_champions": [
-    "披甲龙龟",
-    "远古恐惧",
-    "熔岩巨兽",
-    "幻翎",
-    "荒漠屠夫"
+    "荣耀行刑官",
+    "影哨",
+    "未来守护者",
+    "虚空掠夺者",
+    "铁血狼母"
    ],
    "tags": [
-    "大招"
+    "坦克"
    ]
   },
   {
@@ -4296,14 +4297,14 @@
    "rarity": "silver",
    "rank": 204,
    "grade": "C",
-   "pick_rate": 8.96,
+   "pick_rate": 8.89,
    "icon": "https://arammayhem.com/augments/Snowday_mayhem_augment.webp",
    "effect": "你的【雪球】获得100技能急速。在命中一名敌人时造成额外魔法伤害。如果你没有【雪球】，则获得一个【雪球】。",
    "top_champions": [
     "暮光星灵",
-    "冰霜女巫",
-    "血港鬼影",
-    "圣锤之毅",
+    "狂暴之心",
+    "痛苦之拥",
+    "万花通灵",
     "兽灵行者"
    ],
    "tags": [
@@ -4313,56 +4314,13 @@
    ]
   },
   {
-   "slug": "nature-is-healing",
-   "name_zh": "自然即是治愈",
-   "name_en": "nature is healing",
-   "rarity": "gold",
-   "rank": 205,
-   "grade": "C",
-   "pick_rate": 5.14,
-   "icon": "https://arammayhem.com/augments/Nature_is_Healing_mayhem_augment.webp",
-   "effect": "站在 草丛 中时，每秒回复 若干最大生命值 。",
-   "top_champions": [
-    "众星之子",
-    "祖安狂人",
-    "披甲龙龟",
-    "弗雷尔卓德之心",
-    "炼金术士"
-   ],
-   "tags": [
-    "坦克",
-    "治疗护盾"
-   ]
-  },
-  {
-   "slug": "adaptive-ward",
-   "name_zh": "自适应防护",
-   "name_en": "adaptive ward",
-   "rarity": "silver",
-   "rank": 206,
-   "grade": "C",
-   "pick_rate": 4.02,
-   "icon": "https://arammayhem.com/augments/Adaptive_Ward_mayhem_augment.webp",
-   "effect": "用【所选技能】技能打击一个敌方英雄时，为你提供持续若干秒的 若干 护甲 或 魔法抗性 ，基于该技能的伤害类型。这个效果可以叠加。",
-   "top_champions": [
-    "海兽祭司",
-    "战争之影",
-    "暗裔剑魔",
-    "生化魔人",
-    "含羞蓓蕾"
-   ],
-   "tags": [
-    "坦克"
-   ]
-  },
-  {
    "slug": "fey-magic",
    "name_zh": "精怪魔法",
    "name_en": "fey magic",
    "rarity": "prismatic",
-   "rank": 207,
+   "rank": 205,
    "grade": "C",
-   "pick_rate": 12.16,
+   "pick_rate": 11.98,
    "icon": "https://arammayhem.com/augments/Fey_Magic_mayhem_augment.webp",
    "effect": "你的 终极技能 的伤害会对敌人造成持续2秒的 变形 效果。",
    "top_champions": [
@@ -4377,24 +4335,45 @@
    ]
   },
   {
-   "slug": "prom-queen",
-   "name_zh": "舞会女王",
-   "name_en": "prom queen",
-   "rarity": "prismatic",
-   "rank": 208,
+   "slug": "adaptive-ward",
+   "name_zh": "自适应防护",
+   "name_en": "adaptive ward",
+   "rarity": "silver",
+   "rank": 206,
    "grade": "C",
-   "pick_rate": 2.53,
-   "icon": "https://arammayhem.com/augments/Prom_Queen_mayhem_augment.webp",
-   "effect": "每25秒自动获得一个围绕你的聚光灯，聚光灯会在2.5秒后落下，当它着陆时，获得洛的终极技能， 魅惑 你碰到的敌人们。",
+   "pick_rate": 4.03,
+   "icon": "https://arammayhem.com/augments/Adaptive_Ward_mayhem_augment.webp",
+   "effect": "用【所选技能】技能打击一个敌方英雄时，为你提供持续若干秒的 若干 护甲 或 魔法抗性 ，基于该技能的伤害类型。这个效果可以叠加。",
    "top_champions": [
-    "披甲龙龟",
-    "幻翎",
-    "亡灵战神",
-    "北地之怒",
-    "曙光女神"
+    "海兽祭司",
+    "生化魔人",
+    "战争之影",
+    "暗裔剑魔",
+    "纳祖芒荣耀"
    ],
    "tags": [
-    "大招"
+    "坦克"
+   ]
+  },
+  {
+   "slug": "flashbang",
+   "name_zh": "闪光弹",
+   "name_en": "flashbang",
+   "rarity": "silver",
+   "rank": 207,
+   "grade": "C",
+   "pick_rate": 0.4,
+   "icon": "https://arammayhem.com/augments/Flashbang_mayhem_augment.webp",
+   "effect": "你在【闪现】时会在你周围引发爆炸，造成 70 - 240 (基于等级) (+ 70% AD) (+ 60% AP) 魔法伤害 和持续1.25秒的35% 减速 。每次阵亡时重置闪现。",
+   "top_champions": [
+    "山隐之焰",
+    "刀锋舞者",
+    "猩红收割者",
+    "披甲龙龟",
+    "不羁之悦"
+   ],
+   "tags": [
+    "法强"
    ]
   },
   {
@@ -4402,9 +4381,9 @@
    "name_zh": "弹球",
    "name_en": "pinball",
    "rarity": "gold",
-   "rank": 209,
+   "rank": 208,
    "grade": "C",
-   "pick_rate": 8.63,
+   "pick_rate": 8.49,
    "icon": "https://arammayhem.com/augments/Pinball_mayhem_augment.webp",
    "effect": "你的 雪球 获得50技能急速，造成额外 100-500(基于等级)真实伤害 ，并且可以从墙上反弹，每次反弹都会提升它25%体型，20%伤害，并且缩短它30%冷却时间",
    "top_champions": [
@@ -4412,12 +4391,33 @@
     "血港鬼影",
     "兽灵行者",
     "狂暴之心",
-    "痛苦之拥"
+    "冰霜女巫"
    ],
    "tags": [
     "技能急速",
     "雪球",
     "真实伤害"
+   ]
+  },
+  {
+   "slug": "prom-queen",
+   "name_zh": "舞会女王",
+   "name_en": "prom queen",
+   "rarity": "prismatic",
+   "rank": 209,
+   "grade": "C",
+   "pick_rate": 2.51,
+   "icon": "https://arammayhem.com/augments/Prom_Queen_mayhem_augment.webp",
+   "effect": "每25秒自动获得一个围绕你的聚光灯，聚光灯会在2.5秒后落下，当它着陆时，获得洛的终极技能， 魅惑 你碰到的敌人们。",
+   "top_champions": [
+    "亡灵战神",
+    "披甲龙龟",
+    "幻翎",
+    "弗雷尔卓德之心",
+    "北地之怒"
+   ],
+   "tags": [
+    "大招"
    ]
   },
   {
@@ -4427,34 +4427,56 @@
    "rarity": "gold",
    "rank": 210,
    "grade": "C",
-   "pick_rate": 4.25,
+   "pick_rate": 4.19,
    "icon": "https://arammayhem.com/augments/Shark_Bait_mayhem_augment.webp",
    "effect": "在阵亡之后的若干秒，一头鲨鱼会啃噬所有附近的敌人们。你可以在阵亡后进行移动，以给鲨鱼攻击进行定位。",
    "top_champions": [
     "兽灵行者",
     "雪原双子",
-    "披甲龙龟",
-    "熔岩巨兽",
-    "万花通灵"
+    "血港鬼影",
+    "痛苦之拥",
+    "披甲龙龟"
    ],
    "tags": []
+  },
+  {
+   "slug": "flash-2",
+   "name_zh": "闪闪现现",
+   "name_en": "flash 2",
+   "rarity": "silver",
+   "rank": 211,
+   "grade": "C",
+   "pick_rate": 0.39,
+   "icon": "https://arammayhem.com/augments/Flash_2_mayhem_augment.webp",
+   "effect": "获得第二个【闪现】召唤师技能和70召唤师技能急速。",
+   "top_champions": [
+    "血港鬼影",
+    "诺克萨斯之手",
+    "炼金男爵",
+    "不羁之悦",
+    "死亡颂唱者"
+   ],
+   "tags": [
+    "技能急速",
+    "召唤师技能"
+   ]
   },
   {
    "slug": "rite-of-ascension",
    "name_zh": "飞升仪式",
    "name_en": "rite of ascension",
    "rarity": "prismatic",
-   "rank": 211,
+   "rank": 212,
    "grade": "C",
-   "pick_rate": 13.48,
+   "pick_rate": 13.37,
    "icon": "https://arammayhem.com/augments/Rite_of_Ascension_mayhem_augment.webp",
    "effect": "参与击杀敌方英雄后会留下其精华。攻击该精华会提供 移动速度 并重置基础技能冷却时间。",
    "top_champions": [
     "血港鬼影",
     "潮汐海灵",
-    "不屈之枪",
-    "不羁之悦",
-    "刀锋之影"
+    "魂锁典狱长",
+    "刀锋之影",
+    "铁血狼母"
    ],
    "tags": [
     "技能急速",
@@ -4462,21 +4484,40 @@
    ]
   },
   {
+   "slug": "quickstep",
+   "name_zh": "快步",
+   "name_en": "quickstep",
+   "rarity": "gold",
+   "rank": 213,
+   "grade": "C",
+   "pick_rate": 6.43,
+   "icon": "https://arammayhem.com/augments/Quickstep_mayhem_augment.webp",
+   "effect": "当你使用【所选技能】技能时，朝你的鼠标指针进行冲刺。",
+   "top_champions": [
+    "狂暴之心",
+    "战争之影",
+    "腕豪",
+    "诺克萨斯之手",
+    "德玛西亚之力"
+   ],
+   "tags": []
+  },
+  {
    "slug": "poltergeist",
    "name_zh": "吵闹鬼",
    "name_en": "poltergeist",
    "rarity": "silver",
-   "rank": 212,
+   "rank": 214,
    "grade": "C",
-   "pick_rate": 2.56,
+   "pick_rate": 2.55,
    "icon": "https://arammayhem.com/augments/Poltergeist_mayhem_augment.webp",
    "effect": "获得【吵闹鬼】召唤师技能。 吵闹鬼会同时施放召唤师技能【屏障】和【幽灵疾步】。",
    "top_champions": [
-    "狂战士",
-    "戏命师",
+    "琴瑟仙女",
     "暗黑元首",
-    "荣耀行刑官",
-    "残月之肃"
+    "双界灵兔",
+    "德玛西亚之翼",
+    "复仇之矛"
    ],
    "tags": [
     "召唤师技能"
@@ -4487,16 +4528,16 @@
    "name_zh": "嗡嗡怪兽",
    "name_en": "tickle monster",
    "rarity": "gold",
-   "rank": 213,
+   "rank": 215,
    "grade": "C",
-   "pick_rate": 8.28,
+   "pick_rate": 8.23,
    "icon": "https://arammayhem.com/augments/tickle-monster.webp",
    "effect": "来自装备的所有攻击力都转换为攻击速度。",
    "top_champions": [
     "暗夜猎手",
-    "复仇之矛",
-    "正义天使",
     "深渊巨口",
+    "正义天使",
+    "复仇之矛",
     "德邦总管"
    ],
    "tags": [
@@ -4504,21 +4545,40 @@
    ]
   },
   {
-   "slug": "quickstep",
-   "name_zh": "快步",
-   "name_en": "quickstep",
+   "slug": "chain-reaction",
+   "name_zh": "连锁反应",
+   "name_en": "chain reaction",
    "rarity": "gold",
-   "rank": 214,
+   "rank": 216,
    "grade": "C",
-   "pick_rate": 6.48,
-   "icon": "https://arammayhem.com/augments/Quickstep_mayhem_augment.webp",
-   "effect": "当你使用【所选技能】技能时，朝你的鼠标指针进行冲刺。",
+   "pick_rate": 5.95,
+   "icon": "https://arammayhem.com/augments/Chain_Reaction_mayhem_augment.webp",
+   "effect": "如果一个被【所选技能】技能 击退 的目标命中了另一个英雄，则二者都会被 击飞 并受到 伤害 。在与地形产生碰撞时，该 击飞 时长会延长并且他们会受到 额外伤害 。",
    "top_champions": [
-    "战争之影",
-    "腕豪",
-    "德玛西亚之力",
-    "狂暴之心",
-    "诺克萨斯之手"
+    "酒桶",
+    "迷失之牙",
+    "元素女皇",
+    "圣锤之毅",
+    "岩雀"
+   ],
+   "tags": []
+  },
+  {
+   "slug": "shrink-ray",
+   "name_zh": "缩小射线",
+   "name_en": "shrink ray",
+   "rarity": "gold",
+   "rank": 217,
+   "grade": "C",
+   "pick_rate": 8.48,
+   "icon": "https://arammayhem.com/augments/Shrink_Ray_mayhem_augment.webp",
+   "effect": "你的攻击会对敌人造成持续3秒的15%伤害削减效果。",
+   "top_champions": [
+    "复仇之矛",
+    "不祥之刃",
+    "麦林炮手",
+    "暴走萝莉",
+    "涤魂圣枪"
    ],
    "tags": []
   },
@@ -4527,17 +4587,17 @@
    "name_zh": "神圣雪球",
    "name_en": "holy snowball",
    "rarity": "prismatic",
-   "rank": 215,
-   "grade": "C",
-   "pick_rate": 7.4,
+   "rank": 218,
+   "grade": "D",
+   "pick_rate": 7.34,
    "icon": "https://arammayhem.com/augments/Holy_Snowball_mayhem_augment.webp",
    "effect": "你的雪球获得100技能急速，使用雪球冲刺后获得1秒的 免疫伤害",
    "top_champions": [
     "暮光星灵",
     "兽灵行者",
-    "魂锁典狱长",
-    "冰霜女巫",
-    "披甲龙龟"
+    "圣锤之毅",
+    "愁云使者",
+    "痛苦之拥"
    ],
    "tags": [
     "技能急速",
@@ -4549,77 +4609,17 @@
    "name_zh": "惊惧",
    "name_en": "terror",
    "rarity": "gold",
-   "rank": 216,
-   "grade": "C",
+   "rank": 219,
+   "grade": "D",
    "pick_rate": 1.7,
    "icon": "https://arammayhem.com/augments/Terror_mayhem_augment.webp",
    "effect": "每当你施放【所选技能】技能时， 恐惧 你周围的敌人们.",
    "top_champions": [
-    "狂战士",
     "祖安花火",
+    "狂战士",
     "荒漠屠夫",
     "武器大师",
     "祖安狂人"
-   ],
-   "tags": []
-  },
-  {
-   "slug": "flash-2",
-   "name_zh": "闪闪现现",
-   "name_en": "flash 2",
-   "rarity": "silver",
-   "rank": 217,
-   "grade": "C",
-   "pick_rate": 0.39,
-   "icon": "https://arammayhem.com/augments/Flash_2_mayhem_augment.webp",
-   "effect": "获得第二个【闪现】召唤师技能和70召唤师技能急速。",
-   "top_champions": [
-    "堕落天使",
-    "死亡颂唱者",
-    "百裂冥犬",
-    "唤潮鲛姬",
-    "深海泰坦"
-   ],
-   "tags": [
-    "技能急速",
-    "召唤师技能"
-   ]
-  },
-  {
-   "slug": "shrink-ray",
-   "name_zh": "缩小射线",
-   "name_en": "shrink ray",
-   "rarity": "gold",
-   "rank": 218,
-   "grade": "D",
-   "pick_rate": 8.55,
-   "icon": "https://arammayhem.com/augments/Shrink_Ray_mayhem_augment.webp",
-   "effect": "你的攻击会对敌人造成持续3秒的15%伤害削减效果。",
-   "top_champions": [
-    "复仇之矛",
-    "不祥之刃",
-    "暴走萝莉",
-    "星界游神",
-    "涤魂圣枪"
-   ],
-   "tags": []
-  },
-  {
-   "slug": "chain-reaction",
-   "name_zh": "连锁反应",
-   "name_en": "chain reaction",
-   "rarity": "gold",
-   "rank": 219,
-   "grade": "D",
-   "pick_rate": 5.97,
-   "icon": "https://arammayhem.com/augments/Chain_Reaction_mayhem_augment.webp",
-   "effect": "如果一个被【所选技能】技能 击退 的目标命中了另一个英雄，则二者都会被 击飞 并受到 伤害 。在与地形产生碰撞时，该 击飞 时长会延长并且他们会受到 额外伤害 。",
-   "top_champions": [
-    "酒桶",
-    "元素女皇",
-    "迷失之牙",
-    "岩雀",
-    "暗黑元首"
    ],
    "tags": []
   },
@@ -4630,15 +4630,15 @@
    "rarity": "silver",
    "rank": 220,
    "grade": "D",
-   "pick_rate": 7.88,
+   "pick_rate": 7.77,
    "icon": "https://arammayhem.com/augments/hands-off-the-talent.webp",
    "effect": "在最大攻击距离发动的普攻会造成额外伤害。",
    "top_champions": [
+    "涤魂圣枪",
     "暴走萝莉",
-    "虚空之女",
-    "皮城女警",
-    "麦林炮手",
-    "战争女神"
+    "瘟疫之源",
+    "影哨",
+    "荣耀行刑官"
    ],
    "tags": [
     "普攻"
@@ -4651,15 +4651,15 @@
    "rarity": "prismatic",
    "rank": 221,
    "grade": "D",
-   "pick_rate": 4.95,
+   "pick_rate": 4.94,
    "icon": "https://arammayhem.com/augments/Pin_Cushion_mayhem_augment.webp",
    "effect": "你的攻击可以对目标凿下 大钉 。大钉会积累伤害、处决、并在到期时提供移动速度。",
    "top_champions": [
     "瘟疫之源",
-    "祖安花火",
     "麦林炮手",
-    "深渊巨口",
-    "逆羽"
+    "祖安花火",
+    "不破之誓",
+    "寒冰射手"
    ],
    "tags": [
     "移速"
@@ -4672,15 +4672,15 @@
    "rarity": "gold",
    "rank": 222,
    "grade": "D",
-   "pick_rate": 6.62,
+   "pick_rate": 6.92,
    "icon": "https://arammayhem.com/augments/brass-blast.webp",
    "effect": "获得一个召唤师技能，可以蓄力吹响号角，击退并伤害敌人。",
    "top_champions": [
     "仙灵女巫",
     "炼金男爵",
     "风暴之怒",
-    "恶魔小丑",
-    "琴瑟仙女"
+    "堕落天使",
+    "恶魔小丑"
    ],
    "tags": [
     "召唤师技能"
@@ -4693,40 +4693,18 @@
    "rarity": "prismatic",
    "rank": 223,
    "grade": "D",
-   "pick_rate": 6.89,
+   "pick_rate": 6.86,
    "icon": "https://arammayhem.com/augments/Multishot_mayhem_augment.webp",
    "effect": "任务：用【所选技能】技能命中敌方英雄若干次。 奖励：发射数量基于任务等级的额外飞弹。",
    "top_champions": [
-    "狂野女猎手",
     "虚空之眼",
+    "狂野女猎手",
     "光辉女郎",
     "时间刺客",
-    "九尾妖狐"
+    "炽炎雏龙"
    ],
    "tags": [
     "任务"
-   ]
-  },
-  {
-   "slug": "rise",
-   "name_zh": "登峰造极境",
-   "name_en": "rise",
-   "rarity": "prismatic",
-   "rank": 224,
-   "grade": "D",
-   "pick_rate": 10.93,
-   "icon": "https://arammayhem.com/augments/rise.webp",
-   "effect": "用终极技能击杀敌方英雄时重置其冷却时间，最多 3 次。",
-   "top_champions": [
-    "虚空恐惧",
-    "永恒梦魇",
-    "痛苦之拥",
-    "荣耀行刑官",
-    "光辉女郎"
-   ],
-   "tags": [
-    "技能急速",
-    "大招"
    ]
   },
   {
@@ -4734,20 +4712,42 @@
    "name_zh": "转得我眩晕了",
    "name_en": "spin me right round",
    "rarity": "silver",
-   "rank": 225,
+   "rank": 224,
    "grade": "D",
-   "pick_rate": 2.21,
+   "pick_rate": 2.23,
    "icon": "https://arammayhem.com/augments/Spin_Me_Right_Round_mayhem_augment.webp",
    "effect": "将一个召唤师技能替换为 骄行荡寇 。 骄行荡寇 发射一根钩爪，吸附在地形上，在此之后，你可以 再次施放 来绕着它摆荡。在摆荡状态下，自动攻击相距最近的那个敌人。在与一个敌方英雄碰撞或 再次施放 时结束摆荡。",
    "top_champions": [
-    "蜘蛛女皇",
-    "魂锁典狱长",
-    "时光守护者",
-    "暗黑元首",
-    "河流之王"
+    "风暴之怒",
+    "诡术妖姬",
+    "河流之王",
+    "铁血狼母",
+    "生化魔人"
    ],
    "tags": [
     "召唤师技能"
+   ]
+  },
+  {
+   "slug": "rise",
+   "name_zh": "登峰造极境",
+   "name_en": "rise",
+   "rarity": "prismatic",
+   "rank": 225,
+   "grade": "D",
+   "pick_rate": 10.96,
+   "icon": "https://arammayhem.com/augments/rise.webp",
+   "effect": "用终极技能击杀敌方英雄时重置其冷却时间，最多 3 次。",
+   "top_champions": [
+    "虚空恐惧",
+    "永恒梦魇",
+    "痛苦之拥",
+    "皮城女警",
+    "光辉女郎"
+   ],
+   "tags": [
+    "技能急速",
+    "大招"
    ]
   },
   {
@@ -4757,15 +4757,15 @@
    "rarity": "prismatic",
    "rank": 226,
    "grade": "D",
-   "pick_rate": 4.7,
+   "pick_rate": 4.69,
    "icon": "https://arammayhem.com/augments/Glass_Cannon_mayhem_augment.webp",
    "effect": "减少 30%最大生命值 。作为交换，近战英雄造成25%、远程英雄造成15%的 额外真实伤害 （基于减免前伤害）。",
    "top_champions": [
+    "死亡颂唱者",
     "狂野女猎手",
     "远古巫灵",
-    "魔蛇之拥",
-    "蜘蛛女皇",
-    "死亡颂唱者"
+    "虚空之女",
+    "寒冰射手"
    ],
    "tags": [
     "坦克",
@@ -4779,15 +4779,15 @@
    "rarity": "prismatic",
    "rank": 227,
    "grade": "D",
-   "pick_rate": 3.88,
+   "pick_rate": 3.87,
    "icon": "https://arammayhem.com/augments/King_Me_mayhem_augment.webp",
    "effect": "当你第一次 携带一件传说级装备 并乘坐敌人的传送门时，你会 加冕为王 ，升级你的装备并获得一个随机棱彩阶强化符文。",
    "top_champions": [
+    "爆破鬼才",
     "远古巫灵",
-    "死亡颂唱者",
     "时光守护者",
     "岩雀",
-    "暮光星灵"
+    "死亡颂唱者"
    ],
    "tags": []
   }
