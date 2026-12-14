@@ -4,6 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>圣诞快乐 🎄</title>
+<meta name="description" content="一棵可以拖动旋转的 3D 圣诞树，礼物满天飞，点开有惊喜祝福。圣诞快乐！">
+<meta property="og:title" content="圣诞快乐 🎄">
+<meta property="og:description" content="一棵可以拖动旋转的 3D 圣诞树，礼物满天飞，点开有惊喜祝福。">
+<meta property="og:type" content="website">
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   html,body { height:100%; overflow:hidden; }
@@ -81,6 +85,7 @@
   <div class="deco">✨🎄✨</div>
   <h1>圣诞快乐</h1>
   <div class="en">MERRY CHRISTMAS</div>
+  <div class="en" id="toName" style="display:none;letter-spacing:.3em;text-indent:.3em;color:#ffe9b8;margin-top:6px"></div>
   <div class="count">
     <div class="cell"><b id="cd">–</b><span>天</span></div>
     <div class="cell"><b id="ch">–</b><span>小时</span></div>
@@ -106,7 +111,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 
 const canvas = document.getElementById('scene');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias:true, alpha:true });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
 renderer.setSize(innerWidth, innerHeight);
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -132,7 +137,7 @@ controls.addEventListener('end', ()=>{ idleTimer=setTimeout(()=>controls.autoRot
 scene.add(new THREE.AmbientLight(0xbfd9ff, .85));
 const moon = new THREE.DirectionalLight(0xfff2cc, 1.6);
 moon.position.set(9, 16, 8); moon.castShadow = true;
-moon.shadow.mapSize.set(2048, 2048);
+moon.shadow.mapSize.set(1024, 1024);
 moon.shadow.camera.left=-12; moon.shadow.camera.right=12;
 moon.shadow.camera.top=14; moon.shadow.camera.bottom=-4;
 scene.add(moon);
@@ -156,7 +161,7 @@ const tree = new THREE.Group(); scene.add(tree);
 const greens = [0x14532d, 0x166534, 0x15803d, 0x1a7a44];
 // layered cones with noise-displaced vertices for a fluffy look
 function layer(r, h, y, color){
-  const geo = new THREE.ConeGeometry(r, h, 72, 10, true);
+  const geo = new THREE.ConeGeometry(r, h, 48, 7, true);
   const pos = geo.attributes.position;
   for(let i=0;i<pos.count;i++){
     const x=pos.getX(i), yy=pos.getY(i), z=pos.getZ(i);
@@ -199,8 +204,8 @@ function treeRadiusAt(y){ // approx silhouette
   }
   return .2;
 }
-for(let i=0;i<240;i++){
-  const t=i/240, y=.95+t*7.15, ang=t*Math.PI*2*7.5;
+for(let i=0;i<150;i++){
+  const t=i/150, y=.95+t*7.15, ang=t*Math.PI*2*7.5;
   const r=treeRadiusAt(y)*1.02;
   const col=bulbColors[i%bulbColors.length];
   const mat=new THREE.MeshStandardMaterial({ color:col, emissive:col, emissiveIntensity:1.6, roughness:.3 });
@@ -217,13 +222,13 @@ for(let i=0;i<240;i++){
     pts.push(new THREE.Vector3(Math.cos(ang)*r, y, Math.sin(ang)*r));
   }
   const ribbon=new THREE.Mesh(
-    new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 320, .045, 8),
+    new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 200, .045, 6),
     new THREE.MeshStandardMaterial({ color:0xf5c542, metalness:.85, roughness:.28, emissive:0x8a5a00, emissiveIntensity:.35 }));
   tree.add(ribbon);
 }
 // ornaments
 const ornGeo=new THREE.SphereGeometry(.17,20,20);
-for(let i=0;i<90;i++){
+for(let i=0;i<56;i++){
   const y=1.1+Math.random()*6.7, ang=Math.random()*6.28, r=treeRadiusAt(y)*1.03;
   const col=bulbColors[i%bulbColors.length];
   const o=new THREE.Mesh(ornGeo, new THREE.MeshStandardMaterial({
@@ -282,7 +287,7 @@ for(let i=0;i<16;i++){
 }
 // flying gifts orbiting everywhere
 const flying=[];
-for(let i=0;i<34;i++){
+for(let i=0;i<22;i++){
   const [c1,c2]=giftPalette[i%giftPalette.length];
   const size=.34+Math.random()*.5;
   const gift=makeGift(size,c1,c2);
@@ -332,7 +337,7 @@ for(let i=0;i<14;i++){
 }
 
 // 3D snow particles
-const snowCount=1600, snowPos=new Float32Array(snowCount*3), snowVel=[];
+const snowCount=850, snowPos=new Float32Array(snowCount*3), snowVel=[];
 for(let i=0;i<snowCount;i++){
   snowPos[i*3]=(Math.random()-.5)*44;
   snowPos[i*3+1]=Math.random()*20;
@@ -404,6 +409,8 @@ document.getElementById('closeBtn').addEventListener('click',()=>{
   document.getElementById('blessing').classList.remove('show');
 });
 
+const toParam=new URLSearchParams(location.search).get('to');
+if(toParam){ const el=document.getElementById('toName'); el.textContent='✨ 给 '+toParam.slice(0,20)+' 的圣诞祝福 ✨'; el.style.display='block'; }
 // countdown
 const pad=n=>String(n).padStart(2,'0');
 function tick(){
@@ -424,6 +431,7 @@ tick(); setInterval(tick,1000);
 const clock=new THREE.Clock();
 function animate(){
   requestAnimationFrame(animate);
+  if(document.hidden) return;
   const t=clock.getElapsedTime();
   star.rotation.y=t*1.4;
   star.scale.setScalar(1+Math.sin(t*2.6)*.1);
@@ -469,6 +477,10 @@ addEventListener('resize',()=>{
 });
 setTimeout(()=>{
   const l=document.getElementById('loading');
+  if(l) l.lastElementChild.textContent='加载有点慢，检查一下网络再刷新试试…';
+},12000);
+setTimeout(()=>{
+  const l=document.getElementById('loading');
   l.style.opacity=0; setTimeout(()=>l.remove(),750);
   burst(new THREE.Vector3(0,10.4,0));
 },500);
@@ -480,7 +492,7 @@ const cv=document.getElementById('snow'), ctx=cv.getContext('2d');
 let W,H; const flakes=[];
 function resize(){ W=cv.width=innerWidth; H=cv.height=innerHeight; }
 resize(); addEventListener('resize',resize);
-for(let i=0;i<130;i++){
+for(let i=0;i<70;i++){
   const d=Math.random();
   flakes.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:.8+d*3,s:.45+d*1.6,ph:Math.random()*6.28,o:.3+d*.6});
 }
