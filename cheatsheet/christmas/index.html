@@ -883,8 +883,8 @@
     var tr = TRACKS[currentTrack], when = 0.05;
     for (var i = 0; i < tr.notes.length; i++) {
       var it = tr.notes[i], dur = it[1] * tr.tempo;
-      playBell(NOTE[it[0]], dur, when, 0.13);
-      if (it[2]) playBell(NOTE[it[2]], dur * 1.3, when, 0.065);
+      playBell(NOTE[it[0]], dur, when, 0.22);
+      if (it[2]) playBell(NOTE[it[2]], dur * 1.3, when, 0.11);
       when += dur;
     }
     musicTimer = setTimeout(function() { if (musicPlaying) scheduleTrack(); }, when * 1000 + 800);
@@ -1027,12 +1027,23 @@
     spawnWishMeteor: function() {}
   };
 
+  function startMusicFromTap() {
+    ensureAudio();
+    if (!musicPlaying) {
+      musicPlaying = true;
+      musicBtn.classList.add('playing');
+      musicBtn.querySelector('.spin-ico').textContent = '🔔';
+      scheduleTrack();
+    }
+  }
   document.getElementById('introTapBtn').addEventListener('click', function(e) {
     e.stopPropagation();
+    startMusicFromTap();
     engine.startUnboxing();
   });
   document.getElementById('replayBtn').addEventListener('click', function(e) {
     e.stopPropagation();
+    startMusicFromTap();
     engine.replayIntro();
   });
   document.getElementById('nextWishBtn').addEventListener('click', function(e) {
