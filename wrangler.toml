@@ -1,0 +1,7 @@
+name = "hextech-cheatsheet"
+pages_build_output_dir = "cheatsheet"
+compatibility_date = "2026-12-09"
+
+[[kv_namespaces]]
+binding = "SECURITY_LOG"
+id = "c23014dd48ad47c19464ced3dc307551"
